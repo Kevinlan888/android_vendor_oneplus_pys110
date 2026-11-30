@@ -45,42 +45,42 @@ install_symlink {
     name: "pys110_odm_symlink_lib64_koffront_mipi_raw_IdxMgr.so",
     device_specific: true,
     installed_location: "lib64/koffront_mipi_raw_IdxMgr.so",
-    symlink_target: "//odm/lib64/mt6878/koffront_mipi_raw_IdxMgr.so",
+    symlink_target: "/odm/lib64/mt6878/koffront_mipi_raw_IdxMgr.so",
 }
 
 install_symlink {
     name: "pys110_odm_symlink_lib64_koffront_mipi_raw_tuning.so",
     device_specific: true,
     installed_location: "lib64/koffront_mipi_raw_tuning.so",
-    symlink_target: "//odm/lib64/mt6878/koffront_mipi_raw_tuning.so",
+    symlink_target: "/odm/lib64/mt6878/koffront_mipi_raw_tuning.so",
 }
 
 install_symlink {
     name: "pys110_odm_symlink_lib64_kofmain_mipi_raw_IdxMgr.so",
     device_specific: true,
     installed_location: "lib64/kofmain_mipi_raw_IdxMgr.so",
-    symlink_target: "//odm/lib64/mt6878/kofmain_mipi_raw_IdxMgr.so",
+    symlink_target: "/odm/lib64/mt6878/kofmain_mipi_raw_IdxMgr.so",
 }
 
 install_symlink {
     name: "pys110_odm_symlink_lib64_kofmain_mipi_raw_tuning.so",
     device_specific: true,
     installed_location: "lib64/kofmain_mipi_raw_tuning.so",
-    symlink_target: "//odm/lib64/mt6878/kofmain_mipi_raw_tuning.so",
+    symlink_target: "/odm/lib64/mt6878/kofmain_mipi_raw_tuning.so",
 }
 
 install_symlink {
     name: "pys110_odm_symlink_lib64_kofmono_mipi_raw_IdxMgr.so",
     device_specific: true,
     installed_location: "lib64/kofmono_mipi_raw_IdxMgr.so",
-    symlink_target: "//odm/lib64/mt6878/kofmono_mipi_raw_IdxMgr.so",
+    symlink_target: "/odm/lib64/mt6878/kofmono_mipi_raw_IdxMgr.so",
 }
 
 install_symlink {
     name: "pys110_odm_symlink_lib64_kofmono_mipi_raw_tuning.so",
     device_specific: true,
     installed_location: "lib64/kofmono_mipi_raw_tuning.so",
-    symlink_target: "//odm/lib64/mt6878/kofmono_mipi_raw_tuning.so",
+    symlink_target: "/odm/lib64/mt6878/kofmono_mipi_raw_tuning.so",
 }
 
 install_symlink {
