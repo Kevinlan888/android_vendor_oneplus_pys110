@@ -1,0 +1,2 @@
+# Proprietary binary blobs are extracted locally via script and not tracked in Git
+proprietary/
