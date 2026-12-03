@@ -1,6 +1,6 @@
 #
 # Automatically generated for OnePlus Turbo 6X (pys110)
-# Extracted from ColorOS PYS110_16.0.5.1307(CN01) A.51
+# Extracted from ColorOS PYS110_17.0.1.210(CN01)
 #
 
 PRODUCT_SOONG_NAMESPACES += \
@@ -46,7 +46,7 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/pys110/proprietary/odm/bin/hw/vendor.oplus.hardware.biometrics.fingerprint@2.1-service_uff:$(TARGET_COPY_OUT_ODM)/bin/hw/vendor.oplus.hardware.biometrics.fingerprint@2.1-service_uff \
     vendor/oneplus/pys110/proprietary/odm/bin/hw/vendor.oplus.hardware.biometrics.fingerprintpay@1.0-service:$(TARGET_COPY_OUT_ODM)/bin/hw/vendor.oplus.hardware.biometrics.fingerprintpay@1.0-service \
     vendor/oneplus/pys110/proprietary/odm/bin/hw/vendor.oplus.hardware.cammidasservice-V1-service:$(TARGET_COPY_OUT_ODM)/bin/hw/vendor.oplus.hardware.cammidasservice-V1-service \
-    vendor/oneplus/pys110/proprietary/odm/bin/hw/vendor.oplus.hardware.charger-V11-service:$(TARGET_COPY_OUT_ODM)/bin/hw/vendor.oplus.hardware.charger-V11-service \
+    vendor/oneplus/pys110/proprietary/odm/bin/hw/vendor.oplus.hardware.charger-V12-service:$(TARGET_COPY_OUT_ODM)/bin/hw/vendor.oplus.hardware.charger-V12-service \
     vendor/oneplus/pys110/proprietary/odm/bin/hw/vendor.oplus.hardware.cryptoeng@1.0-service:$(TARGET_COPY_OUT_ODM)/bin/hw/vendor.oplus.hardware.cryptoeng@1.0-service \
     vendor/oneplus/pys110/proprietary/odm/bin/hw/vendor.oplus.hardware.displaypanelfeature-service:$(TARGET_COPY_OUT_ODM)/bin/hw/vendor.oplus.hardware.displaypanelfeature-service \
     vendor/oneplus/pys110/proprietary/odm/bin/hw/vendor.oplus.hardware.eid@1.0-service:$(TARGET_COPY_OUT_ODM)/bin/hw/vendor.oplus.hardware.eid@1.0-service \
@@ -58,9 +58,9 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/pys110/proprietary/odm/bin/hw/vendor.oplus.hardware.nfcExtns-service:$(TARGET_COPY_OUT_ODM)/bin/hw/vendor.oplus.hardware.nfcExtns-service \
     vendor/oneplus/pys110/proprietary/odm/bin/hw/vendor.oplus.hardware.nfc_aidl-service:$(TARGET_COPY_OUT_ODM)/bin/hw/vendor.oplus.hardware.nfc_aidl-service \
     vendor/oneplus/pys110/proprietary/odm/bin/hw/vendor.oplus.hardware.olc2-V3-service:$(TARGET_COPY_OUT_ODM)/bin/hw/vendor.oplus.hardware.olc2-V3-service \
+    vendor/oneplus/pys110/proprietary/odm/bin/hw/vendor.oplus.hardware.olck_ca-service:$(TARGET_COPY_OUT_ODM)/bin/hw/vendor.oplus.hardware.olck_ca-service \
     vendor/oneplus/pys110/proprietary/odm/bin/hw/vendor.oplus.hardware.qrtr-lookup:$(TARGET_COPY_OUT_ODM)/bin/hw/vendor.oplus.hardware.qrtr-lookup \
     vendor/oneplus/pys110/proprietary/odm/bin/hw/vendor.oplus.hardware.riskdetect-V1-service:$(TARGET_COPY_OUT_ODM)/bin/hw/vendor.oplus.hardware.riskdetect-V1-service \
-    vendor/oneplus/pys110/proprietary/odm/bin/hw/vendor.oplus.hardware.rpmh-V1-service:$(TARGET_COPY_OUT_ODM)/bin/hw/vendor.oplus.hardware.rpmh-V1-service \
     vendor/oneplus/pys110/proprietary/odm/bin/hw/vendor.oplus.hardware.urcc-service:$(TARGET_COPY_OUT_ODM)/bin/hw/vendor.oplus.hardware.urcc-service \
     vendor/oneplus/pys110/proprietary/odm/bin/hw/vendor.oplus.hardware.vibrator-service:$(TARGET_COPY_OUT_ODM)/bin/hw/vendor.oplus.hardware.vibrator-service \
     vendor/oneplus/pys110/proprietary/odm/bin/hw/vendor.oplus.hardware.wifi-aidl-service:$(TARGET_COPY_OUT_ODM)/bin/hw/vendor.oplus.hardware.wifi-aidl-service \
@@ -78,6 +78,7 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/pys110/proprietary/odm/bin/occe_create:$(TARGET_COPY_OUT_ODM)/bin/occe_create \
     vendor/oneplus/pys110/proprietary/odm/bin/oldc_vnd:$(TARGET_COPY_OUT_ODM)/bin/oldc_vnd \
     vendor/oneplus/pys110/proprietary/odm/bin/oplus_bt_em_tool:$(TARGET_COPY_OUT_ODM)/bin/oplus_bt_em_tool \
+    vendor/oneplus/pys110/proprietary/odm/bin/oplus_kohashprocess_vendor:$(TARGET_COPY_OUT_ODM)/bin/oplus_kohashprocess_vendor \
     vendor/oneplus/pys110/proprietary/odm/bin/oplus_performance.sh:$(TARGET_COPY_OUT_ODM)/bin/oplus_performance.sh \
     vendor/oneplus/pys110/proprietary/odm/bin/oplus_sensor_fb:$(TARGET_COPY_OUT_ODM)/bin/oplus_sensor_fb \
     vendor/oneplus/pys110/proprietary/odm/bin/opnscr_aidl:$(TARGET_COPY_OUT_ODM)/bin/opnscr_aidl \
@@ -964,6 +965,12 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/pys110/proprietary/odm/etc/camera/anc/videolut_portrait.png:$(TARGET_COPY_OUT_ODM)/etc/camera/anc/videolut_portrait.png \
     vendor/oneplus/pys110/proprietary/odm/etc/camera/anc/videolut_portrait_front.png:$(TARGET_COPY_OUT_ODM)/etc/camera/anc/videolut_portrait_front.png \
     vendor/oneplus/pys110/proprietary/odm/etc/camera/anc_cl_kernel.cache:$(TARGET_COPY_OUT_ODM)/etc/camera/anc_cl_kernel.cache \
+    vendor/oneplus/pys110/proprietary/odm/etc/camera/apk_resources/mp4/ai_composition_entry_guide_inspiration_video.mp4:$(TARGET_COPY_OUT_ODM)/etc/camera/apk_resources/mp4/ai_composition_entry_guide_inspiration_video.mp4 \
+    vendor/oneplus/pys110/proprietary/odm/etc/camera/apk_resources/mp4/ai_composition_entry_guide_inspiration_video_zh.mp4:$(TARGET_COPY_OUT_ODM)/etc/camera/apk_resources/mp4/ai_composition_entry_guide_inspiration_video_zh.mp4 \
+    vendor/oneplus/pys110/proprietary/odm/etc/camera/apk_resources/mp4/ai_composition_entry_guide_video.mp4:$(TARGET_COPY_OUT_ODM)/etc/camera/apk_resources/mp4/ai_composition_entry_guide_video.mp4 \
+    vendor/oneplus/pys110/proprietary/odm/etc/camera/apk_resources/mp4/ai_composition_entry_guide_video_zh.mp4:$(TARGET_COPY_OUT_ODM)/etc/camera/apk_resources/mp4/ai_composition_entry_guide_video_zh.mp4 \
+    vendor/oneplus/pys110/proprietary/odm/etc/camera/apk_resources/mp4/guide_video.mp4:$(TARGET_COPY_OUT_ODM)/etc/camera/apk_resources/mp4/guide_video.mp4 \
+    vendor/oneplus/pys110/proprietary/odm/etc/camera/apk_resources/mp4/guide_video_zh.mp4:$(TARGET_COPY_OUT_ODM)/etc/camera/apk_resources/mp4/guide_video_zh.mp4 \
     vendor/oneplus/pys110/proprietary/odm/etc/camera/apk_resources/mp4/lumo_guide_video_1.mp4:$(TARGET_COPY_OUT_ODM)/etc/camera/apk_resources/mp4/lumo_guide_video_1.mp4 \
     vendor/oneplus/pys110/proprietary/odm/etc/camera/apk_resources/mp4/lumo_guide_video_2.mp4:$(TARGET_COPY_OUT_ODM)/etc/camera/apk_resources/mp4/lumo_guide_video_2.mp4 \
     vendor/oneplus/pys110/proprietary/odm/etc/camera/apk_resources/mp4/mag_handle_popup.mp4:$(TARGET_COPY_OUT_ODM)/etc/camera/apk_resources/mp4/mag_handle_popup.mp4 \
@@ -1703,6 +1710,7 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/pys110/proprietary/odm/etc/init/kpoc_log.rc:$(TARGET_COPY_OUT_ODM)/etc/init/kpoc_log.rc \
     vendor/oneplus/pys110/proprietary/odm/etc/init/nfc-service-tms.rc:$(TARGET_COPY_OUT_ODM)/etc/init/nfc-service-tms.rc \
     vendor/oneplus/pys110/proprietary/odm/etc/init/occe_create.rc:$(TARGET_COPY_OUT_ODM)/etc/init/occe_create.rc \
+    vendor/oneplus/pys110/proprietary/odm/etc/init/oplus_kohashprocess_vendor.rc:$(TARGET_COPY_OUT_ODM)/etc/init/oplus_kohashprocess_vendor.rc \
     vendor/oneplus/pys110/proprietary/odm/etc/init/oplus_performance.rc:$(TARGET_COPY_OUT_ODM)/etc/init/oplus_performance.rc \
     vendor/oneplus/pys110/proprietary/odm/etc/init/secure_element-service-tms.rc:$(TARGET_COPY_OUT_ODM)/etc/init/secure_element-service-tms.rc \
     vendor/oneplus/pys110/proprietary/odm/etc/init/subsys_daemon.rc:$(TARGET_COPY_OUT_ODM)/etc/init/subsys_daemon.rc \
@@ -1716,7 +1724,7 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/pys110/proprietary/odm/etc/init/vendor.oplus.hardware.biometrics.fingerprint@2.1-service.rc:$(TARGET_COPY_OUT_ODM)/etc/init/vendor.oplus.hardware.biometrics.fingerprint@2.1-service.rc \
     vendor/oneplus/pys110/proprietary/odm/etc/init/vendor.oplus.hardware.biometrics.fingerprintpay@1.0-service.rc:$(TARGET_COPY_OUT_ODM)/etc/init/vendor.oplus.hardware.biometrics.fingerprintpay@1.0-service.rc \
     vendor/oneplus/pys110/proprietary/odm/etc/init/vendor.oplus.hardware.cammidasservice-V1-service.rc:$(TARGET_COPY_OUT_ODM)/etc/init/vendor.oplus.hardware.cammidasservice-V1-service.rc \
-    vendor/oneplus/pys110/proprietary/odm/etc/init/vendor.oplus.hardware.charger-V11-service.rc:$(TARGET_COPY_OUT_ODM)/etc/init/vendor.oplus.hardware.charger-V11-service.rc \
+    vendor/oneplus/pys110/proprietary/odm/etc/init/vendor.oplus.hardware.charger-V12-service.rc:$(TARGET_COPY_OUT_ODM)/etc/init/vendor.oplus.hardware.charger-V12-service.rc \
     vendor/oneplus/pys110/proprietary/odm/etc/init/vendor.oplus.hardware.cryptoeng@1.0-service_FDE.rc:$(TARGET_COPY_OUT_ODM)/etc/init/vendor.oplus.hardware.cryptoeng@1.0-service_FDE.rc \
     vendor/oneplus/pys110/proprietary/odm/etc/init/vendor.oplus.hardware.displaypanelfeature-service.rc:$(TARGET_COPY_OUT_ODM)/etc/init/vendor.oplus.hardware.displaypanelfeature-service.rc \
     vendor/oneplus/pys110/proprietary/odm/etc/init/vendor.oplus.hardware.eid@1.0-service.rc:$(TARGET_COPY_OUT_ODM)/etc/init/vendor.oplus.hardware.eid@1.0-service.rc \
@@ -1728,9 +1736,9 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/pys110/proprietary/odm/etc/init/vendor.oplus.hardware.nfcExtns-service.rc:$(TARGET_COPY_OUT_ODM)/etc/init/vendor.oplus.hardware.nfcExtns-service.rc \
     vendor/oneplus/pys110/proprietary/odm/etc/init/vendor.oplus.hardware.nfc_aidl-service.rc:$(TARGET_COPY_OUT_ODM)/etc/init/vendor.oplus.hardware.nfc_aidl-service.rc \
     vendor/oneplus/pys110/proprietary/odm/etc/init/vendor.oplus.hardware.olc2-service.rc:$(TARGET_COPY_OUT_ODM)/etc/init/vendor.oplus.hardware.olc2-service.rc \
+    vendor/oneplus/pys110/proprietary/odm/etc/init/vendor.oplus.hardware.olck_ca-service.rc:$(TARGET_COPY_OUT_ODM)/etc/init/vendor.oplus.hardware.olck_ca-service.rc \
     vendor/oneplus/pys110/proprietary/odm/etc/init/vendor.oplus.hardware.qrtr-lookup.rc:$(TARGET_COPY_OUT_ODM)/etc/init/vendor.oplus.hardware.qrtr-lookup.rc \
     vendor/oneplus/pys110/proprietary/odm/etc/init/vendor.oplus.hardware.riskdetect-V1-service.rc:$(TARGET_COPY_OUT_ODM)/etc/init/vendor.oplus.hardware.riskdetect-V1-service.rc \
-    vendor/oneplus/pys110/proprietary/odm/etc/init/vendor.oplus.hardware.rpmh-V1-service.rc:$(TARGET_COPY_OUT_ODM)/etc/init/vendor.oplus.hardware.rpmh-V1-service.rc \
     vendor/oneplus/pys110/proprietary/odm/etc/init/vendor.oplus.hardware.urcc-service.rc:$(TARGET_COPY_OUT_ODM)/etc/init/vendor.oplus.hardware.urcc-service.rc \
     vendor/oneplus/pys110/proprietary/odm/etc/init/vendor.oplus.hardware.wifi-aidl-service-mtk.rc:$(TARGET_COPY_OUT_ODM)/etc/init/vendor.oplus.hardware.wifi-aidl-service-mtk.rc \
     vendor/oneplus/pys110/proprietary/odm/etc/init/vendor.oplus.virtualcamera.provider.rc:$(TARGET_COPY_OUT_ODM)/etc/init/vendor.oplus.virtualcamera.provider.rc \
@@ -1745,6 +1753,10 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/pys110/proprietary/odm/etc/mipc_device_config.xml:$(TARGET_COPY_OUT_ODM)/etc/mipc_device_config.xml \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/SEC_THN31_FW_VTP.txt.bin_THN31_24706:$(TARGET_COPY_OUT_ODM)/etc/nfc/SEC_THN31_FW_VTP.txt.bin_THN31_24706 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/SEC_THN31_FW_VTP.txt.bin_THN31_25334:$(TARGET_COPY_OUT_ODM)/etc/nfc/SEC_THN31_FW_VTP.txt.bin_THN31_25334 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/SEC_THN31_FW_VTP.txt.bin_THN31_26231:$(TARGET_COPY_OUT_ODM)/etc/nfc/SEC_THN31_FW_VTP.txt.bin_THN31_26231 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/SEC_THN31_FW_VTP.txt.bin_THN31_26321:$(TARGET_COPY_OUT_ODM)/etc/nfc/SEC_THN31_FW_VTP.txt.bin_THN31_26321 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/SEC_THN31_FW_VTP.txt.bin_THN31_26632:$(TARGET_COPY_OUT_ODM)/etc/nfc/SEC_THN31_FW_VTP.txt.bin_THN31_26632 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/SEC_THN31_FW_VTP.txt.bin_THN31_26633:$(TARGET_COPY_OUT_ODM)/etc/nfc/SEC_THN31_FW_VTP.txt.bin_THN31_26633 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/SEC_THN31_FW_VTP.txt.bin_thn31_fw_D1_18:$(TARGET_COPY_OUT_ODM)/etc/nfc/SEC_THN31_FW_VTP.txt.bin_thn31_fw_D1_18 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/SEC_THN31_FW_VTP.txt.bin_thn31_fw_D1_19_03:$(TARGET_COPY_OUT_ODM)/etc/nfc/SEC_THN31_FW_VTP.txt.bin_thn31_fw_D1_19_03 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/SEC_THN31_FW_VTP.txt.bin_thn31_fw_D1_1A_02:$(TARGET_COPY_OUT_ODM)/etc/nfc/SEC_THN31_FW_VTP.txt.bin_thn31_fw_D1_1A_02 \
@@ -1756,6 +1768,9 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/SEC_THN31_FW_VTP.txt.bin_thn31f_fw_D2_12_2C:$(TARGET_COPY_OUT_ODM)/etc/nfc/SEC_THN31_FW_VTP.txt.bin_thn31f_fw_D2_12_2C \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/SEC_THN31_FW_VTP.txt.bin_thn31f_fw_D2_12_2E:$(TARGET_COPY_OUT_ODM)/etc/nfc/SEC_THN31_FW_VTP.txt.bin_thn31f_fw_D2_12_2E \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/SEC_THN31_FW_VTP.txt.bin_thn31f_fw_D2_12_30:$(TARGET_COPY_OUT_ODM)/etc/nfc/SEC_THN31_FW_VTP.txt.bin_thn31f_fw_D2_12_30 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/SEC_THN31_FW_VTP.txt.bin_thn31f_fw_D5_10_11:$(TARGET_COPY_OUT_ODM)/etc/nfc/SEC_THN31_FW_VTP.txt.bin_thn31f_fw_D5_10_11 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/SEC_THN31_FW_VTP.txt.bin_thn31tb3_fw_D7_10_04:$(TARGET_COPY_OUT_ODM)/etc/nfc/SEC_THN31_FW_VTP.txt.bin_thn31tb3_fw_D7_10_04 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/SEC_THN31_FW_VTP.txt.bin_thn31tb3_fw_D7_10_06:$(TARGET_COPY_OUT_ODM)/etc/nfc/SEC_THN31_FW_VTP.txt.bin_thn31tb3_fw_D7_10_06 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc-mtp-SN220.conf_22113:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc-mtp-SN220.conf_22113 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc-mtp-SN220.conf_23262:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc-mtp-SN220.conf_23262 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc-mtp-SN220.conf_23265:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc-mtp-SN220.conf_23265 \
@@ -1765,9 +1780,13 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc-mtp-SN220.conf_25677:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc-mtp-SN220.conf_25677 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc-mtp-SN220.conf_25694:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc-mtp-SN220.conf_25694 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc-mtp-SN220.conf_25712:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc-mtp-SN220.conf_25712 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc-mtp-SN220.conf_26261:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc-mtp-SN220.conf_26261 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc-mtp-SN220.conf_SN220E_24706:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc-mtp-SN220.conf_SN220E_24706 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc-mtp-SN220.conf_SN220E_24774:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc-mtp-SN220.conf_SN220E_24774 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc-mtp-SN220.conf_SN220E_25334:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc-mtp-SN220.conf_SN220E_25334 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc-mtp-SN220.conf_SN220E_26231:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc-mtp-SN220.conf_SN220E_26231 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc-mtp-SN220.conf_SN220E_26632:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc-mtp-SN220.conf_SN220E_26632 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc-mtp-SN220.conf_SN220E_26633:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc-mtp-SN220.conf_SN220E_26633 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc-nci.conf_22113:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc-nci.conf_22113 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc-nci.conf_23262:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc-nci.conf_23262 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc-nci.conf_23265:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc-nci.conf_23265 \
@@ -1777,14 +1796,27 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc-nci.conf_24781:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc-nci.conf_24781 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc-nci.conf_25051:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc-nci.conf_25051 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc-nci.conf_25069:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc-nci.conf_25069 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc-nci.conf_25085:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc-nci.conf_25085 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc-nci.conf_25331:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc-nci.conf_25331 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc-nci.conf_25335:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc-nci.conf_25335 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc-nci.conf_25677:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc-nci.conf_25677 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc-nci.conf_25694:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc-nci.conf_25694 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc-nci.conf_25712:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc-nci.conf_25712 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc-nci.conf_26232:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc-nci.conf_26232 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc-nci.conf_26261:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc-nci.conf_26261 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc-nci.conf_26323:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc-nci.conf_26323 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc-nci.conf_26895:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc-nci.conf_26895 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc-nci.conf_SN220E_24706:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc-nci.conf_SN220E_24706 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc-nci.conf_SN220E_24774:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc-nci.conf_SN220E_24774 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc-nci.conf_SN220E_25334:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc-nci.conf_SN220E_25334 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc-nci.conf_SN220E_26231:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc-nci.conf_SN220E_26231 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc-nci.conf_SN220E_26632:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc-nci.conf_SN220E_26632 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc-nci.conf_SN220E_26633:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc-nci.conf_SN220E_26633 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc-nci.conf_THN31_25334:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc-nci.conf_THN31_25334 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc-nci.conf_THN31_26231:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc-nci.conf_THN31_26231 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc-nci.conf_THN31_26321:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc-nci.conf_THN31_26321 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc-nci.conf_THN31_26632:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc-nci.conf_THN31_26632 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc-nci.conf_THN31_26633:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc-nci.conf_THN31_26633 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc-nxp.conf_24678:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc-nxp.conf_24678 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc-nxp_RF.conf_24678:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc-nxp_RF.conf_24678 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc-tms.conf_24051:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc-tms.conf_24051 \
@@ -1794,34 +1826,57 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc-tms.conf_24678:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc-tms.conf_24678 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc-tms.conf_25051:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc-tms.conf_25051 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc-tms.conf_25069:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc-tms.conf_25069 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc-tms.conf_25085:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc-tms.conf_25085 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc-tms.conf_25335:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc-tms.conf_25335 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc-tms.conf_25612:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc-tms.conf_25612 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc-tms.conf_25615:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc-tms.conf_25615 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc-tms.conf_26232:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc-tms.conf_26232 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc-tms.conf_26323:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc-tms.conf_26323 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc-tms.conf_26851:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc-tms.conf_26851 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc-tms.conf_26871:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc-tms.conf_26871 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc-tms.conf_26891:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc-tms.conf_26891 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc-tms.conf_26895:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc-tms.conf_26895 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc-tms.conf_THN31_24706:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc-tms.conf_THN31_24706 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc-tms.conf_THN31_25334:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc-tms.conf_THN31_25334 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc-tms.conf_THN31_26231:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc-tms.conf_THN31_26231 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc-tms.conf_THN31_26321:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc-tms.conf_THN31_26321 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc-tms.conf_THN31_26632:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc-tms.conf_THN31_26632 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc-tms.conf_THN31_26633:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc-tms.conf_THN31_26633 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc-tms_RF_EC2.conf_24051:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc-tms_RF_EC2.conf_24051 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc-tms_RF_EC2.conf_24606:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc-tms_RF_EC2.conf_24606 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc-tms_RF_EC2.conf_24608:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc-tms_RF_EC2.conf_24608 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc-tms_RF_EC2.conf_24626:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc-tms_RF_EC2.conf_24626 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc-tms_RF_EC2.conf_25051:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc-tms_RF_EC2.conf_25051 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc-tms_RF_EC2.conf_25069:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc-tms_RF_EC2.conf_25069 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc-tms_RF_EC2.conf_25085:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc-tms_RF_EC2.conf_25085 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc-tms_RF_EC2.conf_25612:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc-tms_RF_EC2.conf_25612 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc-tms_RF_EC2.conf_25615:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc-tms_RF_EC2.conf_25615 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc-tms_RF_EC2.conf_26232:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc-tms_RF_EC2.conf_26232 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc-tms_RF_EC2.conf_26323:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc-tms_RF_EC2.conf_26323 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc-tms_RF_EC2.conf_26851:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc-tms_RF_EC2.conf_26851 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc-tms_RF_EC2.conf_26871:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc-tms_RF_EC2.conf_26871 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc-tms_RF_GB1.conf_24678:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc-tms_RF_GB1.conf_24678 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc-tms_RF_GB1.conf_THN31_24706:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc-tms_RF_GB1.conf_THN31_24706 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc-tms_RF_GC2.conf_25335:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc-tms_RF_GC2.conf_25335 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc-tms_RF_GC2.conf_26895:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc-tms_RF_GC2.conf_26895 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc-tms_RF_GC2.conf_THN31_25334:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc-tms_RF_GC2.conf_THN31_25334 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc-tms_RF_GC2.conf_THN31_26231:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc-tms_RF_GC2.conf_THN31_26231 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc-tms_RF_GC2.conf_THN31_26321:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc-tms_RF_GC2.conf_THN31_26321 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc-tms_RF_GC2.conf_THN31_26632:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc-tms_RF_GC2.conf_THN31_26632 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc-tms_RF_GC2.conf_THN31_26633:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc-tms_RF_GC2.conf_THN31_26633 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc-tms_RF_TB3.conf_26891:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc-tms_RF_TB3.conf_26891 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_SuperCard_config.conf_24035:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_SuperCard_config.conf_24035 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_SuperCard_config.conf_24051:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_SuperCard_config.conf_24051 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_SuperCard_config.conf_24781:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_SuperCard_config.conf_24781 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_SuperCard_config.conf_25051:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_SuperCard_config.conf_25051 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_SuperCard_config.conf_25069:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_SuperCard_config.conf_25069 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_SuperCard_config.conf_25085:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_SuperCard_config.conf_25085 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_SuperCard_config.conf_25612:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_SuperCard_config.conf_25612 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_SuperCard_config.conf_25615:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_SuperCard_config.conf_25615 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_SuperCard_config.conf_25677:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_SuperCard_config.conf_25677 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_SuperCard_config.conf_25694:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_SuperCard_config.conf_25694 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_SuperCard_config.conf_25712:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_SuperCard_config.conf_25712 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_SuperCard_config.conf_26261:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_SuperCard_config.conf_26261 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_accesscard_config.conf_22113:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_accesscard_config.conf_22113 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_accesscard_config.conf_24035:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_accesscard_config.conf_24035 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_accesscard_config.conf_24051:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_accesscard_config.conf_24051 \
@@ -1832,27 +1887,47 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_accesscard_config.conf_24781:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_accesscard_config.conf_24781 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_accesscard_config.conf_25051:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_accesscard_config.conf_25051 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_accesscard_config.conf_25069:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_accesscard_config.conf_25069 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_accesscard_config.conf_25085:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_accesscard_config.conf_25085 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_accesscard_config.conf_25331:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_accesscard_config.conf_25331 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_accesscard_config.conf_25335:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_accesscard_config.conf_25335 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_accesscard_config.conf_25612:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_accesscard_config.conf_25612 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_accesscard_config.conf_25615:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_accesscard_config.conf_25615 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_accesscard_config.conf_25677:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_accesscard_config.conf_25677 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_accesscard_config.conf_25694:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_accesscard_config.conf_25694 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_accesscard_config.conf_25712:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_accesscard_config.conf_25712 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_accesscard_config.conf_26232:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_accesscard_config.conf_26232 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_accesscard_config.conf_26261:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_accesscard_config.conf_26261 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_accesscard_config.conf_26323:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_accesscard_config.conf_26323 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_accesscard_config.conf_26851:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_accesscard_config.conf_26851 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_accesscard_config.conf_26871:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_accesscard_config.conf_26871 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_accesscard_config.conf_26891:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_accesscard_config.conf_26891 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_accesscard_config.conf_26895:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_accesscard_config.conf_26895 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_accesscard_config.conf_SN220E_24706:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_accesscard_config.conf_SN220E_24706 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_accesscard_config.conf_SN220E_24774:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_accesscard_config.conf_SN220E_24774 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_accesscard_config.conf_SN220E_25334:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_accesscard_config.conf_SN220E_25334 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_accesscard_config.conf_SN220E_26231:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_accesscard_config.conf_SN220E_26231 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_accesscard_config.conf_SN220E_26632:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_accesscard_config.conf_SN220E_26632 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_accesscard_config.conf_SN220E_26633:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_accesscard_config.conf_SN220E_26633 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_accesscard_config.conf_THN31_24706:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_accesscard_config.conf_THN31_24706 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_accesscard_config.conf_THN31_25334:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_accesscard_config.conf_THN31_25334 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_accesscard_config.conf_THN31_26231:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_accesscard_config.conf_THN31_26231 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_accesscard_config.conf_THN31_26321:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_accesscard_config.conf_THN31_26321 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_accesscard_config.conf_THN31_26632:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_accesscard_config.conf_THN31_26632 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_accesscard_config.conf_THN31_26633:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_accesscard_config.conf_THN31_26633 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_accesscard_index0_config.conf_22113:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_accesscard_index0_config.conf_22113 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_accesscard_index0_config.conf_24035:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_accesscard_index0_config.conf_24035 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_accesscard_index0_config.conf_24626:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_accesscard_index0_config.conf_24626 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_accesscard_index0_config.conf_25051:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_accesscard_index0_config.conf_25051 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_accesscard_index0_config.conf_25069:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_accesscard_index0_config.conf_25069 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_accesscard_index0_config.conf_25085:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_accesscard_index0_config.conf_25085 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_accesscard_index0_config.conf_25612:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_accesscard_index0_config.conf_25612 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_accesscard_index0_config.conf_25615:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_accesscard_index0_config.conf_25615 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_accesscard_index0_config.conf_26232:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_accesscard_index0_config.conf_26232 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_accesscard_index0_config.conf_26261:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_accesscard_index0_config.conf_26261 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_accesscard_index0_config.conf_26323:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_accesscard_index0_config.conf_26323 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_accesscard_index0_config.conf_26851:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_accesscard_index0_config.conf_26851 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_accesscard_index0_config.conf_26871:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_accesscard_index0_config.conf_26871 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_accesscard_index0_config.conf_26891:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_accesscard_index0_config.conf_26891 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_accesscard_index0_config.conf_SN220E_24706:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_accesscard_index0_config.conf_SN220E_24706 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_accesscard_index0_config.conf_SN220E_24774:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_accesscard_index0_config.conf_SN220E_24774 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_accesscard_index1_config.conf_22113:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_accesscard_index1_config.conf_22113 \
@@ -1860,15 +1935,23 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_accesscard_index1_config.conf_24626:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_accesscard_index1_config.conf_24626 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_accesscard_index1_config.conf_25051:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_accesscard_index1_config.conf_25051 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_accesscard_index1_config.conf_25069:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_accesscard_index1_config.conf_25069 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_accesscard_index1_config.conf_25085:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_accesscard_index1_config.conf_25085 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_accesscard_index1_config.conf_25612:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_accesscard_index1_config.conf_25612 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_accesscard_index1_config.conf_25615:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_accesscard_index1_config.conf_25615 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_accesscard_index1_config.conf_26232:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_accesscard_index1_config.conf_26232 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_accesscard_index1_config.conf_26261:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_accesscard_index1_config.conf_26261 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_accesscard_index1_config.conf_26323:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_accesscard_index1_config.conf_26323 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_accesscard_index1_config.conf_26851:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_accesscard_index1_config.conf_26851 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_accesscard_index1_config.conf_26871:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_accesscard_index1_config.conf_26871 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_accesscard_index1_config.conf_26891:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_accesscard_index1_config.conf_26891 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_accesscard_index1_config.conf_SN220E_24706:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_accesscard_index1_config.conf_SN220E_24706 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_accesscard_index1_config.conf_SN220E_24774:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_accesscard_index1_config.conf_SN220E_24774 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_accesscard_index2_config.conf_22113:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_accesscard_index2_config.conf_22113 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_accesscard_index2_config.conf_24035:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_accesscard_index2_config.conf_24035 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_accesscard_index2_config.conf_25085:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_accesscard_index2_config.conf_25085 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_accesscard_index2_config.conf_25615:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_accesscard_index2_config.conf_25615 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_accesscard_index2_config.conf_26232:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_accesscard_index2_config.conf_26232 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_accesscard_index2_config.conf_26323:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_accesscard_index2_config.conf_26323 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_accesscard_index2_config.conf_26871:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_accesscard_index2_config.conf_26871 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_accesscard_index2_config.conf_SN220E_24706:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_accesscard_index2_config.conf_SN220E_24706 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_accesscard_index2_config.conf_SN220E_24774:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_accesscard_index2_config.conf_SN220E_24774 \
@@ -1888,29 +1971,44 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_car_config.conf_24626:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_car_config.conf_24626 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_car_config.conf_25051:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_car_config.conf_25051 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_car_config.conf_25069:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_car_config.conf_25069 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_car_config.conf_25085:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_car_config.conf_25085 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_car_config.conf_25612:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_car_config.conf_25612 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_car_config.conf_25615:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_car_config.conf_25615 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_car_config.conf_26232:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_car_config.conf_26232 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_car_config.conf_26261:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_car_config.conf_26261 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_car_config.conf_26323:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_car_config.conf_26323 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_car_config.conf_26851:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_car_config.conf_26851 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_car_config.conf_26871:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_car_config.conf_26871 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_car_config.conf_26891:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_car_config.conf_26891 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_car_config.conf_26895:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_car_config.conf_26895 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_car_config.conf_THN31_26632:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_car_config.conf_THN31_26632 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_car_config.conf_THN31_26633:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_car_config.conf_THN31_26633 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_changchun_config.conf_24626:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_changchun_config.conf_24626 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_changchun_config.conf_26851:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_changchun_config.conf_26851 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_changsha_SuperCard_config.conf_24051:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_changsha_SuperCard_config.conf_24051 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_changsha_SuperCard_config.conf_25051:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_changsha_SuperCard_config.conf_25051 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_changsha_SuperCard_config.conf_25069:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_changsha_SuperCard_config.conf_25069 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_changsha_SuperCard_config.conf_25085:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_changsha_SuperCard_config.conf_25085 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_changsha_SuperCard_config.conf_25612:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_changsha_SuperCard_config.conf_25612 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_changsha_SuperCard_config.conf_25615:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_changsha_SuperCard_config.conf_25615 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_changsha_config.conf_24051:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_changsha_config.conf_24051 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_changsha_config.conf_24606:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_changsha_config.conf_24606 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_changsha_config.conf_24608:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_changsha_config.conf_24608 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_changsha_config.conf_24626:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_changsha_config.conf_24626 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_changsha_config.conf_25051:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_changsha_config.conf_25051 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_changsha_config.conf_25069:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_changsha_config.conf_25069 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_changsha_config.conf_25085:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_changsha_config.conf_25085 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_changsha_config.conf_25612:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_changsha_config.conf_25612 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_changsha_config.conf_25615:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_changsha_config.conf_25615 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_changsha_config.conf_26232:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_changsha_config.conf_26232 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_changsha_config.conf_26323:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_changsha_config.conf_26323 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_changsha_config.conf_26851:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_changsha_config.conf_26851 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_changsha_config.conf_26871:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_changsha_config.conf_26871 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_changsha_config.conf_26891:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_changsha_config.conf_26891 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_changzhou_config.conf_24626:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_changzhou_config.conf_24626 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_chengdu_config.conf_24626:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_chengdu_config.conf_24626 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_chengdu_config.conf_26871:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_chengdu_config.conf_26871 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_chongqing_config.conf_24035:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_chongqing_config.conf_24035 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_chongqing_config.conf_24626:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_chongqing_config.conf_24626 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_dalian_config.conf_24626:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_dalian_config.conf_24626 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_default_config.conf_22113:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_default_config.conf_22113 \
@@ -1925,35 +2023,57 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_default_config.conf_24781:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_default_config.conf_24781 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_default_config.conf_25051:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_default_config.conf_25051 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_default_config.conf_25069:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_default_config.conf_25069 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_default_config.conf_25085:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_default_config.conf_25085 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_default_config.conf_25331:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_default_config.conf_25331 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_default_config.conf_25335:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_default_config.conf_25335 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_default_config.conf_25612:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_default_config.conf_25612 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_default_config.conf_25615:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_default_config.conf_25615 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_default_config.conf_25677:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_default_config.conf_25677 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_default_config.conf_25694:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_default_config.conf_25694 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_default_config.conf_25712:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_default_config.conf_25712 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_default_config.conf_26232:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_default_config.conf_26232 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_default_config.conf_26261:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_default_config.conf_26261 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_default_config.conf_26323:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_default_config.conf_26323 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_default_config.conf_26851:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_default_config.conf_26851 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_default_config.conf_26871:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_default_config.conf_26871 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_default_config.conf_26891:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_default_config.conf_26891 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_default_config.conf_26895:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_default_config.conf_26895 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_default_config.conf_SN220E_24706:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_default_config.conf_SN220E_24706 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_default_config.conf_SN220E_24774:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_default_config.conf_SN220E_24774 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_default_config.conf_SN220E_25334:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_default_config.conf_SN220E_25334 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_default_config.conf_SN220E_26231:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_default_config.conf_SN220E_26231 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_default_config.conf_SN220E_26632:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_default_config.conf_SN220E_26632 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_default_config.conf_SN220E_26633:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_default_config.conf_SN220E_26633 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_default_config.conf_THN31_24706:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_default_config.conf_THN31_24706 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_default_config.conf_THN31_25334:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_default_config.conf_THN31_25334 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_default_config.conf_THN31_26231:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_default_config.conf_THN31_26231 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_default_config.conf_THN31_26321:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_default_config.conf_THN31_26321 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_default_config.conf_THN31_26632:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_default_config.conf_THN31_26632 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_default_config.conf_THN31_26633:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_default_config.conf_THN31_26633 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_dongguan_config.conf_24626:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_dongguan_config.conf_24626 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_fuzhou_config.conf_24626:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_fuzhou_config.conf_24626 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_ganzhou_config.conf_24626:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_ganzhou_config.conf_24626 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_guangzhou_SuperCard_config.conf_24051:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_guangzhou_SuperCard_config.conf_24051 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_guangzhou_SuperCard_config.conf_25051:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_guangzhou_SuperCard_config.conf_25051 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_guangzhou_SuperCard_config.conf_25069:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_guangzhou_SuperCard_config.conf_25069 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_guangzhou_SuperCard_config.conf_25085:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_guangzhou_SuperCard_config.conf_25085 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_guangzhou_SuperCard_config.conf_25612:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_guangzhou_SuperCard_config.conf_25612 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_guangzhou_SuperCard_config.conf_25615:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_guangzhou_SuperCard_config.conf_25615 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_guangzhou_config.conf_24051:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_guangzhou_config.conf_24051 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_guangzhou_config.conf_24606:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_guangzhou_config.conf_24606 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_guangzhou_config.conf_24608:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_guangzhou_config.conf_24608 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_guangzhou_config.conf_24626:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_guangzhou_config.conf_24626 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_guangzhou_config.conf_25051:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_guangzhou_config.conf_25051 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_guangzhou_config.conf_25069:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_guangzhou_config.conf_25069 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_guangzhou_config.conf_25085:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_guangzhou_config.conf_25085 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_guangzhou_config.conf_25612:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_guangzhou_config.conf_25612 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_guangzhou_config.conf_25615:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_guangzhou_config.conf_25615 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_guangzhou_config.conf_26232:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_guangzhou_config.conf_26232 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_guangzhou_config.conf_26323:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_guangzhou_config.conf_26323 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_guangzhou_config.conf_26851:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_guangzhou_config.conf_26851 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_guangzhou_config.conf_26871:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_guangzhou_config.conf_26871 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_guangzhou_config.conf_26891:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_guangzhou_config.conf_26891 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_guiyang_config.conf_24035:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_guiyang_config.conf_24035 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_guiyang_config.conf_24626:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_guiyang_config.conf_24626 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_haerbin_config.conf_24035:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_haerbin_config.conf_24035 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_haerbin_config.conf_24626:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_haerbin_config.conf_24626 \
@@ -1963,7 +2083,9 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_hefei_SuperCard_config.conf_24051:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_hefei_SuperCard_config.conf_24051 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_hefei_SuperCard_config.conf_25051:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_hefei_SuperCard_config.conf_25051 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_hefei_SuperCard_config.conf_25069:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_hefei_SuperCard_config.conf_25069 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_hefei_SuperCard_config.conf_25085:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_hefei_SuperCard_config.conf_25085 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_hefei_SuperCard_config.conf_25612:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_hefei_SuperCard_config.conf_25612 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_hefei_SuperCard_config.conf_25615:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_hefei_SuperCard_config.conf_25615 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_hefei_config.conf_22113:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_hefei_config.conf_22113 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_hefei_config.conf_24035:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_hefei_config.conf_24035 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_hefei_config.conf_24051:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_hefei_config.conf_24051 \
@@ -1972,10 +2094,14 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_hefei_config.conf_24626:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_hefei_config.conf_24626 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_hefei_config.conf_25051:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_hefei_config.conf_25051 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_hefei_config.conf_25069:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_hefei_config.conf_25069 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_hefei_config.conf_25085:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_hefei_config.conf_25085 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_hefei_config.conf_25612:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_hefei_config.conf_25612 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_hefei_config.conf_25615:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_hefei_config.conf_25615 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_hefei_config.conf_26232:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_hefei_config.conf_26232 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_hefei_config.conf_26323:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_hefei_config.conf_26323 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_hefei_config.conf_26851:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_hefei_config.conf_26851 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_hefei_config.conf_26871:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_hefei_config.conf_26871 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_hefei_config.conf_26891:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_hefei_config.conf_26891 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_jinan_config.conf_24626:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_jinan_config.conf_24626 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_jinhua_config.conf_24626:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_jinhua_config.conf_24626 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_kunming_config.conf_24626:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_kunming_config.conf_24626 \
@@ -1986,19 +2112,29 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_nanjing_SuperCard_config.conf_24051:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_nanjing_SuperCard_config.conf_24051 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_nanjing_SuperCard_config.conf_25051:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_nanjing_SuperCard_config.conf_25051 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_nanjing_SuperCard_config.conf_25069:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_nanjing_SuperCard_config.conf_25069 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_nanjing_SuperCard_config.conf_25085:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_nanjing_SuperCard_config.conf_25085 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_nanjing_SuperCard_config.conf_25612:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_nanjing_SuperCard_config.conf_25612 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_nanjing_SuperCard_config.conf_25615:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_nanjing_SuperCard_config.conf_25615 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_nanjing_config.conf_24051:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_nanjing_config.conf_24051 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_nanjing_config.conf_24606:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_nanjing_config.conf_24606 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_nanjing_config.conf_24608:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_nanjing_config.conf_24608 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_nanjing_config.conf_24626:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_nanjing_config.conf_24626 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_nanjing_config.conf_25051:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_nanjing_config.conf_25051 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_nanjing_config.conf_25069:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_nanjing_config.conf_25069 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_nanjing_config.conf_25085:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_nanjing_config.conf_25085 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_nanjing_config.conf_25612:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_nanjing_config.conf_25612 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_nanjing_config.conf_25615:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_nanjing_config.conf_25615 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_nanjing_config.conf_26232:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_nanjing_config.conf_26232 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_nanjing_config.conf_26323:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_nanjing_config.conf_26323 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_nanjing_config.conf_26851:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_nanjing_config.conf_26851 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_nanjing_config.conf_26871:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_nanjing_config.conf_26871 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_nanjing_config.conf_26891:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_nanjing_config.conf_26891 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_nanning_SuperCard_config.conf_25085:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_nanning_SuperCard_config.conf_25085 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_nanning_config.conf_24626:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_nanning_config.conf_24626 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_nanning_config.conf_25085:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_nanning_config.conf_25085 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_nanning_config.conf_26323:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_nanning_config.conf_26323 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_nanning_config.conf_26851:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_nanning_config.conf_26851 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_nanning_config.conf_26891:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_nanning_config.conf_26891 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_nantong_config.conf_26851:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_nantong_config.conf_26851 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_nantong_config.conf_26871:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_nantong_config.conf_26871 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_ningbo_SuperCard_config.conf_25051:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_ningbo_SuperCard_config.conf_25051 \
@@ -2008,6 +2144,7 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_ningbo_config.conf_25069:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_ningbo_config.conf_25069 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_qingdao_config.conf_24626:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_qingdao_config.conf_24626 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_shanghai_SuperCard_config.conf_25612:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_shanghai_SuperCard_config.conf_25612 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_shanghai_SuperCard_config.conf_25615:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_shanghai_SuperCard_config.conf_25615 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_shanghai_config.conf_24606:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_shanghai_config.conf_24606 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_shanghai_config.conf_24608:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_shanghai_config.conf_24608 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_shanghai_config.conf_24626:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_shanghai_config.conf_24626 \
@@ -2016,26 +2153,38 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_shanghai_config.conf_26851:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_shanghai_config.conf_26851 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_shanghai_config.conf_26871:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_shanghai_config.conf_26871 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_shaoxing_config.conf_24626:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_shaoxing_config.conf_24626 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_shenyang_SuperCard_config.conf_25085:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_shenyang_SuperCard_config.conf_25085 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_shenyang_config.conf_24626:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_shenyang_config.conf_24626 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_shenyang_config.conf_25085:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_shenyang_config.conf_25085 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_shenyang_config.conf_26232:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_shenyang_config.conf_26232 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_shenyang_config.conf_26323:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_shenyang_config.conf_26323 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_shenyang_config.conf_26851:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_shenyang_config.conf_26851 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_shenyang_config.conf_26871:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_shenyang_config.conf_26871 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_shenyang_config.conf_26891:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_shenyang_config.conf_26891 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_shenzhen_config.conf_24626:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_shenzhen_config.conf_24626 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_shijiazhuang_config.conf_24626:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_shijiazhuang_config.conf_24626 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_suqian_config.conf_24626:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_suqian_config.conf_24626 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_suzhou_SuperCard_config.conf_24051:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_suzhou_SuperCard_config.conf_24051 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_suzhou_SuperCard_config.conf_25051:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_suzhou_SuperCard_config.conf_25051 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_suzhou_SuperCard_config.conf_25069:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_suzhou_SuperCard_config.conf_25069 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_suzhou_SuperCard_config.conf_25085:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_suzhou_SuperCard_config.conf_25085 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_suzhou_SuperCard_config.conf_25612:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_suzhou_SuperCard_config.conf_25612 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_suzhou_SuperCard_config.conf_25615:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_suzhou_SuperCard_config.conf_25615 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_suzhou_config.conf_24035:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_suzhou_config.conf_24035 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_suzhou_config.conf_24051:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_suzhou_config.conf_24051 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_suzhou_config.conf_24606:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_suzhou_config.conf_24606 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_suzhou_config.conf_24608:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_suzhou_config.conf_24608 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_suzhou_config.conf_24626:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_suzhou_config.conf_24626 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_suzhou_config.conf_25051:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_suzhou_config.conf_25051 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_suzhou_config.conf_25069:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_suzhou_config.conf_25069 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_suzhou_config.conf_25085:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_suzhou_config.conf_25085 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_suzhou_config.conf_25612:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_suzhou_config.conf_25612 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_suzhou_config.conf_25615:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_suzhou_config.conf_25615 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_suzhou_config.conf_26232:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_suzhou_config.conf_26232 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_suzhou_config.conf_26323:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_suzhou_config.conf_26323 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_suzhou_config.conf_26851:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_suzhou_config.conf_26851 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_suzhou_config.conf_26871:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_suzhou_config.conf_26871 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_suzhou_config.conf_26891:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_suzhou_config.conf_26891 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_taizhou_config.conf_24626:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_taizhou_config.conf_24626 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_tap_config.conf_23262:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_tap_config.conf_23262 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_tap_config.conf_23265:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_tap_config.conf_23265 \
@@ -2048,35 +2197,60 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_tap_config.conf_24781:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_tap_config.conf_24781 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_tap_config.conf_25051:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_tap_config.conf_25051 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_tap_config.conf_25069:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_tap_config.conf_25069 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_tap_config.conf_25085:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_tap_config.conf_25085 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_tap_config.conf_25331:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_tap_config.conf_25331 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_tap_config.conf_25335:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_tap_config.conf_25335 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_tap_config.conf_25612:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_tap_config.conf_25612 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_tap_config.conf_25615:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_tap_config.conf_25615 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_tap_config.conf_25677:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_tap_config.conf_25677 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_tap_config.conf_25694:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_tap_config.conf_25694 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_tap_config.conf_25712:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_tap_config.conf_25712 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_tap_config.conf_26232:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_tap_config.conf_26232 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_tap_config.conf_26261:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_tap_config.conf_26261 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_tap_config.conf_26323:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_tap_config.conf_26323 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_tap_config.conf_26851:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_tap_config.conf_26851 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_tap_config.conf_26891:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_tap_config.conf_26891 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_tap_config.conf_26895:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_tap_config.conf_26895 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_tap_config.conf_SN220E_24706:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_tap_config.conf_SN220E_24706 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_tap_config.conf_SN220E_24774:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_tap_config.conf_SN220E_24774 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_tap_config.conf_SN220E_25334:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_tap_config.conf_SN220E_25334 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_tap_config.conf_SN220E_26231:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_tap_config.conf_SN220E_26231 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_tap_config.conf_SN220E_26632:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_tap_config.conf_SN220E_26632 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_tap_config.conf_SN220E_26633:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_tap_config.conf_SN220E_26633 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_tap_config.conf_THN31_25334:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_tap_config.conf_THN31_25334 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_tap_config.conf_THN31_26231:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_tap_config.conf_THN31_26231 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_tap_config.conf_THN31_26321:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_tap_config.conf_THN31_26321 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_tap_config.conf_THN31_26632:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_tap_config.conf_THN31_26632 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_tap_config.conf_THN31_26633:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_tap_config.conf_THN31_26633 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_tianjin_SuperCard_config.conf_25085:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_tianjin_SuperCard_config.conf_25085 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_tianjin_config.conf_24626:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_tianjin_config.conf_24626 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_tianjin_config.conf_25085:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_tianjin_config.conf_25085 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_tianjin_config.conf_26323:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_tianjin_config.conf_26323 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_weifang_config.conf_24626:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_weifang_config.conf_24626 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_wuhan_config.conf_24626:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_wuhan_config.conf_24626 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_wulumuqi_config.conf_24626:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_wulumuqi_config.conf_24626 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_wuxi_SuperCard_config.conf_24051:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_wuxi_SuperCard_config.conf_24051 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_wuxi_SuperCard_config.conf_25051:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_wuxi_SuperCard_config.conf_25051 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_wuxi_SuperCard_config.conf_25069:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_wuxi_SuperCard_config.conf_25069 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_wuxi_SuperCard_config.conf_25085:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_wuxi_SuperCard_config.conf_25085 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_wuxi_SuperCard_config.conf_25612:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_wuxi_SuperCard_config.conf_25612 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_wuxi_SuperCard_config.conf_25615:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_wuxi_SuperCard_config.conf_25615 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_wuxi_config.conf_24051:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_wuxi_config.conf_24051 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_wuxi_config.conf_24606:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_wuxi_config.conf_24606 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_wuxi_config.conf_24608:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_wuxi_config.conf_24608 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_wuxi_config.conf_24626:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_wuxi_config.conf_24626 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_wuxi_config.conf_25051:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_wuxi_config.conf_25051 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_wuxi_config.conf_25069:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_wuxi_config.conf_25069 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_wuxi_config.conf_25085:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_wuxi_config.conf_25085 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_wuxi_config.conf_25612:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_wuxi_config.conf_25612 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_wuxi_config.conf_25615:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_wuxi_config.conf_25615 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_wuxi_config.conf_26232:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_wuxi_config.conf_26232 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_wuxi_config.conf_26323:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_wuxi_config.conf_26323 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_wuxi_config.conf_26851:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_wuxi_config.conf_26851 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_wuxi_config.conf_26871:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_wuxi_config.conf_26871 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_wuxi_config.conf_26891:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_wuxi_config.conf_26891 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_xiamen_SuperCard_config.conf_25612:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_xiamen_SuperCard_config.conf_25612 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_xiamen_SuperCard_config.conf_25615:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_xiamen_SuperCard_config.conf_25615 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_xiamen_config.conf_24606:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_xiamen_config.conf_24606 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_xiamen_config.conf_24608:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_xiamen_config.conf_24608 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_xiamen_config.conf_24626:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_xiamen_config.conf_24626 \
@@ -2094,17 +2268,23 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_zhengzhou_SuperCard_config.conf_24051:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_zhengzhou_SuperCard_config.conf_24051 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_zhengzhou_SuperCard_config.conf_25051:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_zhengzhou_SuperCard_config.conf_25051 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_zhengzhou_SuperCard_config.conf_25069:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_zhengzhou_SuperCard_config.conf_25069 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_zhengzhou_SuperCard_config.conf_25085:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_zhengzhou_SuperCard_config.conf_25085 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_zhengzhou_SuperCard_config.conf_25612:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_zhengzhou_SuperCard_config.conf_25612 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_zhengzhou_SuperCard_config.conf_25615:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_zhengzhou_SuperCard_config.conf_25615 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_zhengzhou_config.conf_24051:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_zhengzhou_config.conf_24051 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_zhengzhou_config.conf_24606:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_zhengzhou_config.conf_24606 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_zhengzhou_config.conf_24608:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_zhengzhou_config.conf_24608 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_zhengzhou_config.conf_24626:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_zhengzhou_config.conf_24626 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_zhengzhou_config.conf_25051:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_zhengzhou_config.conf_25051 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_zhengzhou_config.conf_25069:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_zhengzhou_config.conf_25069 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_zhengzhou_config.conf_25085:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_zhengzhou_config.conf_25085 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_zhengzhou_config.conf_25612:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_zhengzhou_config.conf_25612 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_zhengzhou_config.conf_25615:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_zhengzhou_config.conf_25615 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_zhengzhou_config.conf_26232:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_zhengzhou_config.conf_26232 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_zhengzhou_config.conf_26323:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_zhengzhou_config.conf_26323 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_zhengzhou_config.conf_26851:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_zhengzhou_config.conf_26851 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_zhengzhou_config.conf_26871:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_zhengzhou_config.conf_26871 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_zhengzhou_config.conf_26891:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_zhengzhou_config.conf_26891 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/libnfc_zhenjiang_config.conf_24626:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc_zhenjiang_config.conf_24626 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/nfc_conf_ref:$(TARGET_COPY_OUT_ODM)/etc/nfc/nfc_conf_ref \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/nfc_fw_ref:$(TARGET_COPY_OUT_ODM)/etc/nfc/nfc_fw_ref \
@@ -2117,6 +2297,9 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/sn220u.bin_SN220E_24706:$(TARGET_COPY_OUT_ODM)/etc/nfc/sn220u.bin_SN220E_24706 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/sn220u.bin_SN220E_24774:$(TARGET_COPY_OUT_ODM)/etc/nfc/sn220u.bin_SN220E_24774 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/sn220u.bin_SN220E_25334:$(TARGET_COPY_OUT_ODM)/etc/nfc/sn220u.bin_SN220E_25334 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/sn220u.bin_SN220E_26231:$(TARGET_COPY_OUT_ODM)/etc/nfc/sn220u.bin_SN220E_26231 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/sn220u.bin_SN220E_26632:$(TARGET_COPY_OUT_ODM)/etc/nfc/sn220u.bin_SN220E_26632 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/sn220u.bin_SN220E_26633:$(TARGET_COPY_OUT_ODM)/etc/nfc/sn220u.bin_SN220E_26633 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/sn220u.bin_sn220tu_fw_01_01_23:$(TARGET_COPY_OUT_ODM)/etc/nfc/sn220u.bin_sn220tu_fw_01_01_23 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/sn220u.bin_sn220tu_fw_01_01_2B:$(TARGET_COPY_OUT_ODM)/etc/nfc/sn220u.bin_sn220tu_fw_01_01_2B \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/sn220u.bin_sn220tu_fw_01_01_30:$(TARGET_COPY_OUT_ODM)/etc/nfc/sn220u.bin_sn220tu_fw_01_01_30 \
@@ -2126,6 +2309,10 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/sn220u.bin_sn220tu_fw_01_01_3F:$(TARGET_COPY_OUT_ODM)/etc/nfc/sn220u.bin_sn220tu_fw_01_01_3F \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/sn220u.bin_sn220tu_fw_01_01_44:$(TARGET_COPY_OUT_ODM)/etc/nfc/sn220u.bin_sn220tu_fw_01_01_44 \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/sn220u.bin_sn220tu_fw_01_01_45:$(TARGET_COPY_OUT_ODM)/etc/nfc/sn220u.bin_sn220tu_fw_01_01_45 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/sn220u.bin_sn220tu_fw_01_01_47:$(TARGET_COPY_OUT_ODM)/etc/nfc/sn220u.bin_sn220tu_fw_01_01_47 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/sn300u.bin_sn300_fw_02_20_51:$(TARGET_COPY_OUT_ODM)/etc/nfc/sn300u.bin_sn300_fw_02_20_51 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/sn300u.bin_sn300_fw_02_20_55:$(TARGET_COPY_OUT_ODM)/etc/nfc/sn300u.bin_sn300_fw_02_20_55 \
+    vendor/oneplus/pys110/proprietary/odm/etc/nfc/sn300u.bin_sn330tu_fw_02_20_4F:$(TARGET_COPY_OUT_ODM)/etc/nfc/sn300u.bin_sn330tu_fw_02_20_4F \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/st21nfc_fw.bin_st21h:$(TARGET_COPY_OUT_ODM)/etc/nfc/st21nfc_fw.bin_st21h \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/st21nfc_fw7.bin_st21h:$(TARGET_COPY_OUT_ODM)/etc/nfc/st21nfc_fw7.bin_st21h \
     vendor/oneplus/pys110/proprietary/odm/etc/nfc/tdt/thn31_tdt_current.txt:$(TARGET_COPY_OUT_ODM)/etc/nfc/tdt/thn31_tdt_current.txt \
@@ -2159,6 +2346,8 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/pys110/proprietary/odm/etc/p_b_a0012_backlight_data.xml:$(TARGET_COPY_OUT_ODM)/etc/p_b_a0012_backlight_data.xml \
     vendor/oneplus/pys110/proprietary/odm/etc/permissions/android.hardware.sensor.light.xml:$(TARGET_COPY_OUT_ODM)/etc/permissions/android.hardware.sensor.light.xml \
     vendor/oneplus/pys110/proprietary/odm/etc/permissions/android.hardware.sensor.proximity.xml:$(TARGET_COPY_OUT_ODM)/etc/permissions/android.hardware.sensor.proximity.xml \
+    vendor/oneplus/pys110/proprietary/odm/etc/permissions/android.software.opengles.deqp.level.xml:$(TARGET_COPY_OUT_ODM)/etc/permissions/android.software.opengles.deqp.level.xml \
+    vendor/oneplus/pys110/proprietary/odm/etc/permissions/android.software.vulkan.deqp.level.xml:$(TARGET_COPY_OUT_ODM)/etc/permissions/android.software.vulkan.deqp.level.xml \
     vendor/oneplus/pys110/proprietary/odm/etc/permissions/com.oplus.features_tp.xml:$(TARGET_COPY_OUT_ODM)/etc/permissions/com.oplus.features_tp.xml \
     vendor/oneplus/pys110/proprietary/odm/etc/permissions/com.oplus.fido2_password_passkey_feature.xml:$(TARGET_COPY_OUT_ODM)/etc/permissions/com.oplus.fido2_password_passkey_feature.xml \
     vendor/oneplus/pys110/proprietary/odm/etc/permissions/com.oplus.nfc_feature.xml:$(TARGET_COPY_OUT_ODM)/etc/permissions/com.oplus.nfc_feature.xml \
@@ -2181,6 +2370,15 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/pys110/proprietary/odm/etc/powerhal/power_app_cfg.xml:$(TARGET_COPY_OUT_ODM)/etc/powerhal/power_app_cfg.xml \
     vendor/oneplus/pys110/proprietary/odm/etc/powerhal/powercontable.xml:$(TARGET_COPY_OUT_ODM)/etc/powerhal/powercontable.xml \
     vendor/oneplus/pys110/proprietary/odm/etc/powerhal/powerscntbl.xml:$(TARGET_COPY_OUT_ODM)/etc/powerhal/powerscntbl.xml \
+    vendor/oneplus/pys110/proprietary/odm/etc/precache/com.android.systemui/oplus_precache_configs.json:$(TARGET_COPY_OUT_ODM)/etc/precache/com.android.systemui/oplus_precache_configs.json \
+    vendor/oneplus/pys110/proprietary/odm/etc/precache/com.android.systemui/rt/com.android.skia.shaders_cache:$(TARGET_COPY_OUT_ODM)/etc/precache/com.android.systemui/rt/com.android.skia.shaders_cache \
+    vendor/oneplus/pys110/proprietary/odm/etc/precache/com.android.systemui/rt/com.android.skia.shaders_cache_info:$(TARGET_COPY_OUT_ODM)/etc/precache/com.android.systemui/rt/com.android.skia.shaders_cache_info \
+    vendor/oneplus/pys110/proprietary/odm/etc/precache/com.android.systemui/rt/com.android.skia.shaders_cache_oplus:$(TARGET_COPY_OUT_ODM)/etc/precache/com.android.systemui/rt/com.android.skia.shaders_cache_oplus \
+    vendor/oneplus/pys110/proprietary/odm/etc/precache/com.coloros.gallery3d/oplus_precache_configs.json:$(TARGET_COPY_OUT_ODM)/etc/precache/com.coloros.gallery3d/oplus_precache_configs.json \
+    vendor/oneplus/pys110/proprietary/odm/etc/precache/com.coloros.gallery3d/rt/com.android.opengl.shaders_cache:$(TARGET_COPY_OUT_ODM)/etc/precache/com.coloros.gallery3d/rt/com.android.opengl.shaders_cache \
+    vendor/oneplus/pys110/proprietary/odm/etc/precache/com.coloros.gallery3d/rt/com.android.skia.shaders_cache:$(TARGET_COPY_OUT_ODM)/etc/precache/com.coloros.gallery3d/rt/com.android.skia.shaders_cache \
+    vendor/oneplus/pys110/proprietary/odm/etc/precache/com.coloros.gallery3d/rt/com.android.skia.shaders_cache_info:$(TARGET_COPY_OUT_ODM)/etc/precache/com.coloros.gallery3d/rt/com.android.skia.shaders_cache_info \
+    vendor/oneplus/pys110/proprietary/odm/etc/precache/com.coloros.gallery3d/rt/com.android.skia.shaders_cache_oplus:$(TARGET_COPY_OUT_ODM)/etc/precache/com.coloros.gallery3d/rt/com.android.skia.shaders_cache_oplus \
     vendor/oneplus/pys110/proprietary/odm/etc/rftoolkit/proj_cases.xml:$(TARGET_COPY_OUT_ODM)/etc/rftoolkit/proj_cases.xml \
     vendor/oneplus/pys110/proprietary/odm/etc/rftoolkit/proj_chan.xml:$(TARGET_COPY_OUT_ODM)/etc/rftoolkit/proj_chan.xml \
     vendor/oneplus/pys110/proprietary/odm/etc/samsung4095_anb670_samsung_cinema_eyeprotect_data.xml:$(TARGET_COPY_OUT_ODM)/etc/samsung4095_anb670_samsung_cinema_eyeprotect_data.xml \
@@ -2231,6 +2429,7 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/pys110/proprietary/odm/etc/vintf/manifest/manifest_oplus_location_aidl.xml:$(TARGET_COPY_OUT_ODM)/etc/vintf/manifest/manifest_oplus_location_aidl.xml \
     vendor/oneplus/pys110/proprietary/odm/etc/vintf/manifest/manifest_oplus_nfcExtns.xml:$(TARGET_COPY_OUT_ODM)/etc/vintf/manifest/manifest_oplus_nfcExtns.xml \
     vendor/oneplus/pys110/proprietary/odm/etc/vintf/manifest/manifest_oplus_nfc_aidl.xml:$(TARGET_COPY_OUT_ODM)/etc/vintf/manifest/manifest_oplus_nfc_aidl.xml \
+    vendor/oneplus/pys110/proprietary/odm/etc/vintf/manifest/manifest_oplus_olck_ca.xml:$(TARGET_COPY_OUT_ODM)/etc/vintf/manifest/manifest_oplus_olck_ca.xml \
     vendor/oneplus/pys110/proprietary/odm/etc/vintf/manifest/manifest_oplus_riskdetect.xml:$(TARGET_COPY_OUT_ODM)/etc/vintf/manifest/manifest_oplus_riskdetect.xml \
     vendor/oneplus/pys110/proprietary/odm/etc/vintf/manifest/manifest_oplus_sendextcamcmd.xml:$(TARGET_COPY_OUT_ODM)/etc/vintf/manifest/manifest_oplus_sendextcamcmd.xml \
     vendor/oneplus/pys110/proprietary/odm/etc/vintf/manifest/manifest_oplus_virtualdevice_audio_aidl.xml:$(TARGET_COPY_OUT_ODM)/etc/vintf/manifest/manifest_oplus_virtualdevice_audio_aidl.xml \
@@ -3875,6 +4074,9 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/pys110/proprietary/odm/firmware/tp/25714/FW_FT3683G_SAMSUNG.img:$(TARGET_COPY_OUT_ODM)/firmware/tp/25714/FW_FT3683G_SAMSUNG.img \
     vendor/oneplus/pys110/proprietary/odm/firmware/tp/25714/FW_FT3683G_SAMSUNG_FAE.img:$(TARGET_COPY_OUT_ODM)/firmware/tp/25714/FW_FT3683G_SAMSUNG_FAE.img \
     vendor/oneplus/pys110/proprietary/odm/firmware/tp/25714/LIMIT_FT3683G_SAMSUNG.img:$(TARGET_COPY_OUT_ODM)/firmware/tp/25714/LIMIT_FT3683G_SAMSUNG.img \
+    vendor/oneplus/pys110/proprietary/odm/firmware/tp/25759/FW_FT3683G_SAMSUNG.img:$(TARGET_COPY_OUT_ODM)/firmware/tp/25759/FW_FT3683G_SAMSUNG.img \
+    vendor/oneplus/pys110/proprietary/odm/firmware/tp/25759/FW_FT3683G_SAMSUNG_FAE.img:$(TARGET_COPY_OUT_ODM)/firmware/tp/25759/FW_FT3683G_SAMSUNG_FAE.img \
+    vendor/oneplus/pys110/proprietary/odm/firmware/tp/25759/LIMIT_FT3683G_SAMSUNG.img:$(TARGET_COPY_OUT_ODM)/firmware/tp/25759/LIMIT_FT3683G_SAMSUNG.img \
     vendor/oneplus/pys110/proprietary/odm/firmware/tp/25921/FW_NT36536_HUAXING.img:$(TARGET_COPY_OUT_ODM)/firmware/tp/25921/FW_NT36536_HUAXING.img \
     vendor/oneplus/pys110/proprietary/odm/firmware/tp/25921/FW_NT36536_HUAXING_FAE.img:$(TARGET_COPY_OUT_ODM)/firmware/tp/25921/FW_NT36536_HUAXING_FAE.img \
     vendor/oneplus/pys110/proprietary/odm/firmware/tp/25921/FW_NT36536_HUAXING_TEST.bin:$(TARGET_COPY_OUT_ODM)/firmware/tp/25921/FW_NT36536_HUAXING_TEST.bin \
@@ -3890,25 +4092,17 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/pys110/proprietary/odm/firmware/tp/26871/FW_NF_TD4376_HUAXING.img:$(TARGET_COPY_OUT_ODM)/firmware/tp/26871/FW_NF_TD4376_HUAXING.img \
     vendor/oneplus/pys110/proprietary/odm/firmware/tp/26871/FW_NF_TD4376_HUAXING_TEST.img:$(TARGET_COPY_OUT_ODM)/firmware/tp/26871/FW_NF_TD4376_HUAXING_TEST.img \
     vendor/oneplus/pys110/proprietary/odm/firmware/tp/26871/LIMIT_NF_TD4376_HUAXING.img:$(TARGET_COPY_OUT_ODM)/firmware/tp/26871/LIMIT_NF_TD4376_HUAXING.img \
-    vendor/oneplus/pys110/proprietary/odm/firmware/tp/cruiser-h/GloveDetect.tflite:$(TARGET_COPY_OUT_ODM)/firmware/tp/cruiser-h/GloveDetect.tflite \
-    vendor/oneplus/pys110/proprietary/odm/firmware/tp/cruiser-h/libafe_s3910.so:$(TARGET_COPY_OUT_ODM)/firmware/tp/cruiser-h/libafe_s3910.so \
-    vendor/oneplus/pys110/proprietary/odm/firmware/tp/cruiser-h/libafepanel_s3910_boe.so:$(TARGET_COPY_OUT_ODM)/firmware/tp/cruiser-h/libafepanel_s3910_boe.so \
-    vendor/oneplus/pys110/proprietary/odm/firmware/tp/cruiser-h/libafepanel_s3910_tianma.so:$(TARGET_COPY_OUT_ODM)/firmware/tp/cruiser-h/libafepanel_s3910_tianma.so \
-    vendor/oneplus/pys110/proprietary/odm/firmware/tp/cruiser-h/libpostalgo.so:$(TARGET_COPY_OUT_ODM)/firmware/tp/cruiser-h/libpostalgo.so \
-    vendor/oneplus/pys110/proprietary/odm/firmware/tp/cruiser-h/libprealgo.so:$(TARGET_COPY_OUT_ODM)/firmware/tp/cruiser-h/libprealgo.so \
-    vendor/oneplus/pys110/proprietary/odm/firmware/tp/cruiser-h/main_synaptics-s3910_boe_aging_limit.csv:$(TARGET_COPY_OUT_ODM)/firmware/tp/cruiser-h/main_synaptics-s3910_boe_aging_limit.csv \
-    vendor/oneplus/pys110/proprietary/odm/firmware/tp/cruiser-h/main_synaptics-s3910_boe_limit.csv:$(TARGET_COPY_OUT_ODM)/firmware/tp/cruiser-h/main_synaptics-s3910_boe_limit.csv \
-    vendor/oneplus/pys110/proprietary/odm/firmware/tp/cruiser-h/main_synaptics-s3910_tianma_aging_limit.csv:$(TARGET_COPY_OUT_ODM)/firmware/tp/cruiser-h/main_synaptics-s3910_tianma_aging_limit.csv \
-    vendor/oneplus/pys110/proprietary/odm/firmware/tp/cruiser-h/main_synaptics-s3910_tianma_limit.csv:$(TARGET_COPY_OUT_ODM)/firmware/tp/cruiser-h/main_synaptics-s3910_tianma_limit.csv \
-    vendor/oneplus/pys110/proprietary/odm/firmware/tp/cruiser-h/model.tflite:$(TARGET_COPY_OUT_ODM)/firmware/tp/cruiser-h/model.tflite \
-    vendor/oneplus/pys110/proprietary/odm/firmware/tp/cruiser-h/vnd_algo_config_main.xml:$(TARGET_COPY_OUT_ODM)/firmware/tp/cruiser-h/vnd_algo_config_main.xml \
-    vendor/oneplus/pys110/proprietary/odm/firmware/tp/cruiser-h/vnd_algo_config_main_second.xml:$(TARGET_COPY_OUT_ODM)/firmware/tp/cruiser-h/vnd_algo_config_main_second.xml \
-    vendor/oneplus/pys110/proprietary/odm/firmware/tp/cruiser-h/vnd_custom_config_main.xml:$(TARGET_COPY_OUT_ODM)/firmware/tp/cruiser-h/vnd_custom_config_main.xml \
-    vendor/oneplus/pys110/proprietary/odm/firmware/tp/cruiser-h/vnd_edge_touch_config_main.xml:$(TARGET_COPY_OUT_ODM)/firmware/tp/cruiser-h/vnd_edge_touch_config_main.xml \
-    vendor/oneplus/pys110/proprietary/odm/firmware/tp/cruiser-h/vnd_touch_project_config.xml:$(TARGET_COPY_OUT_ODM)/firmware/tp/cruiser-h/vnd_touch_project_config.xml \
-    vendor/oneplus/pys110/proprietary/odm/firmware/tp/cruiser-h/vnd_touch_scene_config_main.xml:$(TARGET_COPY_OUT_ODM)/firmware/tp/cruiser-h/vnd_touch_scene_config_main.xml \
-    vendor/oneplus/pys110/proprietary/odm/firmware/tp/cruiser-h/vnd_tp_fw_main.bin:$(TARGET_COPY_OUT_ODM)/firmware/tp/cruiser-h/vnd_tp_fw_main.bin \
-    vendor/oneplus/pys110/proprietary/odm/firmware/tp/cruiser-h/vnd_tp_fw_main_second.bin:$(TARGET_COPY_OUT_ODM)/firmware/tp/cruiser-h/vnd_tp_fw_main_second.bin \
+    vendor/oneplus/pys110/proprietary/odm/firmware/tp/jinx-m/libfts.so:$(TARGET_COPY_OUT_ODM)/firmware/tp/jinx-m/libfts.so \
+    vendor/oneplus/pys110/proprietary/odm/firmware/tp/jinx-m/libthpalgo.so:$(TARGET_COPY_OUT_ODM)/firmware/tp/jinx-m/libthpalgo.so \
+    vendor/oneplus/pys110/proprietary/odm/firmware/tp/jinx-m/libthpalgo_symbol.so:$(TARGET_COPY_OUT_ODM)/firmware/tp/jinx-m/libthpalgo_symbol.so \
+    vendor/oneplus/pys110/proprietary/odm/firmware/tp/jinx-m/main_ft3683g_boe_aging_limit.csv:$(TARGET_COPY_OUT_ODM)/firmware/tp/jinx-m/main_ft3683g_boe_aging_limit.csv \
+    vendor/oneplus/pys110/proprietary/odm/firmware/tp/jinx-m/main_ft3683g_boe_limit.csv:$(TARGET_COPY_OUT_ODM)/firmware/tp/jinx-m/main_ft3683g_boe_limit.csv \
+    vendor/oneplus/pys110/proprietary/odm/firmware/tp/jinx-m/vnd_algo_config_main.xml:$(TARGET_COPY_OUT_ODM)/firmware/tp/jinx-m/vnd_algo_config_main.xml \
+    vendor/oneplus/pys110/proprietary/odm/firmware/tp/jinx-m/vnd_custom_config_main.xml:$(TARGET_COPY_OUT_ODM)/firmware/tp/jinx-m/vnd_custom_config_main.xml \
+    vendor/oneplus/pys110/proprietary/odm/firmware/tp/jinx-m/vnd_edge_touch_config_main.xml:$(TARGET_COPY_OUT_ODM)/firmware/tp/jinx-m/vnd_edge_touch_config_main.xml \
+    vendor/oneplus/pys110/proprietary/odm/firmware/tp/jinx-m/vnd_touch_project_config.xml:$(TARGET_COPY_OUT_ODM)/firmware/tp/jinx-m/vnd_touch_project_config.xml \
+    vendor/oneplus/pys110/proprietary/odm/firmware/tp/jinx-m/vnd_touch_scene_config_main.xml:$(TARGET_COPY_OUT_ODM)/firmware/tp/jinx-m/vnd_touch_scene_config_main.xml \
+    vendor/oneplus/pys110/proprietary/odm/firmware/tp/jinx-m/vnd_tp_fw_main.bin:$(TARGET_COPY_OUT_ODM)/firmware/tp/jinx-m/vnd_tp_fw_main.bin \
     vendor/oneplus/pys110/proprietary/odm/firmware/tp/lux-l5/GloveDetect.tflite:$(TARGET_COPY_OUT_ODM)/firmware/tp/lux-l5/GloveDetect.tflite \
     vendor/oneplus/pys110/proprietary/odm/firmware/tp/lux-l5/libafe_s3910.so:$(TARGET_COPY_OUT_ODM)/firmware/tp/lux-l5/libafe_s3910.so \
     vendor/oneplus/pys110/proprietary/odm/firmware/tp/lux-l5/libafepanel_s3910_boe.so:$(TARGET_COPY_OUT_ODM)/firmware/tp/lux-l5/libafepanel_s3910_boe.so \
@@ -4028,6 +4222,7 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/pys110/proprietary/odm/lib/libAncHumVideoBasePost.so:$(TARGET_COPY_OUT_ODM)/lib/libAncHumVideoBasePost.so \
     vendor/oneplus/pys110/proprietary/odm/lib/libAncHumanRetain.so:$(TARGET_COPY_OUT_ODM)/lib/libAncHumanRetain.so \
     vendor/oneplus/pys110/proprietary/odm/lib/libAncHumanSegFigureFusion.so:$(TARGET_COPY_OUT_ODM)/lib/libAncHumanSegFigureFusion.so \
+    vendor/oneplus/pys110/proprietary/odm/lib/libApsDecision_26871.so:$(TARGET_COPY_OUT_ODM)/lib/libApsDecision_26871.so \
     vendor/oneplus/pys110/proprietary/odm/lib/libBokehPre.so:$(TARGET_COPY_OUT_ODM)/lib/libBokehPre.so \
     vendor/oneplus/pys110/proprietary/odm/lib/libColorMark.so:$(TARGET_COPY_OUT_ODM)/lib/libColorMark.so \
     vendor/oneplus/pys110/proprietary/odm/lib/libDeVIS.so:$(TARGET_COPY_OUT_ODM)/lib/libDeVIS.so \
@@ -4035,6 +4230,7 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/pys110/proprietary/odm/lib/libFaceBeautyCap.so:$(TARGET_COPY_OUT_ODM)/lib/libFaceBeautyCap.so \
     vendor/oneplus/pys110/proprietary/odm/lib/libFaceBeautyPre.so:$(TARGET_COPY_OUT_ODM)/lib/libFaceBeautyPre.so \
     vendor/oneplus/pys110/proprietary/odm/lib/libGaiaClient_vnd.so:$(TARGET_COPY_OUT_ODM)/lib/libGaiaClient_vnd.so \
+    vendor/oneplus/pys110/proprietary/odm/lib/libMetaSDK.so:$(TARGET_COPY_OUT_ODM)/lib/libMetaSDK.so \
     vendor/oneplus/pys110/proprietary/odm/lib/libOGLManager.so:$(TARGET_COPY_OUT_ODM)/lib/libOGLManager.so \
     vendor/oneplus/pys110/proprietary/odm/lib/libOPAlgoCamAIBeautyBodyDetection.so:$(TARGET_COPY_OUT_ODM)/lib/libOPAlgoCamAIBeautyBodyDetection.so \
     vendor/oneplus/pys110/proprietary/odm/lib/libOPAlgoCamAiBeautyFaceRetouchCn.so:$(TARGET_COPY_OUT_ODM)/lib/libOPAlgoCamAiBeautyFaceRetouchCn.so \
@@ -4099,6 +4295,7 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/pys110/proprietary/odm/lib/libnp-loader.so:$(TARGET_COPY_OUT_ODM)/lib/libnp-loader.so \
     vendor/oneplus/pys110/proprietary/odm/lib/libnxprecord.so:$(TARGET_COPY_OUT_ODM)/lib/libnxprecord.so \
     vendor/oneplus/pys110/proprietary/odm/lib/libnxpsmartpaparser.so:$(TARGET_COPY_OUT_ODM)/lib/libnxpsmartpaparser.so \
+    vendor/oneplus/pys110/proprietary/odm/lib/libocam_cameramonitor.so:$(TARGET_COPY_OUT_ODM)/lib/libocam_cameramonitor.so \
     vendor/oneplus/pys110/proprietary/odm/lib/libocam_common.so:$(TARGET_COPY_OUT_ODM)/lib/libocam_common.so \
     vendor/oneplus/pys110/proprietary/odm/lib/liboemcrypto.so:$(TARGET_COPY_OUT_ODM)/lib/liboemcrypto.so \
     vendor/oneplus/pys110/proprietary/odm/lib/libofm.so:$(TARGET_COPY_OUT_ODM)/lib/libofm.so \
@@ -4111,7 +4308,6 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/pys110/proprietary/odm/lib/liboplusvibratoreffect.so:$(TARGET_COPY_OUT_ODM)/lib/liboplusvibratoreffect.so \
     vendor/oneplus/pys110/proprietary/odm/lib/liboprec.so:$(TARGET_COPY_OUT_ODM)/lib/liboprec.so \
     vendor/oneplus/pys110/proprietary/odm/lib/liboprec_audrec.so:$(TARGET_COPY_OUT_ODM)/lib/liboprec_audrec.so \
-    vendor/oneplus/pys110/proprietary/odm/lib/libormshalclient.so:$(TARGET_COPY_OUT_ODM)/lib/libormshalclient.so \
     vendor/oneplus/pys110/proprietary/odm/lib/libosenseaidlhalclient.so:$(TARGET_COPY_OUT_ODM)/lib/libosenseaidlhalclient.so \
     vendor/oneplus/pys110/proprietary/odm/lib/libosensehalclient.so:$(TARGET_COPY_OUT_ODM)/lib/libosensehalclient.so \
     vendor/oneplus/pys110/proprietary/odm/lib/libosensenativeproxy_client.so:$(TARGET_COPY_OUT_ODM)/lib/libosensenativeproxy_client.so \
@@ -4166,6 +4362,7 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/pys110/proprietary/odm/lib/vendor.oplus.hardware.camera_rfi-V2-ndk.so:$(TARGET_COPY_OUT_ODM)/lib/vendor.oplus.hardware.camera_rfi-V2-ndk.so \
     vendor/oneplus/pys110/proprietary/odm/lib/vendor.oplus.hardware.cammidasservice-V1-ndk.so:$(TARGET_COPY_OUT_ODM)/lib/vendor.oplus.hardware.cammidasservice-V1-ndk.so \
     vendor/oneplus/pys110/proprietary/odm/lib/vendor.oplus.hardware.charger-V11-ndk.so:$(TARGET_COPY_OUT_ODM)/lib/vendor.oplus.hardware.charger-V11-ndk.so \
+    vendor/oneplus/pys110/proprietary/odm/lib/vendor.oplus.hardware.charger-V12-ndk.so:$(TARGET_COPY_OUT_ODM)/lib/vendor.oplus.hardware.charger-V12-ndk.so \
     vendor/oneplus/pys110/proprietary/odm/lib/vendor.oplus.hardware.charger-V9-ndk.so:$(TARGET_COPY_OUT_ODM)/lib/vendor.oplus.hardware.charger-V9-ndk.so \
     vendor/oneplus/pys110/proprietary/odm/lib/vendor.oplus.hardware.charger@1.0.so:$(TARGET_COPY_OUT_ODM)/lib/vendor.oplus.hardware.charger@1.0.so \
     vendor/oneplus/pys110/proprietary/odm/lib/vendor.oplus.hardware.commondcs-V1-ndk.so:$(TARGET_COPY_OUT_ODM)/lib/vendor.oplus.hardware.commondcs-V1-ndk.so \
@@ -4188,15 +4385,14 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/pys110/proprietary/odm/lib/vendor.oplus.hardware.misc-V1-ndk.so:$(TARGET_COPY_OUT_ODM)/lib/vendor.oplus.hardware.misc-V1-ndk.so \
     vendor/oneplus/pys110/proprietary/odm/lib/vendor.oplus.hardware.nfc.esepower@1.0.so:$(TARGET_COPY_OUT_ODM)/lib/vendor.oplus.hardware.nfc.esepower@1.0.so \
     vendor/oneplus/pys110/proprietary/odm/lib/vendor.oplus.hardware.nfcExtns-V1-ndk.so:$(TARGET_COPY_OUT_ODM)/lib/vendor.oplus.hardware.nfcExtns-V1-ndk.so \
-    vendor/oneplus/pys110/proprietary/odm/lib/vendor.oplus.hardware.nfc_aidl-V2-ndk.so:$(TARGET_COPY_OUT_ODM)/lib/vendor.oplus.hardware.nfc_aidl-V2-ndk.so \
+    vendor/oneplus/pys110/proprietary/odm/lib/vendor.oplus.hardware.nfc_aidl-V3-ndk.so:$(TARGET_COPY_OUT_ODM)/lib/vendor.oplus.hardware.nfc_aidl-V3-ndk.so \
     vendor/oneplus/pys110/proprietary/odm/lib/vendor.oplus.hardware.olc2-V1-ndk.so:$(TARGET_COPY_OUT_ODM)/lib/vendor.oplus.hardware.olc2-V1-ndk.so \
     vendor/oneplus/pys110/proprietary/odm/lib/vendor.oplus.hardware.olc2-V2-ndk.so:$(TARGET_COPY_OUT_ODM)/lib/vendor.oplus.hardware.olc2-V2-ndk.so \
     vendor/oneplus/pys110/proprietary/odm/lib/vendor.oplus.hardware.olc2-V3-ndk.so:$(TARGET_COPY_OUT_ODM)/lib/vendor.oplus.hardware.olc2-V3-ndk.so \
+    vendor/oneplus/pys110/proprietary/odm/lib/vendor.oplus.hardware.olck_ca-V1-ndk.so:$(TARGET_COPY_OUT_ODM)/lib/vendor.oplus.hardware.olck_ca-V1-ndk.so \
     vendor/oneplus/pys110/proprietary/odm/lib/vendor.oplus.hardware.oplusSensor-V1-ndk.so:$(TARGET_COPY_OUT_ODM)/lib/vendor.oplus.hardware.oplusSensor-V1-ndk.so \
     vendor/oneplus/pys110/proprietary/odm/lib/vendor.oplus.hardware.oplusvibrator-V2-ndk.so:$(TARGET_COPY_OUT_ODM)/lib/vendor.oplus.hardware.oplusvibrator-V2-ndk.so \
     vendor/oneplus/pys110/proprietary/odm/lib/vendor.oplus.hardware.orms.ormsHalService@1.0.so:$(TARGET_COPY_OUT_ODM)/lib/vendor.oplus.hardware.orms.ormsHalService@1.0.so \
-    vendor/oneplus/pys110/proprietary/odm/lib/vendor.oplus.hardware.orms@1.0.so:$(TARGET_COPY_OUT_ODM)/lib/vendor.oplus.hardware.orms@1.0.so \
-    vendor/oneplus/pys110/proprietary/odm/lib/vendor.oplus.hardware.ormsHalService-V1-ndk.so:$(TARGET_COPY_OUT_ODM)/lib/vendor.oplus.hardware.ormsHalService-V1-ndk.so \
     vendor/oneplus/pys110/proprietary/odm/lib/vendor.oplus.hardware.osense.client-V1-ndk.so:$(TARGET_COPY_OUT_ODM)/lib/vendor.oplus.hardware.osense.client-V1-ndk.so \
     vendor/oneplus/pys110/proprietary/odm/lib/vendor.oplus.hardware.osense.client@1.0.so:$(TARGET_COPY_OUT_ODM)/lib/vendor.oplus.hardware.osense.client@1.0.so \
     vendor/oneplus/pys110/proprietary/odm/lib/vendor.oplus.hardware.performance-V1-ndk.so:$(TARGET_COPY_OUT_ODM)/lib/vendor.oplus.hardware.performance-V1-ndk.so \
@@ -4211,10 +4407,9 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/pys110/proprietary/odm/lib/vendor.oplus.hardware.stability.oplus_project-V3-ndk.so:$(TARGET_COPY_OUT_ODM)/lib/vendor.oplus.hardware.stability.oplus_project-V3-ndk.so \
     vendor/oneplus/pys110/proprietary/odm/lib/vendor.oplus.hardware.stability.oplus_project@1.0.so:$(TARGET_COPY_OUT_ODM)/lib/vendor.oplus.hardware.stability.oplus_project@1.0.so \
     vendor/oneplus/pys110/proprietary/odm/lib/vendor.oplus.hardware.subsys-V5-ndk.so:$(TARGET_COPY_OUT_ODM)/lib/vendor.oplus.hardware.subsys-V5-ndk.so \
-    vendor/oneplus/pys110/proprietary/odm/lib/vendor.oplus.hardware.subsys_radio-V9-ndk.so:$(TARGET_COPY_OUT_ODM)/lib/vendor.oplus.hardware.subsys_radio-V9-ndk.so \
+    vendor/oneplus/pys110/proprietary/odm/lib/vendor.oplus.hardware.subsys_radio-V2-ndk.so:$(TARGET_COPY_OUT_ODM)/lib/vendor.oplus.hardware.subsys_radio-V2-ndk.so \
     vendor/oneplus/pys110/proprietary/odm/lib/vendor.oplus.hardware.touch-V1-ndk.so:$(TARGET_COPY_OUT_ODM)/lib/vendor.oplus.hardware.touch-V1-ndk.so \
     vendor/oneplus/pys110/proprietary/odm/lib/vendor.oplus.hardware.touch-V2-ndk.so:$(TARGET_COPY_OUT_ODM)/lib/vendor.oplus.hardware.touch-V2-ndk.so \
-    vendor/oneplus/pys110/proprietary/odm/lib/vendor.oplus.hardware.transmessage-V1-ndk.so:$(TARGET_COPY_OUT_ODM)/lib/vendor.oplus.hardware.transmessage-V1-ndk.so \
     vendor/oneplus/pys110/proprietary/odm/lib/vendor.oplus.hardware.urcc-V1-ndk.so:$(TARGET_COPY_OUT_ODM)/lib/vendor.oplus.hardware.urcc-V1-ndk.so \
     vendor/oneplus/pys110/proprietary/odm/lib/vendor.oplus.hardware.vibrator-V1-ndk.so:$(TARGET_COPY_OUT_ODM)/lib/vendor.oplus.hardware.vibrator-V1-ndk.so \
     vendor/oneplus/pys110/proprietary/odm/lib/vendor.oplus.hardware.virtual_device.audio-V1-ndk.so:$(TARGET_COPY_OUT_ODM)/lib/vendor.oplus.hardware.virtual_device.audio-V1-ndk.so \
@@ -4229,6 +4424,7 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/pys110/proprietary/odm/lib64/7816-3-T1.so:$(TARGET_COPY_OUT_ODM)/lib64/7816-3-T1.so \
     vendor/oneplus/pys110/proprietary/odm/lib64/ArcsoftRectifyGolden.bin:$(TARGET_COPY_OUT_ODM)/lib64/ArcsoftRectifyGolden.bin \
     vendor/oneplus/pys110/proprietary/odm/lib64/WideDistortionParams.bin:$(TARGET_COPY_OUT_ODM)/lib64/WideDistortionParams.bin \
+    vendor/oneplus/pys110/proprietary/odm/lib64/aiframe/libaiboost_litert.so:$(TARGET_COPY_OUT_ODM)/lib64/aiframe/libaiboost_litert.so \
     vendor/oneplus/pys110/proprietary/odm/lib64/aiframe/libaiboost_neuron_delegate.so:$(TARGET_COPY_OUT_ODM)/lib64/aiframe/libaiboost_neuron_delegate.so \
     vendor/oneplus/pys110/proprietary/odm/lib64/aiframe/libmtk_llm.so:$(TARGET_COPY_OUT_ODM)/lib64/aiframe/libmtk_llm.so \
     vendor/oneplus/pys110/proprietary/odm/lib64/aiframe/libtransformer_lite.so:$(TARGET_COPY_OUT_ODM)/lib64/aiframe/libtransformer_lite.so \
@@ -4273,6 +4469,7 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/pys110/proprietary/odm/lib64/camera/libpdCustomParam_Cam0.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/libpdCustomParam_Cam0.bin \
     vendor/oneplus/pys110/proprietary/odm/lib64/camera/libpdCustomParam_Cam1.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/libpdCustomParam_Cam1.bin \
     vendor/oneplus/pys110/proprietary/odm/lib64/camera/libpdCustomParam_Cam2.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/libpdCustomParam_Cam2.bin \
+    vendor/oneplus/pys110/proprietary/odm/lib64/face_ree_model/faceunlock.model:$(TARGET_COPY_OUT_ODM)/lib64/face_ree_model/faceunlock.model \
     vendor/oneplus/pys110/proprietary/odm/lib64/hw/audio.binaural_record.default.so:$(TARGET_COPY_OUT_ODM)/lib64/hw/audio.binaural_record.default.so \
     vendor/oneplus/pys110/proprietary/odm/lib64/hw/audio.virtual.default.so:$(TARGET_COPY_OUT_ODM)/lib64/hw/audio.virtual.default.so \
     vendor/oneplus/pys110/proprietary/odm/lib64/hw/vendor.oplus.hardware.binaural_record-impl.so:$(TARGET_COPY_OUT_ODM)/lib64/hw/vendor.oplus.hardware.binaural_record-impl.so \
@@ -4293,6 +4490,7 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/pys110/proprietary/odm/lib64/libAncHumanRetain.so:$(TARGET_COPY_OUT_ODM)/lib64/libAncHumanRetain.so \
     vendor/oneplus/pys110/proprietary/odm/lib64/libAncHumanSegFigureFusion.so:$(TARGET_COPY_OUT_ODM)/lib64/libAncHumanSegFigureFusion.so \
     vendor/oneplus/pys110/proprietary/odm/lib64/libAncSegmentSdk.so:$(TARGET_COPY_OUT_ODM)/lib64/libAncSegmentSdk.so \
+    vendor/oneplus/pys110/proprietary/odm/lib64/libApsDecision_26871.so:$(TARGET_COPY_OUT_ODM)/lib64/libApsDecision_26871.so \
     vendor/oneplus/pys110/proprietary/odm/lib64/libArcNetMtk.so:$(TARGET_COPY_OUT_ODM)/lib64/libArcNetMtk.so \
     vendor/oneplus/pys110/proprietary/odm/lib64/libAutoFocusCrop.so:$(TARGET_COPY_OUT_ODM)/lib64/libAutoFocusCrop.so \
     vendor/oneplus/pys110/proprietary/odm/lib64/libBokehPre.so:$(TARGET_COPY_OUT_ODM)/lib64/libBokehPre.so \
@@ -4311,6 +4509,7 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/pys110/proprietary/odm/lib64/libGaiaClient_vnd.so:$(TARGET_COPY_OUT_ODM)/lib64/libGaiaClient_vnd.so \
     vendor/oneplus/pys110/proprietary/odm/lib64/libHDRDetection.so:$(TARGET_COPY_OUT_ODM)/lib64/libHDRDetection.so \
     vendor/oneplus/pys110/proprietary/odm/lib64/libImageWarpMask.so:$(TARGET_COPY_OUT_ODM)/lib64/libImageWarpMask.so \
+    vendor/oneplus/pys110/proprietary/odm/lib64/libMetaSDK.so:$(TARGET_COPY_OUT_ODM)/lib64/libMetaSDK.so \
     vendor/oneplus/pys110/proprietary/odm/lib64/libODNN.so:$(TARGET_COPY_OUT_ODM)/lib64/libODNN.so \
     vendor/oneplus/pys110/proprietary/odm/lib64/libOGLManager.so:$(TARGET_COPY_OUT_ODM)/lib64/libOGLManager.so \
     vendor/oneplus/pys110/proprietary/odm/lib64/libOPAlgoCamAIBeautyBodyDetection.so:$(TARGET_COPY_OUT_ODM)/lib64/libOPAlgoCamAIBeautyBodyDetection.so \
@@ -4440,6 +4639,7 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/pys110/proprietary/odm/lib64/libcreatebin.so:$(TARGET_COPY_OUT_ODM)/lib64/libcreatebin.so \
     vendor/oneplus/pys110/proprietary/odm/lib64/libcreatebinForBaseretouch.so:$(TARGET_COPY_OUT_ODM)/lib64/libcreatebinForBaseretouch.so \
     vendor/oneplus/pys110/proprietary/odm/lib64/libcreatebinForFaceretouch.so:$(TARGET_COPY_OUT_ODM)/lib64/libcreatebinForFaceretouch.so \
+    vendor/oneplus/pys110/proprietary/odm/lib64/libcryptoapis.so:$(TARGET_COPY_OUT_ODM)/lib64/libcryptoapis.so \
     vendor/oneplus/pys110/proprietary/odm/lib64/libcustomer_cameradata.so:$(TARGET_COPY_OUT_ODM)/lib64/libcustomer_cameradata.so \
     vendor/oneplus/pys110/proprietary/odm/lib64/libcustomer_eepromhelper.so:$(TARGET_COPY_OUT_ODM)/lib64/libcustomer_eepromhelper.so \
     vendor/oneplus/pys110/proprietary/odm/lib64/libcustomer_oiscenter.so:$(TARGET_COPY_OUT_ODM)/lib64/libcustomer_oiscenter.so \
@@ -4461,6 +4661,8 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/pys110/proprietary/odm/lib64/libhwm-oplus.so:$(TARGET_COPY_OUT_ODM)/lib64/libhwm-oplus.so \
     vendor/oneplus/pys110/proprietary/odm/lib64/libhyperlapse.so:$(TARGET_COPY_OUT_ODM)/lib64/libhyperlapse.so \
     vendor/oneplus/pys110/proprietary/odm/lib64/libimgClarityEvaluate.so:$(TARGET_COPY_OUT_ODM)/lib64/libimgClarityEvaluate.so \
+    vendor/oneplus/pys110/proprietary/odm/lib64/libipc-framework.so:$(TARGET_COPY_OUT_ODM)/lib64/libipc-framework.so \
+    vendor/oneplus/pys110/proprietary/odm/lib64/libipcapis.so:$(TARGET_COPY_OUT_ODM)/lib64/libipcapis.so \
     vendor/oneplus/pys110/proprietary/odm/lib64/liblvacfs_wrapper.so:$(TARGET_COPY_OUT_ODM)/lib64/liblvacfs_wrapper.so \
     vendor/oneplus/pys110/proprietary/odm/lib64/liblvimfs.so:$(TARGET_COPY_OUT_ODM)/lib64/liblvimfs.so \
     vendor/oneplus/pys110/proprietary/odm/lib64/liblvimfs_wrapper.so:$(TARGET_COPY_OUT_ODM)/lib64/liblvimfs_wrapper.so \
@@ -4471,14 +4673,15 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/pys110/proprietary/odm/lib64/libmpbase.so:$(TARGET_COPY_OUT_ODM)/lib64/libmpbase.so \
     vendor/oneplus/pys110/proprietary/odm/lib64/libmsnativefilter.so:$(TARGET_COPY_OUT_ODM)/lib64/libmsnativefilter.so \
     vendor/oneplus/pys110/proprietary/odm/lib64/libmtk-radio-service.so:$(TARGET_COPY_OUT_ODM)/lib64/libmtk-radio-service.so \
-    vendor/oneplus/pys110/proprietary/odm/lib64/libmtk-subsys-service.so:$(TARGET_COPY_OUT_ODM)/lib64/libmtk-subsys-service.so \
     vendor/oneplus/pys110/proprietary/odm/lib64/libmtkisp_metadata_v3.so:$(TARGET_COPY_OUT_ODM)/lib64/libmtkisp_metadata_v3.so \
     vendor/oneplus/pys110/proprietary/odm/lib64/libneuron_runtime.so:$(TARGET_COPY_OUT_ODM)/lib64/libneuron_runtime.so \
     vendor/oneplus/pys110/proprietary/odm/lib64/libnlcparser.so:$(TARGET_COPY_OUT_ODM)/lib64/libnlcparser.so \
     vendor/oneplus/pys110/proprietary/odm/lib64/libnp-loader.so:$(TARGET_COPY_OUT_ODM)/lib64/libnp-loader.so \
+    vendor/oneplus/pys110/proprietary/odm/lib64/libnvbackupapis.so:$(TARGET_COPY_OUT_ODM)/lib64/libnvbackupapis.so \
     vendor/oneplus/pys110/proprietary/odm/lib64/libnvramapisv2.so:$(TARGET_COPY_OUT_ODM)/lib64/libnvramapisv2.so \
     vendor/oneplus/pys110/proprietary/odm/lib64/libnxprecord.so:$(TARGET_COPY_OUT_ODM)/lib64/libnxprecord.so \
     vendor/oneplus/pys110/proprietary/odm/lib64/libnxpsmartpaparser.so:$(TARGET_COPY_OUT_ODM)/lib64/libnxpsmartpaparser.so \
+    vendor/oneplus/pys110/proprietary/odm/lib64/libocam_cameramonitor.so:$(TARGET_COPY_OUT_ODM)/lib64/libocam_cameramonitor.so \
     vendor/oneplus/pys110/proprietary/odm/lib64/libocam_common.so:$(TARGET_COPY_OUT_ODM)/lib64/libocam_common.so \
     vendor/oneplus/pys110/proprietary/odm/lib64/libocce3a.so:$(TARGET_COPY_OUT_ODM)/lib64/libocce3a.so \
     vendor/oneplus/pys110/proprietary/odm/lib64/liboemcrypto.so:$(TARGET_COPY_OUT_ODM)/lib64/liboemcrypto.so \
@@ -4494,7 +4697,6 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/pys110/proprietary/odm/lib64/liboplusvibratoreffect.so:$(TARGET_COPY_OUT_ODM)/lib64/liboplusvibratoreffect.so \
     vendor/oneplus/pys110/proprietary/odm/lib64/liboprec.so:$(TARGET_COPY_OUT_ODM)/lib64/liboprec.so \
     vendor/oneplus/pys110/proprietary/odm/lib64/liboprec_audrec.so:$(TARGET_COPY_OUT_ODM)/lib64/liboprec_audrec.so \
-    vendor/oneplus/pys110/proprietary/odm/lib64/libormshalclient.so:$(TARGET_COPY_OUT_ODM)/lib64/libormshalclient.so \
     vendor/oneplus/pys110/proprietary/odm/lib64/libosenseaidlhalclient.so:$(TARGET_COPY_OUT_ODM)/lib64/libosenseaidlhalclient.so \
     vendor/oneplus/pys110/proprietary/odm/lib64/libosensehalclient.so:$(TARGET_COPY_OUT_ODM)/lib64/libosensehalclient.so \
     vendor/oneplus/pys110/proprietary/odm/lib64/libosensenativeproxy_client.so:$(TARGET_COPY_OUT_ODM)/lib64/libosensenativeproxy_client.so \
@@ -4502,7 +4704,6 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/pys110/proprietary/odm/lib64/libpngwrapper.so:$(TARGET_COPY_OUT_ODM)/lib64/libpngwrapper.so \
     vendor/oneplus/pys110/proprietary/odm/lib64/libpnscr2_aidl.so:$(TARGET_COPY_OUT_ODM)/lib64/libpnscr2_aidl.so \
     vendor/oneplus/pys110/proprietary/odm/lib64/libportrait_repair_apu.so:$(TARGET_COPY_OUT_ODM)/lib64/libportrait_repair_apu.so \
-    vendor/oneplus/pys110/proprietary/odm/lib64/libradio-service.so:$(TARGET_COPY_OUT_ODM)/lib64/libradio-service.so \
     vendor/oneplus/pys110/proprietary/odm/lib64/libradioapis.so:$(TARGET_COPY_OUT_ODM)/lib64/libradioapis.so \
     vendor/oneplus/pys110/proprietary/odm/lib64/libremosaic_wrapper.so:$(TARGET_COPY_OUT_ODM)/lib64/libremosaic_wrapper.so \
     vendor/oneplus/pys110/proprietary/odm/lib64/librkp_factory_extraction_tool.so:$(TARGET_COPY_OUT_ODM)/lib64/librkp_factory_extraction_tool.so \
@@ -4519,13 +4720,13 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/pys110/proprietary/odm/lib64/libsi_sixth.so:$(TARGET_COPY_OUT_ODM)/lib64/libsi_sixth.so \
     vendor/oneplus/pys110/proprietary/odm/lib64/libsivibrator.so:$(TARGET_COPY_OUT_ODM)/lib64/libsivibrator.so \
     vendor/oneplus/pys110/proprietary/odm/lib64/libsmartpapmparser.so:$(TARGET_COPY_OUT_ODM)/lib64/libsmartpapmparser.so \
+    vendor/oneplus/pys110/proprietary/odm/lib64/libsml.so:$(TARGET_COPY_OUT_ODM)/lib64/libsml.so \
     vendor/oneplus/pys110/proprietary/odm/lib64/libstblur_api.so:$(TARGET_COPY_OUT_ODM)/lib64/libstblur_api.so \
     vendor/oneplus/pys110/proprietary/odm/lib64/libstblur_capture_api.so:$(TARGET_COPY_OUT_ODM)/lib64/libstblur_capture_api.so \
     vendor/oneplus/pys110/proprietary/odm/lib64/libstdc++.so:$(TARGET_COPY_OUT_ODM)/lib64/libstdc++.so \
     vendor/oneplus/pys110/proprietary/odm/lib64/libstface_fd_api.so:$(TARGET_COPY_OUT_ODM)/lib64/libstface_fd_api.so \
     vendor/oneplus/pys110/proprietary/odm/lib64/libstfaceunlockppl_uff.so:$(TARGET_COPY_OUT_ODM)/lib64/libstfaceunlockppl_uff.so \
     vendor/oneplus/pys110/proprietary/odm/lib64/libstfd_mobile_api.so:$(TARGET_COPY_OUT_ODM)/lib64/libstfd_mobile_api.so \
-    vendor/oneplus/pys110/proprietary/odm/lib64/libsubsys-service.so:$(TARGET_COPY_OUT_ODM)/lib64/libsubsys-service.so \
     vendor/oneplus/pys110/proprietary/odm/lib64/libsubsys-utils.so:$(TARGET_COPY_OUT_ODM)/lib64/libsubsys-utils.so \
     vendor/oneplus/pys110/proprietary/odm/lib64/libtensorflowlite_oplus.so:$(TARGET_COPY_OUT_ODM)/lib64/libtensorflowlite_oplus.so \
     vendor/oneplus/pys110/proprietary/odm/lib64/libtfavib.so:$(TARGET_COPY_OUT_ODM)/lib64/libtfavib.so \
@@ -4568,6 +4769,7 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/pys110/proprietary/odm/lib64/vendor.oplus.hardware.camera_rfi-V2-ndk.so:$(TARGET_COPY_OUT_ODM)/lib64/vendor.oplus.hardware.camera_rfi-V2-ndk.so \
     vendor/oneplus/pys110/proprietary/odm/lib64/vendor.oplus.hardware.cammidasservice-V1-ndk.so:$(TARGET_COPY_OUT_ODM)/lib64/vendor.oplus.hardware.cammidasservice-V1-ndk.so \
     vendor/oneplus/pys110/proprietary/odm/lib64/vendor.oplus.hardware.charger-V11-ndk.so:$(TARGET_COPY_OUT_ODM)/lib64/vendor.oplus.hardware.charger-V11-ndk.so \
+    vendor/oneplus/pys110/proprietary/odm/lib64/vendor.oplus.hardware.charger-V12-ndk.so:$(TARGET_COPY_OUT_ODM)/lib64/vendor.oplus.hardware.charger-V12-ndk.so \
     vendor/oneplus/pys110/proprietary/odm/lib64/vendor.oplus.hardware.charger-V9-ndk.so:$(TARGET_COPY_OUT_ODM)/lib64/vendor.oplus.hardware.charger-V9-ndk.so \
     vendor/oneplus/pys110/proprietary/odm/lib64/vendor.oplus.hardware.charger@1.0.so:$(TARGET_COPY_OUT_ODM)/lib64/vendor.oplus.hardware.charger@1.0.so \
     vendor/oneplus/pys110/proprietary/odm/lib64/vendor.oplus.hardware.commondcs-V1-ndk.so:$(TARGET_COPY_OUT_ODM)/lib64/vendor.oplus.hardware.commondcs-V1-ndk.so \
@@ -4590,15 +4792,14 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/pys110/proprietary/odm/lib64/vendor.oplus.hardware.misc-V1-ndk.so:$(TARGET_COPY_OUT_ODM)/lib64/vendor.oplus.hardware.misc-V1-ndk.so \
     vendor/oneplus/pys110/proprietary/odm/lib64/vendor.oplus.hardware.nfc.esepower@1.0.so:$(TARGET_COPY_OUT_ODM)/lib64/vendor.oplus.hardware.nfc.esepower@1.0.so \
     vendor/oneplus/pys110/proprietary/odm/lib64/vendor.oplus.hardware.nfcExtns-V1-ndk.so:$(TARGET_COPY_OUT_ODM)/lib64/vendor.oplus.hardware.nfcExtns-V1-ndk.so \
-    vendor/oneplus/pys110/proprietary/odm/lib64/vendor.oplus.hardware.nfc_aidl-V2-ndk.so:$(TARGET_COPY_OUT_ODM)/lib64/vendor.oplus.hardware.nfc_aidl-V2-ndk.so \
+    vendor/oneplus/pys110/proprietary/odm/lib64/vendor.oplus.hardware.nfc_aidl-V3-ndk.so:$(TARGET_COPY_OUT_ODM)/lib64/vendor.oplus.hardware.nfc_aidl-V3-ndk.so \
     vendor/oneplus/pys110/proprietary/odm/lib64/vendor.oplus.hardware.olc2-V1-ndk.so:$(TARGET_COPY_OUT_ODM)/lib64/vendor.oplus.hardware.olc2-V1-ndk.so \
     vendor/oneplus/pys110/proprietary/odm/lib64/vendor.oplus.hardware.olc2-V2-ndk.so:$(TARGET_COPY_OUT_ODM)/lib64/vendor.oplus.hardware.olc2-V2-ndk.so \
     vendor/oneplus/pys110/proprietary/odm/lib64/vendor.oplus.hardware.olc2-V3-ndk.so:$(TARGET_COPY_OUT_ODM)/lib64/vendor.oplus.hardware.olc2-V3-ndk.so \
+    vendor/oneplus/pys110/proprietary/odm/lib64/vendor.oplus.hardware.olck_ca-V1-ndk.so:$(TARGET_COPY_OUT_ODM)/lib64/vendor.oplus.hardware.olck_ca-V1-ndk.so \
     vendor/oneplus/pys110/proprietary/odm/lib64/vendor.oplus.hardware.oplusSensor-V1-ndk.so:$(TARGET_COPY_OUT_ODM)/lib64/vendor.oplus.hardware.oplusSensor-V1-ndk.so \
     vendor/oneplus/pys110/proprietary/odm/lib64/vendor.oplus.hardware.oplusvibrator-V2-ndk.so:$(TARGET_COPY_OUT_ODM)/lib64/vendor.oplus.hardware.oplusvibrator-V2-ndk.so \
     vendor/oneplus/pys110/proprietary/odm/lib64/vendor.oplus.hardware.orms.ormsHalService@1.0.so:$(TARGET_COPY_OUT_ODM)/lib64/vendor.oplus.hardware.orms.ormsHalService@1.0.so \
-    vendor/oneplus/pys110/proprietary/odm/lib64/vendor.oplus.hardware.orms@1.0.so:$(TARGET_COPY_OUT_ODM)/lib64/vendor.oplus.hardware.orms@1.0.so \
-    vendor/oneplus/pys110/proprietary/odm/lib64/vendor.oplus.hardware.ormsHalService-V1-ndk.so:$(TARGET_COPY_OUT_ODM)/lib64/vendor.oplus.hardware.ormsHalService-V1-ndk.so \
     vendor/oneplus/pys110/proprietary/odm/lib64/vendor.oplus.hardware.osense.client-V1-ndk.so:$(TARGET_COPY_OUT_ODM)/lib64/vendor.oplus.hardware.osense.client-V1-ndk.so \
     vendor/oneplus/pys110/proprietary/odm/lib64/vendor.oplus.hardware.osense.client@1.0.so:$(TARGET_COPY_OUT_ODM)/lib64/vendor.oplus.hardware.osense.client@1.0.so \
     vendor/oneplus/pys110/proprietary/odm/lib64/vendor.oplus.hardware.performance-V1-ndk.so:$(TARGET_COPY_OUT_ODM)/lib64/vendor.oplus.hardware.performance-V1-ndk.so \
@@ -4613,7 +4814,7 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/pys110/proprietary/odm/lib64/vendor.oplus.hardware.stability.oplus_project-V3-ndk.so:$(TARGET_COPY_OUT_ODM)/lib64/vendor.oplus.hardware.stability.oplus_project-V3-ndk.so \
     vendor/oneplus/pys110/proprietary/odm/lib64/vendor.oplus.hardware.stability.oplus_project@1.0.so:$(TARGET_COPY_OUT_ODM)/lib64/vendor.oplus.hardware.stability.oplus_project@1.0.so \
     vendor/oneplus/pys110/proprietary/odm/lib64/vendor.oplus.hardware.subsys-V5-ndk.so:$(TARGET_COPY_OUT_ODM)/lib64/vendor.oplus.hardware.subsys-V5-ndk.so \
-    vendor/oneplus/pys110/proprietary/odm/lib64/vendor.oplus.hardware.subsys_radio-V9-ndk.so:$(TARGET_COPY_OUT_ODM)/lib64/vendor.oplus.hardware.subsys_radio-V9-ndk.so \
+    vendor/oneplus/pys110/proprietary/odm/lib64/vendor.oplus.hardware.subsys_radio-V2-ndk.so:$(TARGET_COPY_OUT_ODM)/lib64/vendor.oplus.hardware.subsys_radio-V2-ndk.so \
     vendor/oneplus/pys110/proprietary/odm/lib64/vendor.oplus.hardware.touch-V1-ndk.so:$(TARGET_COPY_OUT_ODM)/lib64/vendor.oplus.hardware.touch-V1-ndk.so \
     vendor/oneplus/pys110/proprietary/odm/lib64/vendor.oplus.hardware.touch-V2-ndk.so:$(TARGET_COPY_OUT_ODM)/lib64/vendor.oplus.hardware.touch-V2-ndk.so \
     vendor/oneplus/pys110/proprietary/odm/lib64/vendor.oplus.hardware.transmessage-V1-ndk.so:$(TARGET_COPY_OUT_ODM)/lib64/vendor.oplus.hardware.transmessage-V1-ndk.so \
@@ -4727,7 +4928,6 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/pys110/proprietary/vendor/bin/gsm0710muxd:$(TARGET_COPY_OUT_VENDOR)/bin/gsm0710muxd \
     vendor/oneplus/pys110/proprietary/vendor/bin/hostapd_cli:$(TARGET_COPY_OUT_VENDOR)/bin/hostapd_cli \
     vendor/oneplus/pys110/proprietary/vendor/bin/hw/android.hardware.audio.service.mediatek:$(TARGET_COPY_OUT_VENDOR)/bin/hw/android.hardware.audio.service.mediatek \
-    vendor/oneplus/pys110/proprietary/vendor/bin/hw/android.hardware.bluetooth-service-mediatek:$(TARGET_COPY_OUT_VENDOR)/bin/hw/android.hardware.bluetooth-service-mediatek \
     vendor/oneplus/pys110/proprietary/vendor/bin/hw/android.hardware.bluetooth@1.1-service-mediatek:$(TARGET_COPY_OUT_VENDOR)/bin/hw/android.hardware.bluetooth@1.1-service-mediatek \
     vendor/oneplus/pys110/proprietary/vendor/bin/hw/android.hardware.boot-service.mtk:$(TARGET_COPY_OUT_VENDOR)/bin/hw/android.hardware.boot-service.mtk \
     vendor/oneplus/pys110/proprietary/vendor/bin/hw/android.hardware.cas-service.example:$(TARGET_COPY_OUT_VENDOR)/bin/hw/android.hardware.cas-service.example \
@@ -4739,7 +4939,6 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/pys110/proprietary/vendor/bin/hw/android.hardware.lights-service.mediatek:$(TARGET_COPY_OUT_VENDOR)/bin/hw/android.hardware.lights-service.mediatek \
     vendor/oneplus/pys110/proprietary/vendor/bin/hw/android.hardware.media.c2@1.2-mediatek:$(TARGET_COPY_OUT_VENDOR)/bin/hw/android.hardware.media.c2@1.2-mediatek \
     vendor/oneplus/pys110/proprietary/vendor/bin/hw/android.hardware.media.c2@1.2-mediatek-64b:$(TARGET_COPY_OUT_VENDOR)/bin/hw/android.hardware.media.c2@1.2-mediatek-64b \
-    vendor/oneplus/pys110/proprietary/vendor/bin/hw/android.hardware.memtrack-service.mediatek:$(TARGET_COPY_OUT_VENDOR)/bin/hw/android.hardware.memtrack-service.mediatek \
     vendor/oneplus/pys110/proprietary/vendor/bin/hw/android.hardware.neuralnetworks-shim-service-mtk:$(TARGET_COPY_OUT_VENDOR)/bin/hw/android.hardware.neuralnetworks-shim-service-mtk \
     vendor/oneplus/pys110/proprietary/vendor/bin/hw/android.hardware.neuralnetworks-shim-service-mtk-lazy:$(TARGET_COPY_OUT_VENDOR)/bin/hw/android.hardware.neuralnetworks-shim-service-mtk-lazy \
     vendor/oneplus/pys110/proprietary/vendor/bin/hw/android.hardware.secure_element@1.2-service-mediatek:$(TARGET_COPY_OUT_VENDOR)/bin/hw/android.hardware.secure_element@1.2-service-mediatek \
@@ -4978,6 +5177,7 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/pys110/proprietary/vendor/etc/bluetooth_ums_offload_audio_policy_configuration.xml:$(TARGET_COPY_OUT_VENDOR)/etc/bluetooth_ums_offload_audio_policy_configuration.xml \
     vendor/oneplus/pys110/proprietary/vendor/etc/boringssl_self_test.zygote64.rc:$(TARGET_COPY_OUT_VENDOR)/etc/boringssl_self_test.zygote64.rc \
     vendor/oneplus/pys110/proprietary/vendor/etc/boringssl_self_test.zygote64_32.rc:$(TARGET_COPY_OUT_VENDOR)/etc/boringssl_self_test.zygote64_32.rc \
+    vendor/oneplus/pys110/proprietary/vendor/etc/cgroups.json:$(TARGET_COPY_OUT_VENDOR)/etc/cgroups.json \
     vendor/oneplus/pys110/proprietary/vendor/etc/command.csv:$(TARGET_COPY_OUT_VENDOR)/etc/command.csv \
     vendor/oneplus/pys110/proprietary/vendor/etc/cust_color.xml:$(TARGET_COPY_OUT_VENDOR)/etc/cust_color.xml \
     vendor/oneplus/pys110/proprietary/vendor/etc/cust_pq.xml:$(TARGET_COPY_OUT_VENDOR)/etc/cust_pq.xml \
@@ -5027,7 +5227,6 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/pys110/proprietary/vendor/etc/init.insmod.mt6878.cfg:$(TARGET_COPY_OUT_VENDOR)/etc/init.insmod.mt6878.cfg \
     vendor/oneplus/pys110/proprietary/vendor/etc/init/aee_aedv64_v2.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/aee_aedv64_v2.rc \
     vendor/oneplus/pys110/proprietary/vendor/etc/init/android.hardware.audio.service.mediatek.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.audio.service.mediatek.rc \
-    vendor/oneplus/pys110/proprietary/vendor/etc/init/android.hardware.bluetooth-service-mediatek.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.bluetooth-service-mediatek.rc \
     vendor/oneplus/pys110/proprietary/vendor/etc/init/android.hardware.bluetooth@1.1-service-mediatek.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.bluetooth@1.1-service-mediatek.rc \
     vendor/oneplus/pys110/proprietary/vendor/etc/init/android.hardware.boot-service.mtk.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.boot-service.mtk.rc \
     vendor/oneplus/pys110/proprietary/vendor/etc/init/android.hardware.drm-service.clearkey.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.drm-service.clearkey.rc \
@@ -5038,7 +5237,7 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/pys110/proprietary/vendor/etc/init/android.hardware.graphics.composer@3.2-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.graphics.composer@3.2-service.rc \
     vendor/oneplus/pys110/proprietary/vendor/etc/init/android.hardware.health-service.example.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.health-service.example.rc \
     vendor/oneplus/pys110/proprietary/vendor/etc/init/android.hardware.media.c2@1.2-mediatek-64b.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.media.c2@1.2-mediatek-64b.rc \
-    vendor/oneplus/pys110/proprietary/vendor/etc/init/android.hardware.neuralnetworks-shim-service-mtk.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.neuralnetworks-shim-service-mtk.rc \
+    vendor/oneplus/pys110/proprietary/vendor/etc/init/android.hardware.neuralnetworks-shim-service-mtk-lazy.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.neuralnetworks-shim-service-mtk-lazy.rc \
     vendor/oneplus/pys110/proprietary/vendor/etc/init/android.hardware.secure_element@1.2-service-mediatek.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.secure_element@1.2-service-mediatek.rc \
     vendor/oneplus/pys110/proprietary/vendor/etc/init/android.hardware.security.keymint@3.0-service.trustonic.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.security.keymint@3.0-service.trustonic.rc \
     vendor/oneplus/pys110/proprietary/vendor/etc/init/android.hardware.sensors-service-multihal.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.sensors-service-multihal.rc \
@@ -5107,7 +5306,6 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/pys110/proprietary/vendor/etc/init/loghidlvendorservice.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/loghidlvendorservice.rc \
     vendor/oneplus/pys110/proprietary/vendor/etc/init/mbrain-mtk-default.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/mbrain-mtk-default.rc \
     vendor/oneplus/pys110/proprietary/vendor/etc/init/md_monitor.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/md_monitor.rc \
-    vendor/oneplus/pys110/proprietary/vendor/etc/init/memtrack-mediatek.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/memtrack-mediatek.rc \
     vendor/oneplus/pys110/proprietary/vendor/etc/init/mtk_agpsd_p.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/mtk_agpsd_p.rc \
     vendor/oneplus/pys110/proprietary/vendor/etc/init/mtk_gnss.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/mtk_gnss.rc \
     vendor/oneplus/pys110/proprietary/vendor/etc/init/mtk_lbs_service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/mtk_lbs_service.rc \
@@ -5422,7 +5620,6 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/pys110/proprietary/vendor/etc/usb_audio_policy_configuration.xml:$(TARGET_COPY_OUT_VENDOR)/etc/usb_audio_policy_configuration.xml \
     vendor/oneplus/pys110/proprietary/vendor/etc/vendor-apns-conf.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vendor-apns-conf.xml \
     vendor/oneplus/pys110/proprietary/vendor/etc/vintf/manifest/CommandService.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/CommandService.xml \
-    vendor/oneplus/pys110/proprietary/vendor/etc/vintf/manifest/android.hardware.bluetooth-service-mediatek.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/android.hardware.bluetooth-service-mediatek.xml \
     vendor/oneplus/pys110/proprietary/vendor/etc/vintf/manifest/android.hardware.boot-service.mtk.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/android.hardware.boot-service.mtk.xml \
     vendor/oneplus/pys110/proprietary/vendor/etc/vintf/manifest/android.hardware.cas-service.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/android.hardware.cas-service.xml \
     vendor/oneplus/pys110/proprietary/vendor/etc/vintf/manifest/android.hardware.drm-service.clearkey.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/android.hardware.drm-service.clearkey.xml \
@@ -5455,7 +5652,6 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/pys110/proprietary/vendor/etc/vintf/manifest/manifest_mmlpq.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/manifest_mmlpq.xml \
     vendor/oneplus/pys110/proprietary/vendor/etc/vintf/manifest/manifest_soter_aidl.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/manifest_soter_aidl.xml \
     vendor/oneplus/pys110/proprietary/vendor/etc/vintf/manifest/mapper.mediatek.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/mapper.mediatek.xml \
-    vendor/oneplus/pys110/proprietary/vendor/etc/vintf/manifest/memtrack-mediatek.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/memtrack-mediatek.xml \
     vendor/oneplus/pys110/proprietary/vendor/etc/vintf/manifest/mtk_lbs_service.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/mtk_lbs_service.xml \
     vendor/oneplus/pys110/proprietary/vendor/etc/vintf/manifest/mtkgnss-batching.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/mtkgnss-batching.xml \
     vendor/oneplus/pys110/proprietary/vendor/etc/vintf/manifest/mtkpower_applist-mtk-default.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/mtkpower_applist-mtk-default.xml \
@@ -5706,6 +5902,7 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/pys110/proprietary/vendor/lib/libaal_sec.so:$(TARGET_COPY_OUT_VENDOR)/lib/libaal_sec.so \
     vendor/oneplus/pys110/proprietary/vendor/lib/libadpcmdec_mtk.so:$(TARGET_COPY_OUT_VENDOR)/lib/libadpcmdec_mtk.so \
     vendor/oneplus/pys110/proprietary/vendor/lib/libaedv.so:$(TARGET_COPY_OUT_VENDOR)/lib/libaedv.so \
+    vendor/oneplus/pys110/proprietary/vendor/lib/libaeezipv.so:$(TARGET_COPY_OUT_VENDOR)/lib/libaeezipv.so \
     vendor/oneplus/pys110/proprietary/vendor/lib/libaispq.so:$(TARGET_COPY_OUT_VENDOR)/lib/libaispq.so \
     vendor/oneplus/pys110/proprietary/vendor/lib/libalsautils.so:$(TARGET_COPY_OUT_VENDOR)/lib/libalsautils.so \
     vendor/oneplus/pys110/proprietary/vendor/lib/libapmonitor_vendor.so:$(TARGET_COPY_OUT_VENDOR)/lib/libapmonitor_vendor.so \
@@ -5913,7 +6110,7 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/pys110/proprietary/vendor/lib/libnvram_sec.so:$(TARGET_COPY_OUT_VENDOR)/lib/libnvram_sec.so \
     vendor/oneplus/pys110/proprietary/vendor/lib/libnwk_opt_halwrap_vendor.so:$(TARGET_COPY_OUT_VENDOR)/lib/libnwk_opt_halwrap_vendor.so \
     vendor/oneplus/pys110/proprietary/vendor/lib/libnxp_extamp_intf.so:$(TARGET_COPY_OUT_VENDOR)/lib/libnxp_extamp_intf.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib/libocam.otp.data.so:$(TARGET_COPY_OUT_VENDOR)/lib/libocam.otp.data.so \
+    vendor/oneplus/pys110/proprietary/vendor/lib/libocam_cameramonitor.so:$(TARGET_COPY_OUT_VENDOR)/lib/libocam_cameramonitor.so \
     vendor/oneplus/pys110/proprietary/vendor/lib/libocamera_feature.so:$(TARGET_COPY_OUT_VENDOR)/lib/libocamera_feature.so \
     vendor/oneplus/pys110/proprietary/vendor/lib/libolc_vnd.so:$(TARGET_COPY_OUT_VENDOR)/lib/libolc_vnd.so \
     vendor/oneplus/pys110/proprietary/vendor/lib/liboplus_audio_config.so:$(TARGET_COPY_OUT_VENDOR)/lib/liboplus_audio_config.so \
@@ -5999,126 +6196,101 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/pys110/proprietary/vendor/lib/mediacas/libclearkeycasplugin.so:$(TARGET_COPY_OUT_VENDOR)/lib/mediacas/libclearkeycasplugin.so \
     vendor/oneplus/pys110/proprietary/vendor/lib/mediadrm/libdrmclearkeyplugin.so:$(TARGET_COPY_OUT_VENDOR)/lib/mediadrm/libdrmclearkeyplugin.so \
     vendor/oneplus/pys110/proprietary/vendor/lib/mediadrm/libmockdrmcryptoplugin.so:$(TARGET_COPY_OUT_VENDOR)/lib/mediadrm/libmockdrmcryptoplugin.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/alphahfront_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/alphahfront_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/alphahfront_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/alphahfront_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/alphahmain_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/alphahmain_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/alphahmain_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/alphahmain_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/alphahmono_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/alphahmono_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/alphahmono_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/alphahmono_mipi_raw_tuning.so \
     vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/arm.graphics-V4-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/arm.graphics-V4-ndk.so \
     vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/arm.mali.platform-V2-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/arm.mali.platform-V2-ndk.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/baikalmfront2_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/baikalmfront2_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/baikalmfront2_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/baikalmfront2_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/baikalmfront3_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/baikalmfront3_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/baikalmfront3_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/baikalmfront3_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/baikalmfront_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/baikalmfront_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/baikalmfront_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/baikalmfront_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/baikalmmain_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/baikalmmain_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/baikalmmain_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/baikalmmain_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/baikalmmono_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/baikalmmono_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/baikalmmono_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/baikalmmono_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/casiofront_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/casiofront_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/casiofront_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/casiofront_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/casiomain2_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/casiomain2_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/casiomain2_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/casiomain2_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/casiomain_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/casiomain_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/casiomain_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/casiomain_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/casiomfront_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/casiomfront_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/casiomfront_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/casiomfront_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/casiommain_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/casiommain_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/casiommain_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/casiommain_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/casiomono_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/casiomono_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/casiomono_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/casiomono_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/casiomuwide_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/casiomuwide_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/casiomuwide_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/casiomuwide_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/casiopfront_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/casiopfront_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/casiopfront_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/casiopfront_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/casiopmain_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/casiopmain_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/casiopmain_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/casiopmain_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/casiowide_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/casiowide_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/casiowide_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/casiowide_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/casioxfront2_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/casioxfront2_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/casioxfront2_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/casioxfront2_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/casioxfront_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/casioxfront_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/casioxfront_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/casioxfront_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/casioxmain_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/casioxmain_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/casioxmain_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/casioxmain_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/casioxmono_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/casioxmono_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/casioxmono_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/casioxmono_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/casioxwide_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/casioxwide_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/casioxwide_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/casioxwide_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/casioyfront2_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/casioyfront2_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/casioyfront2_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/casioyfront2_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/casioyfront_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/casioyfront_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/casioyfront_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/casioyfront_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/casioymain_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/casioymain_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/casioymain_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/casioymain_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/casioymono_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/casioymono_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/casioymono_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/casioymono_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/casioyuwide_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/casioyuwide_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/casioyuwide_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/casioyuwide_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/chromefront_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/chromefront_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/chromefront_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/chromefront_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/chromemain_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/chromemain_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/chromemain_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/chromemain_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/cruiserhfront2_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/cruiserhfront2_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/cruiserhfront2_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/cruiserhfront2_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/cruiserhfront_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/cruiserhfront_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/cruiserhfront_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/cruiserhfront_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/cruiserhmain2_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/cruiserhmain2_mipi_raw_IdxMgr.so \
+    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/cruiserhkfront_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/cruiserhkfront_mipi_raw_tuning.so \
+    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/cruiserhkmain_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/cruiserhkmain_mipi_raw_tuning.so \
+    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/cruiserhkmono_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/cruiserhkmono_mipi_raw_tuning.so \
     vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/cruiserhmain2_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/cruiserhmain2_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/cruiserhmain_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/cruiserhmain_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/cruiserhmain_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/cruiserhmain_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/cruiserhmono2_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/cruiserhmono2_mipi_raw_IdxMgr.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/cruiserhmono2_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/cruiserhmono2_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/cruiserhmono_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/cruiserhmono_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/cruiserhmono_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/cruiserhmono_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/greenlandfront_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/greenlandfront_mipi_raw_IdxMgr.so \
+    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/cruiserhuwide_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/cruiserhuwide_mipi_raw_tuning.so \
+    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/digibabyf4front_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/digibabyf4front_mipi_raw_tuning.so \
+    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/digibabyf4main_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/digibabyf4main_mipi_raw_tuning.so \
+    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/digibabyf4tele_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/digibabyf4tele_mipi_raw_tuning.so \
+    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/digibabyf4uwide_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/digibabyf4uwide_mipi_raw_tuning.so \
+    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/dnffront_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/dnffront_mipi_raw_tuning.so \
+    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/dnfmain_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/dnfmain_mipi_raw_tuning.so \
+    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/dnfmono_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/dnfmono_mipi_raw_tuning.so \
+    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/dnfpfront_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/dnfpfront_mipi_raw_tuning.so \
+    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/dnfpmain_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/dnfpmain_mipi_raw_tuning.so \
+    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/dnfpuwide_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/dnfpuwide_mipi_raw_tuning.so \
+    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/dnfrfront_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/dnfrfront_mipi_raw_tuning.so \
+    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/dnfrmain_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/dnfrmain_mipi_raw_tuning.so \
+    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/dnfruwide_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/dnfruwide_mipi_raw_tuning.so \
+    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/eh5front_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/eh5front_mipi_raw_tuning.so \
+    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/eh5main_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/eh5main_mipi_raw_tuning.so \
+    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/eh5mono_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/eh5mono_mipi_raw_tuning.so \
     vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/greenlandfront_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/greenlandfront_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/greenlandmain_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/greenlandmain_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/greenlandmain_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/greenlandmain_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/imx214_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/imx214_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/imx214_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/imx214_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/imx334_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/imx334_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/imx334_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/imx334_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/imx481_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/imx481_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/imx481_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/imx481_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/imx499_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/imx499_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/imx499_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/imx499_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/imx586_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/imx586_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/imx586_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/imx586_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/imx598_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/imx598_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/imx598_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/imx598_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/imx709o_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/imx709o_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/imx709o_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/imx709o_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/imx758_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/imx758_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/imx758_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/imx758_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/imx766_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/imx766_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/imx766_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/imx766_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/imx766dual_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/imx766dual_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/imx766dual_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/imx766dual_mipi_raw_tuning.so \
     vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/imx766dualo_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/imx766dualo_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/imx766o_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/imx766o_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/imx766o_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/imx766o_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/imx989_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/imx989_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/imx989_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/imx989_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/iwcfront_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/iwcfront_mipi_raw_IdxMgr.so \
+    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/iwcafront_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/iwcafront_mipi_raw_tuning.so \
+    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/iwcamain_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/iwcamain_mipi_raw_tuning.so \
+    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/iwcauwide_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/iwcauwide_mipi_raw_tuning.so \
     vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/iwcfront_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/iwcfront_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/iwcmain_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/iwcmain_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/iwcmain_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/iwcmain_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/iwcpfront_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/iwcpfront_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/iwcpfront_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/iwcpfront_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/iwcpmain_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/iwcpmain_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/iwcpmain_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/iwcpmain_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/iwcpuwide_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/iwcpuwide_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/iwcpuwide_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/iwcpuwide_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/iwcuwide_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/iwcuwide_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/iwcuwide_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/iwcuwide_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/koffront_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/koffront_mipi_raw_IdxMgr.so \
+    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/kjinxffront_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/kjinxffront_mipi_raw_tuning.so \
+    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/kjinxfmain_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/kjinxfmain_mipi_raw_tuning.so \
+    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/kjinxfsfront_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/kjinxfsfront_mipi_raw_tuning.so \
+    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/kjinxfsmain_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/kjinxfsmain_mipi_raw_tuning.so \
+    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/kjinxfsuwide_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/kjinxfsuwide_mipi_raw_tuning.so \
+    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/kjinxfuwide_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/kjinxfuwide_mipi_raw_tuning.so \
+    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/kjinxmfront2_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/kjinxmfront2_mipi_raw_tuning.so \
+    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/kjinxmmain_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/kjinxmmain_mipi_raw_tuning.so \
+    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/kjinxmsfront_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/kjinxmsfront_mipi_raw_tuning.so \
+    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/kjinxmsmain_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/kjinxmsmain_mipi_raw_tuning.so \
+    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/kjinxmsuwide_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/kjinxmsuwide_mipi_raw_tuning.so \
+    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/kjinxmuwide2_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/kjinxmuwide2_mipi_raw_tuning.so \
     vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/koffront_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/koffront_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/kofmain_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/kofmain_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/kofmain_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/kofmain_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/kofmono_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/kofmono_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/kofmono_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/kofmono_mipi_raw_tuning.so \
     vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/lib3a.ae.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/lib3a.ae.so \
     vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/lib3a.af.assist.models1d.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/lib3a.af.assist.models1d.so \
@@ -6205,65 +6377,37 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/libpqparamparser.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/libpqparamparser.so \
     vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/libvcodec_utility.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/libvcodec_utility.so \
     vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/libvcodecdrv.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/libvcodecdrv.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/lolfront_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/lolfront_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/lolfront_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/lolfront_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/lolmain_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/lolmain_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/lolmain_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/lolmain_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/loluwide_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/loluwide_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/loluwide_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/loluwide_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/luxl5front2_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/luxl5front2_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/luxl5front2_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/luxl5front2_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/luxl5front_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/luxl5front_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/luxl5front_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/luxl5front_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/luxl5main2_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/luxl5main2_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/luxl5main2_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/luxl5main2_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/luxl5main_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/luxl5main_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/luxl5main_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/luxl5main_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/luxl5mono_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/luxl5mono_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/luxl5mono_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/luxl5mono_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/luxl5uwide_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/luxl5uwide_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/luxl5uwide_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/luxl5uwide_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/lycheef4front_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/lycheef4front_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/lycheef4front_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/lycheef4front_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/lycheef4main_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/lycheef4main_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/lycheef4main_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/lycheef4main_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/lycheef4tele_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/lycheef4tele_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/lycheef4tele_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/lycheef4tele_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/lycheef4uwide_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/lycheef4uwide_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/lycheef4uwide_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/lycheef4uwide_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/mtk000_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/mtk000_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/mtk000_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/mtk000_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/omegas2front_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/omegas2front_mipi_raw_IdxMgr.so \
+    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/norifront_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/norifront_mipi_raw_tuning.so \
+    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/norimain_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/norimain_mipi_raw_tuning.so \
     vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/omegas2front_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/omegas2front_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/omegas2main_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/omegas2main_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/omegas2main_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/omegas2main_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/omegas2tele_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/omegas2tele_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/omegas2tele_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/omegas2tele_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/omegas2wide_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/omegas2wide_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/omegas2wide_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/omegas2wide_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/omegas3front2_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/omegas3front2_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/omegas3front2_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/omegas3front2_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/omegas3front_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/omegas3front_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/omegas3front_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/omegas3front_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/omegas3macro_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/omegas3macro_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/omegas3macro_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/omegas3macro_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/omegas3main_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/omegas3main_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/omegas3main_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/omegas3main_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/omegas3wide_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/omegas3wide_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/omegas3wide_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/omegas3wide_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/ov48b_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/ov48b_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/ov48b_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/ov48b_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/s5k3m5sx_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/s5k3m5sx_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/s5k3m5sx_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/s5k3m5sx_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/s5k3p9sp_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/s5k3p9sp_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/s5k3p9sp_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/s5k3p9sp_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/suzukifront_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/suzukifront_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/suzukifront_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/suzukifront_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/suzukiofront_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/suzukiofront_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/suzukiofront_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/suzukiofront_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/suzukiomain_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/suzukiomain_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/suzukiomain_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/suzukiomain_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/suzukiomono_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/suzukiomono_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib/mt6878/suzukiomono_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6878/suzukiomono_mipi_raw_tuning.so \
     vendor/oneplus/pys110/proprietary/vendor/lib/mt6897/libdpframework.so.hbtf:$(TARGET_COPY_OUT_VENDOR)/lib/mt6897/libdpframework.so.hbtf \
     vendor/oneplus/pys110/proprietary/vendor/lib/mt6897/libpq_sec.so.hbtf:$(TARGET_COPY_OUT_VENDOR)/lib/mt6897/libpq_sec.so.hbtf \
@@ -6342,7 +6486,6 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/pys110/proprietary/vendor/lib/vendor.oplus.hardware.commondcs-V1-ndk_platform.so:$(TARGET_COPY_OUT_VENDOR)/lib/vendor.oplus.hardware.commondcs-V1-ndk_platform.so \
     vendor/oneplus/pys110/proprietary/vendor/lib/vendor.oplus.hardware.olc2-V3-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib/vendor.oplus.hardware.olc2-V3-ndk.so \
     vendor/oneplus/pys110/proprietary/vendor/lib/vendor.oplus.hardware.osense.client-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib/vendor.oplus.hardware.osense.client-V1-ndk.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib/vendor.oplus.hardware.performance-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib/vendor.oplus.hardware.performance-V1-ndk.so \
     vendor/oneplus/pys110/proprietary/vendor/lib/vendor.oplus.hardware.urcc-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib/vendor.oplus.hardware.urcc-V1-ndk.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/APUWareApusysAidlServer.so:$(TARGET_COPY_OUT_VENDOR)/lib64/APUWareApusysAidlServer.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/APUWareUtilsAidlServer.so:$(TARGET_COPY_OUT_VENDOR)/lib64/APUWareUtilsAidlServer.so \
@@ -6370,7 +6513,6 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/pys110/proprietary/vendor/lib64/android.hardware.audio@7.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.audio@7.0.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/android.hardware.audio@7.1-util.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.audio@7.1-util.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/android.hardware.audio@7.1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.audio@7.1.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib64/android.hardware.bluetooth-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.bluetooth-V1-ndk.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/android.hardware.bluetooth.audio-V3-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.bluetooth.audio-V3-ndk.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/android.hardware.bluetooth.audio-impl-mediatek.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.bluetooth.audio-impl-mediatek.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/android.hardware.bluetooth.audio@2.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.bluetooth.audio@2.0.so \
@@ -6383,7 +6525,7 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/pys110/proprietary/vendor/lib64/android.hardware.camera.common-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.camera.common-V1-ndk.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/android.hardware.camera.common-V2-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.camera.common-V2-ndk.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/android.hardware.camera.common@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.camera.common@1.0.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib64/android.hardware.camera.device-V2-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.camera.device-V2-ndk.so \
+    vendor/oneplus/pys110/proprietary/vendor/lib64/android.hardware.camera.device-V3-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.camera.device-V3-ndk.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/android.hardware.camera.device@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.camera.device@1.0.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/android.hardware.camera.device@3.2.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.camera.device@3.2.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/android.hardware.camera.device@3.3.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.camera.device@3.3.so \
@@ -6391,7 +6533,7 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/pys110/proprietary/vendor/lib64/android.hardware.camera.device@3.5.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.camera.device@3.5.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/android.hardware.camera.device@3.6.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.camera.device@3.6.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/android.hardware.camera.metadata-V2-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.camera.metadata-V2-ndk.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib64/android.hardware.camera.provider-V2-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.camera.provider-V2-ndk.so \
+    vendor/oneplus/pys110/proprietary/vendor/lib64/android.hardware.camera.provider-V3-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.camera.provider-V3-ndk.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/android.hardware.camera.provider@2.4.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.camera.provider@2.4.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/android.hardware.camera.provider@2.5.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.camera.provider@2.5.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/android.hardware.camera.provider@2.6.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.camera.provider@2.6.so \
@@ -6548,6 +6690,7 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/pys110/proprietary/vendor/lib64/libaal_sec.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libaal_sec.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/libadpcmdec_mtk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libadpcmdec_mtk.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/libaedv.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libaedv.so \
+    vendor/oneplus/pys110/proprietary/vendor/lib64/libaeezipv.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libaeezipv.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/libagingdeamonftm.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libagingdeamonftm.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/libaibld.nn6.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libaibld.nn6.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/libaimemc.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libaimemc.so \
@@ -6609,7 +6752,6 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/pys110/proprietary/vendor/lib64/libcamalgo.utility.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcamalgo.utility.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/libcamalgo.vsdofUtil.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcamalgo.vsdofUtil.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/libcamalgo.warp.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcamalgo.warp.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib64/libcamera_core_hwi.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcamera_core_hwi.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/libcamera_sendextdata.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcamera_sendextdata.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/libcamxjson.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcamxjson.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/libcapctrl.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcapctrl.so \
@@ -6792,12 +6934,16 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/pys110/proprietary/vendor/lib64/libnvram_sec.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libnvram_sec.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/libnwk_opt_halwrap_vendor.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libnwk_opt_halwrap_vendor.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/libnxp_extamp_intf.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libnxp_extamp_intf.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib64/libocam.otp.data.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libocam.otp.data.so \
+    vendor/oneplus/pys110/proprietary/vendor/lib64/libocam_cameramonitor.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libocam_cameramonitor.so \
+    vendor/oneplus/pys110/proprietary/vendor/lib64/libocam_colorsensor.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libocam_colorsensor.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/libocam_common.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libocam_common.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/libocam_czocam_zslselector.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libocam_czocam_zslselector.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/libocam_fad.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libocam_fad.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/libocam_mvgsat.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libocam_mvgsat.so \
+    vendor/oneplus/pys110/proprietary/vendor/lib64/libocam_olog.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libocam_olog.so \
+    vendor/oneplus/pys110/proprietary/vendor/lib64/libocam_perf.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libocam_perf.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/libocam_sat_adaptor.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libocam_sat_adaptor.so \
+    vendor/oneplus/pys110/proprietary/vendor/lib64/libocam_utils.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libocam_utils.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/libocamera.custom.aaa.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libocamera.custom.aaa.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/libocamera.custom.fd.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libocamera.custom.fd.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/libocamera.custom.policy.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libocamera.custom.policy.so \
@@ -6806,7 +6952,6 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/pys110/proprietary/vendor/lib64/libolc_vnd.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libolc_vnd.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/liboplus_audio_config.so:$(TARGET_COPY_OUT_VENDOR)/lib64/liboplus_audio_config.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/liboplus_mtkcam_lightsensorprovider.so:$(TARGET_COPY_OUT_VENDOR)/lib64/liboplus_mtkcam_lightsensorprovider.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib64/liboplus_platform_hwi.so:$(TARGET_COPY_OUT_VENDOR)/lib64/liboplus_platform_hwi.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/libosensenativeproxy_client.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libosensenativeproxy_client.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/libpcap.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libpcap.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/libperfctl_vendor.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libperfctl_vendor.so \
@@ -6886,126 +7031,101 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mediacas/libclearkeycasplugin.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mediacas/libclearkeycasplugin.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mediadrm/libdrmclearkeyplugin.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mediadrm/libdrmclearkeyplugin.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mediadrm/libmockdrmcryptoplugin.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mediadrm/libmockdrmcryptoplugin.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/alphahfront_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/alphahfront_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/alphahfront_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/alphahfront_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/alphahmain_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/alphahmain_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/alphahmain_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/alphahmain_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/alphahmono_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/alphahmono_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/alphahmono_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/alphahmono_mipi_raw_tuning.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/arm.graphics-V4-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/arm.graphics-V4-ndk.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/arm.mali.platform-V2-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/arm.mali.platform-V2-ndk.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/baikalmfront2_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/baikalmfront2_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/baikalmfront2_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/baikalmfront2_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/baikalmfront3_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/baikalmfront3_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/baikalmfront3_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/baikalmfront3_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/baikalmfront_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/baikalmfront_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/baikalmfront_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/baikalmfront_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/baikalmmain_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/baikalmmain_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/baikalmmain_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/baikalmmain_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/baikalmmono_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/baikalmmono_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/baikalmmono_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/baikalmmono_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/casiofront_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/casiofront_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/casiofront_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/casiofront_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/casiomain2_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/casiomain2_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/casiomain2_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/casiomain2_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/casiomain_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/casiomain_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/casiomain_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/casiomain_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/casiomfront_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/casiomfront_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/casiomfront_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/casiomfront_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/casiommain_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/casiommain_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/casiommain_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/casiommain_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/casiomono_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/casiomono_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/casiomono_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/casiomono_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/casiomuwide_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/casiomuwide_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/casiomuwide_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/casiomuwide_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/casiopfront_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/casiopfront_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/casiopfront_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/casiopfront_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/casiopmain_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/casiopmain_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/casiopmain_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/casiopmain_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/casiowide_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/casiowide_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/casiowide_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/casiowide_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/casioxfront2_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/casioxfront2_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/casioxfront2_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/casioxfront2_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/casioxfront_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/casioxfront_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/casioxfront_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/casioxfront_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/casioxmain_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/casioxmain_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/casioxmain_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/casioxmain_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/casioxmono_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/casioxmono_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/casioxmono_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/casioxmono_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/casioxwide_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/casioxwide_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/casioxwide_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/casioxwide_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/casioyfront2_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/casioyfront2_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/casioyfront2_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/casioyfront2_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/casioyfront_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/casioyfront_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/casioyfront_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/casioyfront_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/casioymain_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/casioymain_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/casioymain_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/casioymain_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/casioymono_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/casioymono_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/casioymono_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/casioymono_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/casioyuwide_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/casioyuwide_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/casioyuwide_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/casioyuwide_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/chromefront_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/chromefront_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/chromefront_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/chromefront_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/chromemain_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/chromemain_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/chromemain_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/chromemain_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/cruiserhfront2_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/cruiserhfront2_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/cruiserhfront2_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/cruiserhfront2_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/cruiserhfront_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/cruiserhfront_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/cruiserhfront_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/cruiserhfront_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/cruiserhmain2_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/cruiserhmain2_mipi_raw_IdxMgr.so \
+    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/cruiserhkfront_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/cruiserhkfront_mipi_raw_tuning.so \
+    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/cruiserhkmain_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/cruiserhkmain_mipi_raw_tuning.so \
+    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/cruiserhkmono_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/cruiserhkmono_mipi_raw_tuning.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/cruiserhmain2_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/cruiserhmain2_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/cruiserhmain_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/cruiserhmain_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/cruiserhmain_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/cruiserhmain_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/cruiserhmono2_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/cruiserhmono2_mipi_raw_IdxMgr.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/cruiserhmono2_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/cruiserhmono2_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/cruiserhmono_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/cruiserhmono_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/cruiserhmono_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/cruiserhmono_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/greenlandfront_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/greenlandfront_mipi_raw_IdxMgr.so \
+    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/cruiserhuwide_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/cruiserhuwide_mipi_raw_tuning.so \
+    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/digibabyf4front_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/digibabyf4front_mipi_raw_tuning.so \
+    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/digibabyf4main_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/digibabyf4main_mipi_raw_tuning.so \
+    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/digibabyf4tele_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/digibabyf4tele_mipi_raw_tuning.so \
+    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/digibabyf4uwide_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/digibabyf4uwide_mipi_raw_tuning.so \
+    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/dnffront_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/dnffront_mipi_raw_tuning.so \
+    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/dnfmain_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/dnfmain_mipi_raw_tuning.so \
+    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/dnfmono_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/dnfmono_mipi_raw_tuning.so \
+    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/dnfpfront_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/dnfpfront_mipi_raw_tuning.so \
+    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/dnfpmain_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/dnfpmain_mipi_raw_tuning.so \
+    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/dnfpuwide_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/dnfpuwide_mipi_raw_tuning.so \
+    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/dnfrfront_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/dnfrfront_mipi_raw_tuning.so \
+    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/dnfrmain_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/dnfrmain_mipi_raw_tuning.so \
+    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/dnfruwide_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/dnfruwide_mipi_raw_tuning.so \
+    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/eh5front_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/eh5front_mipi_raw_tuning.so \
+    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/eh5main_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/eh5main_mipi_raw_tuning.so \
+    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/eh5mono_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/eh5mono_mipi_raw_tuning.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/greenlandfront_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/greenlandfront_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/greenlandmain_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/greenlandmain_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/greenlandmain_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/greenlandmain_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/imx214_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/imx214_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/imx214_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/imx214_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/imx334_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/imx334_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/imx334_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/imx334_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/imx481_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/imx481_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/imx481_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/imx481_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/imx499_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/imx499_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/imx499_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/imx499_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/imx586_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/imx586_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/imx586_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/imx586_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/imx598_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/imx598_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/imx598_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/imx598_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/imx709o_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/imx709o_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/imx709o_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/imx709o_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/imx758_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/imx758_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/imx758_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/imx758_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/imx766_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/imx766_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/imx766_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/imx766_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/imx766dual_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/imx766dual_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/imx766dual_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/imx766dual_mipi_raw_tuning.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/imx766dualo_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/imx766dualo_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/imx766o_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/imx766o_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/imx766o_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/imx766o_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/imx989_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/imx989_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/imx989_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/imx989_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/iwcfront_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/iwcfront_mipi_raw_IdxMgr.so \
+    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/iwcafront_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/iwcafront_mipi_raw_tuning.so \
+    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/iwcamain_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/iwcamain_mipi_raw_tuning.so \
+    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/iwcauwide_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/iwcauwide_mipi_raw_tuning.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/iwcfront_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/iwcfront_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/iwcmain_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/iwcmain_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/iwcmain_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/iwcmain_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/iwcpfront_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/iwcpfront_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/iwcpfront_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/iwcpfront_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/iwcpmain_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/iwcpmain_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/iwcpmain_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/iwcpmain_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/iwcpuwide_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/iwcpuwide_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/iwcpuwide_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/iwcpuwide_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/iwcuwide_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/iwcuwide_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/iwcuwide_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/iwcuwide_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/koffront_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/koffront_mipi_raw_IdxMgr.so \
+    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/kjinxffront_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/kjinxffront_mipi_raw_tuning.so \
+    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/kjinxfmain_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/kjinxfmain_mipi_raw_tuning.so \
+    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/kjinxfsfront_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/kjinxfsfront_mipi_raw_tuning.so \
+    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/kjinxfsmain_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/kjinxfsmain_mipi_raw_tuning.so \
+    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/kjinxfsuwide_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/kjinxfsuwide_mipi_raw_tuning.so \
+    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/kjinxfuwide_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/kjinxfuwide_mipi_raw_tuning.so \
+    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/kjinxmfront2_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/kjinxmfront2_mipi_raw_tuning.so \
+    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/kjinxmmain_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/kjinxmmain_mipi_raw_tuning.so \
+    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/kjinxmsfront_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/kjinxmsfront_mipi_raw_tuning.so \
+    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/kjinxmsmain_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/kjinxmsmain_mipi_raw_tuning.so \
+    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/kjinxmsuwide_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/kjinxmsuwide_mipi_raw_tuning.so \
+    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/kjinxmuwide2_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/kjinxmuwide2_mipi_raw_tuning.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/koffront_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/koffront_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/kofmain_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/kofmain_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/kofmain_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/kofmain_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/kofmono_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/kofmono_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/kofmono_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/kofmono_mipi_raw_tuning.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/lib3a.ae.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/lib3a.ae.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/lib3a.ae.stat.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/lib3a.ae.stat.so \
@@ -7151,7 +7271,6 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/libcamera.custom.af_assist_mgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/libcamera.custom.af_assist_mgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/libcamera.custom.af_assist_pdp.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/libcamera.custom.af_assist_pdp.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/libcamera.customae.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/libcamera.customae.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/libcamera.customawb.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/libcamera.customawb.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/libcamera.customflk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/libcamera.customflk.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/libcameracustom.camera.3a.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/libcameracustom.camera.3a.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/libcameracustom.camera.isp.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/libcameracustom.camera.isp.so \
@@ -7228,7 +7347,6 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/libmtkcam.featurepipe.depthmap.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/libmtkcam.featurepipe.depthmap.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/libmtkcam.featurepipe.p2g.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/libmtkcam.featurepipe.p2g.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/libmtkcam.featurepipe.streaming.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/libmtkcam.featurepipe.streaming.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/libmtkcam.featurepipe.vsdof.wrapper.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/libmtkcam.featurepipe.vsdof.wrapper.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/libmtkcam.logicalcaminfoprovider.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/libmtkcam.logicalcaminfoprovider.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/libmtkcam.logicalmodule.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/libmtkcam.logicalmodule.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/libmtkcam.ndd.limit.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/libmtkcam.ndd.limit.so \
@@ -7238,10 +7356,6 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/libmtkcam_aicolor.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/libmtkcam_aicolor.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/libmtkcam_aie.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/libmtkcam_aie.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/libmtkcam_android_zslprocessor.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/libmtkcam_android_zslprocessor.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/libmtkcam_aov.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/libmtkcam_aov.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/libmtkcam_aov_cust.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/libmtkcam_aov_cust.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/libmtkcam_aov_plat.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/libmtkcam_aov_plat.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/libmtkcam_aov_sys.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/libmtkcam_aov_sys.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/libmtkcam_buffer_flush.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/libmtkcam_buffer_flush.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/libmtkcam_c2psperfctrl.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/libmtkcam_c2psperfctrl.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/libmtkcam_ca.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/libmtkcam_ca.so \
@@ -7255,8 +7369,6 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/libmtkcam_custom.calibration_convertor.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/libmtkcam_custom.calibration_convertor.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/libmtkcam_custom.metadata.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/libmtkcam_custom.metadata.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/libmtkcam_custom.policy.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/libmtkcam_custom.policy.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/libmtkcam_custom_sampleselector.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/libmtkcam_custom_sampleselector.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/libmtkcam_custom_zsdhdrselector.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/libmtkcam_custom_zsdhdrselector.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/libmtkcam_custzone.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/libmtkcam_custzone.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/libmtkcam_debugutils.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/libmtkcam_debugutils.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/libmtkcam_detectnode.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/libmtkcam_detectnode.so \
@@ -7278,7 +7390,6 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/libmtkcam_hal_android_device.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/libmtkcam_hal_android_device.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/libmtkcam_hal_android_provider.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/libmtkcam_hal_android_provider.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/libmtkcam_hal_android_utils.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/libmtkcam_hal_android_utils.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/libmtkcam_hal_aov.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/libmtkcam_hal_aov.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/libmtkcam_hal_core_app.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/libmtkcam_hal_core_app.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/libmtkcam_hal_core_app_cbadaptor.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/libmtkcam_hal_core_app_cbadaptor.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/libmtkcam_hal_core_device.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/libmtkcam_hal_core_device.so \
@@ -7348,12 +7459,10 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/libmtkcam_taskmgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/libmtkcam_taskmgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/libmtkcam_thirdparty.core.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/libmtkcam_thirdparty.core.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/libmtkcam_thirdparty.customer.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/libmtkcam_thirdparty.customer.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/libmtkcam_thirdparty.customzone.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/libmtkcam_thirdparty.customzone.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/libmtkcam_thirdparty.mtk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/libmtkcam_thirdparty.mtk.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/libmtkcam_thirdparty.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/libmtkcam_thirdparty.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/libmtkcam_tuning_utils.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/libmtkcam_tuning_utils.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/libmtkcam_ulog.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/libmtkcam_ulog.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/libmtkcam_zsl_customselector.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/libmtkcam_zsl_customselector.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/libmtkcam_zsl_customselector3.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/libmtkcam_zsl_customselector3.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/libmtkcm_ipc_dummy.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/libmtkcm_ipc_dummy.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/libmtkltm.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/libmtkltm.so \
@@ -7374,65 +7483,37 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/libtriplecam_video_optical_zoom.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/libtriplecam_video_optical_zoom.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/libvainr_model.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/libvainr_model.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/libzoomfusion.arcsoft.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/libzoomfusion.arcsoft.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/lolfront_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/lolfront_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/lolfront_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/lolfront_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/lolmain_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/lolmain_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/lolmain_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/lolmain_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/loluwide_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/loluwide_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/loluwide_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/loluwide_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/luxl5front2_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/luxl5front2_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/luxl5front2_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/luxl5front2_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/luxl5front_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/luxl5front_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/luxl5front_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/luxl5front_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/luxl5main2_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/luxl5main2_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/luxl5main2_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/luxl5main2_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/luxl5main_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/luxl5main_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/luxl5main_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/luxl5main_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/luxl5mono_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/luxl5mono_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/luxl5mono_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/luxl5mono_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/luxl5uwide_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/luxl5uwide_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/luxl5uwide_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/luxl5uwide_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/lycheef4front_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/lycheef4front_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/lycheef4front_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/lycheef4front_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/lycheef4main_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/lycheef4main_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/lycheef4main_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/lycheef4main_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/lycheef4tele_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/lycheef4tele_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/lycheef4tele_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/lycheef4tele_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/lycheef4uwide_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/lycheef4uwide_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/lycheef4uwide_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/lycheef4uwide_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/mtk000_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/mtk000_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/mtk000_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/mtk000_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/omegas2front_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/omegas2front_mipi_raw_IdxMgr.so \
+    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/norifront_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/norifront_mipi_raw_tuning.so \
+    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/norimain_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/norimain_mipi_raw_tuning.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/omegas2front_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/omegas2front_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/omegas2main_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/omegas2main_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/omegas2main_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/omegas2main_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/omegas2tele_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/omegas2tele_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/omegas2tele_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/omegas2tele_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/omegas2wide_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/omegas2wide_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/omegas2wide_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/omegas2wide_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/omegas3front2_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/omegas3front2_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/omegas3front2_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/omegas3front2_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/omegas3front_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/omegas3front_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/omegas3front_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/omegas3front_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/omegas3macro_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/omegas3macro_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/omegas3macro_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/omegas3macro_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/omegas3main_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/omegas3main_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/omegas3main_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/omegas3main_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/omegas3wide_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/omegas3wide_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/omegas3wide_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/omegas3wide_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/ov48b_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/ov48b_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/ov48b_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/ov48b_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/s5k3m5sx_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/s5k3m5sx_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/s5k3m5sx_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/s5k3m5sx_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/s5k3p9sp_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/s5k3p9sp_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/s5k3p9sp_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/s5k3p9sp_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/suzukifront_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/suzukifront_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/suzukifront_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/suzukifront_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/suzukiofront_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/suzukiofront_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/suzukiofront_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/suzukiofront_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/suzukiomain_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/suzukiomain_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/suzukiomain_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/suzukiomain_mipi_raw_tuning.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/suzukiomono_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/suzukiomono_mipi_raw_IdxMgr.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mt6878/suzukiomono_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6878/suzukiomono_mipi_raw_tuning.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/mtk_lbs_service-impl.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mtk_lbs_service-impl.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/nwk_opt_imp.so:$(TARGET_COPY_OUT_VENDOR)/lib64/nwk_opt_imp.so \
@@ -7475,12 +7556,10 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/pys110/proprietary/vendor/lib64/vendor.mediatek.hardware.camera.bgservice@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.hardware.camera.bgservice@1.0.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/vendor.mediatek.hardware.camera.bgservice@1.1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.hardware.camera.bgservice@1.1.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/vendor.mediatek.hardware.camera.ccap@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.hardware.camera.ccap@1.0.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib64/vendor.mediatek.hardware.camera.frhandler@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.hardware.camera.frhandler@1.0.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/vendor.mediatek.hardware.camera.isphal-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.hardware.camera.isphal-V1-ndk.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/vendor.mediatek.hardware.camera.isphal@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.hardware.camera.isphal@1.0.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/vendor.mediatek.hardware.camera.isphal@1.1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.hardware.camera.isphal@1.1.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/vendor.mediatek.hardware.camera.postproc@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.hardware.camera.postproc@1.0.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib64/vendor.mediatek.hardware.camera.security@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.hardware.camera.security@1.0.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/vendor.mediatek.hardware.clientapi-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.hardware.clientapi-V1-ndk.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/vendor.mediatek.hardware.composer_ext-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.hardware.composer_ext-V1-ndk.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/vendor.mediatek.hardware.composer_ext@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.hardware.composer_ext@1.0.so \
@@ -7557,8 +7636,8 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/pys110/proprietary/vendor/lib64/vendor.oplus.hardware.displaycolorfeature-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.oplus.hardware.displaycolorfeature-V1-ndk.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/vendor.oplus.hardware.displaypanelfeature-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.oplus.hardware.displaypanelfeature-V1-ndk.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/vendor.oplus.hardware.olc2-V3-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.oplus.hardware.olc2-V3-ndk.so \
+    vendor/oneplus/pys110/proprietary/vendor/lib64/vendor.oplus.hardware.opluslights-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.oplus.hardware.opluslights-V1-ndk.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/vendor.oplus.hardware.osense.client-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.oplus.hardware.osense.client-V1-ndk.so \
-    vendor/oneplus/pys110/proprietary/vendor/lib64/vendor.oplus.hardware.performance-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.oplus.hardware.performance-V1-ndk.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/vendor.oplus.hardware.performance-V3-ndk_platform.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.oplus.hardware.performance-V3-ndk_platform.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/vendor.oplus.hardware.radio-V2-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.oplus.hardware.radio-V2-ndk.so \
     vendor/oneplus/pys110/proprietary/vendor/lib64/vendor.oplus.hardware.sendextcamcmd-V2-ndk_platform.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.oplus.hardware.sendextcamcmd-V2-ndk_platform.so \
@@ -7585,13 +7664,14 @@ PRODUCT_PACKAGES += \
     vendor.oplus.hardware.stability.aidl \
     pys110_odm_symlink_etc_vintf_manifest_dsds.xml \
     pys110_odm_symlink_etc_vintf_manifest_ss.xml \
+    pys110_odm_symlink_etc_vintf_manifest_tsts.xml \
     pys110_odm_symlink_lib64_koffront_mipi_raw_IdxMgr.so \
     pys110_odm_symlink_lib64_koffront_mipi_raw_tuning.so \
     pys110_odm_symlink_lib64_kofmain_mipi_raw_IdxMgr.so \
     pys110_odm_symlink_lib64_kofmain_mipi_raw_tuning.so \
     pys110_odm_symlink_lib64_kofmono_mipi_raw_IdxMgr.so \
     pys110_odm_symlink_lib64_kofmono_mipi_raw_tuning.so \
-    pys110_vendor_symlink_bin_ \
+    pys110_vendor_symlink_bin__ \
     pys110_vendor_symlink_bin_acpi \
     pys110_vendor_symlink_bin_base64 \
     pys110_vendor_symlink_bin_basename \
@@ -7691,16 +7771,54 @@ PRODUCT_PACKAGES += \
     pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_cruiserhfront2_mipi_raw_ISP_param.db \
     pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_cruiserhfront_mipi_raw_ISP_mapping.db \
     pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_cruiserhfront_mipi_raw_ISP_param.db \
+    pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_cruiserhkfront_mipi_raw_ISP_mapping.db \
+    pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_cruiserhkfront_mipi_raw_ISP_param.db \
+    pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_cruiserhkmain_mipi_raw_ISP_mapping.db \
+    pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_cruiserhkmain_mipi_raw_ISP_param.db \
+    pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_cruiserhkmono_mipi_raw_ISP_mapping.db \
+    pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_cruiserhkmono_mipi_raw_ISP_param.db \
     pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_cruiserhmain2_mipi_raw_ISP_mapping.db \
     pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_cruiserhmain2_mipi_raw_ISP_param.db \
     pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_cruiserhmain_mipi_raw_ISP_mapping.db \
     pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_cruiserhmain_mipi_raw_ISP_param.db \
-    pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_cruiserhmono2_mipi_raw_ISP_mapping.db \
-    pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_cruiserhmono2_mipi_raw_ISP_param.db \
     pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_cruiserhmono_mipi_raw_ISP_mapping.db \
     pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_cruiserhmono_mipi_raw_ISP_param.db \
+    pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_cruiserhuwide_mipi_raw_ISP_mapping.db \
+    pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_cruiserhuwide_mipi_raw_ISP_param.db \
     pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_default_sensor_ISP_mapping.db \
     pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_default_sensor_ISP_param.db \
+    pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_digibabyf4front_mipi_raw_ISP_mapping.db \
+    pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_digibabyf4front_mipi_raw_ISP_param.db \
+    pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_digibabyf4main_mipi_raw_ISP_mapping.db \
+    pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_digibabyf4main_mipi_raw_ISP_param.db \
+    pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_digibabyf4tele_mipi_raw_ISP_mapping.db \
+    pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_digibabyf4tele_mipi_raw_ISP_param.db \
+    pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_digibabyf4uwide_mipi_raw_ISP_mapping.db \
+    pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_digibabyf4uwide_mipi_raw_ISP_param.db \
+    pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_dnffront_mipi_raw_ISP_mapping.db \
+    pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_dnffront_mipi_raw_ISP_param.db \
+    pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_dnfmain_mipi_raw_ISP_mapping.db \
+    pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_dnfmain_mipi_raw_ISP_param.db \
+    pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_dnfmono_mipi_raw_ISP_mapping.db \
+    pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_dnfmono_mipi_raw_ISP_param.db \
+    pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_dnfpfront_mipi_raw_ISP_mapping.db \
+    pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_dnfpfront_mipi_raw_ISP_param.db \
+    pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_dnfpmain_mipi_raw_ISP_mapping.db \
+    pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_dnfpmain_mipi_raw_ISP_param.db \
+    pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_dnfpuwide_mipi_raw_ISP_mapping.db \
+    pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_dnfpuwide_mipi_raw_ISP_param.db \
+    pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_dnfrfront_mipi_raw_ISP_mapping.db \
+    pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_dnfrfront_mipi_raw_ISP_param.db \
+    pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_dnfrmain_mipi_raw_ISP_mapping.db \
+    pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_dnfrmain_mipi_raw_ISP_param.db \
+    pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_dnfruwide_mipi_raw_ISP_mapping.db \
+    pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_dnfruwide_mipi_raw_ISP_param.db \
+    pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_eh5front_mipi_raw_ISP_mapping.db \
+    pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_eh5front_mipi_raw_ISP_param.db \
+    pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_eh5main_mipi_raw_ISP_mapping.db \
+    pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_eh5main_mipi_raw_ISP_param.db \
+    pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_eh5mono_mipi_raw_ISP_mapping.db \
+    pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_eh5mono_mipi_raw_ISP_param.db \
     pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_gc02m0_mipi_raw_ISP_mapping.db \
     pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_gc02m0_mipi_raw_ISP_param.db \
     pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_greenlandfront_mipi_raw_ISP_mapping.db \
@@ -7725,6 +7843,12 @@ PRODUCT_PACKAGES += \
     pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_imx576_mipi_raw_ISP_param.db \
     pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_imx586_mipi_raw_ISP_mapping.db \
     pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_imx586_mipi_raw_ISP_param.db \
+    pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_iwcafront_mipi_raw_ISP_mapping.db \
+    pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_iwcafront_mipi_raw_ISP_param.db \
+    pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_iwcamain_mipi_raw_ISP_mapping.db \
+    pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_iwcamain_mipi_raw_ISP_param.db \
+    pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_iwcauwide_mipi_raw_ISP_mapping.db \
+    pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_iwcauwide_mipi_raw_ISP_param.db \
     pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_iwcfront_mipi_raw_ISP_mapping.db \
     pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_iwcfront_mipi_raw_ISP_param.db \
     pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_iwcmain_mipi_raw_ISP_mapping.db \
@@ -7737,6 +7861,30 @@ PRODUCT_PACKAGES += \
     pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_iwcpuwide_mipi_raw_ISP_param.db \
     pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_iwcuwide_mipi_raw_ISP_mapping.db \
     pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_iwcuwide_mipi_raw_ISP_param.db \
+    pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_kjinxffront_mipi_raw_ISP_mapping.db \
+    pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_kjinxffront_mipi_raw_ISP_param.db \
+    pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_kjinxfmain_mipi_raw_ISP_mapping.db \
+    pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_kjinxfmain_mipi_raw_ISP_param.db \
+    pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_kjinxfsfront_mipi_raw_ISP_mapping.db \
+    pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_kjinxfsfront_mipi_raw_ISP_param.db \
+    pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_kjinxfsmain_mipi_raw_ISP_mapping.db \
+    pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_kjinxfsmain_mipi_raw_ISP_param.db \
+    pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_kjinxfsuwide_mipi_raw_ISP_mapping.db \
+    pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_kjinxfsuwide_mipi_raw_ISP_param.db \
+    pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_kjinxfuwide_mipi_raw_ISP_mapping.db \
+    pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_kjinxfuwide_mipi_raw_ISP_param.db \
+    pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_kjinxmfront2_mipi_raw_ISP_mapping.db \
+    pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_kjinxmfront2_mipi_raw_ISP_param.db \
+    pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_kjinxmmain_mipi_raw_ISP_mapping.db \
+    pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_kjinxmmain_mipi_raw_ISP_param.db \
+    pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_kjinxmsfront_mipi_raw_ISP_mapping.db \
+    pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_kjinxmsfront_mipi_raw_ISP_param.db \
+    pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_kjinxmsmain_mipi_raw_ISP_mapping.db \
+    pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_kjinxmsmain_mipi_raw_ISP_param.db \
+    pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_kjinxmsuwide_mipi_raw_ISP_mapping.db \
+    pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_kjinxmsuwide_mipi_raw_ISP_param.db \
+    pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_kjinxmuwide2_mipi_raw_ISP_mapping.db \
+    pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_kjinxmuwide2_mipi_raw_ISP_param.db \
     pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_koffront_mipi_raw_ISP_mapping.db \
     pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_koffront_mipi_raw_ISP_param.db \
     pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_kofmain_mipi_raw_ISP_mapping.db \
@@ -7769,6 +7917,10 @@ PRODUCT_PACKAGES += \
     pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_lycheef4tele_mipi_raw_ISP_param.db \
     pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_lycheef4uwide_mipi_raw_ISP_mapping.db \
     pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_lycheef4uwide_mipi_raw_ISP_param.db \
+    pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_norifront_mipi_raw_ISP_mapping.db \
+    pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_norifront_mipi_raw_ISP_param.db \
+    pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_norimain_mipi_raw_ISP_mapping.db \
+    pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_norimain_mipi_raw_ISP_param.db \
     pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_omegas2front_mipi_raw_ISP_mapping.db \
     pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_omegas2front_mipi_raw_ISP_param.db \
     pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_omegas2main_mipi_raw_ISP_mapping.db \
@@ -7981,84 +8133,65 @@ PRODUCT_PACKAGES += \
     pys110_vendor_symlink_etc_boringssl_self_test.no_zygote.rc \
     pys110_vendor_symlink_etc_boringssl_self_test.zygote32.rc \
     pys110_vendor_symlink_etc_mdota \
-    pys110_vendor_symlink_lib_alphahfront_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib_alphahfront_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib_alphahmain_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib_alphahmain_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib_alphahmono_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib_alphahmono_mipi_raw_tuning.so \
     pys110_vendor_symlink_lib_arm.graphics-V4-ndk.so \
     pys110_vendor_symlink_lib_arm.mali.platform-V2-ndk.so \
-    pys110_vendor_symlink_lib_baikalmfront2_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib_baikalmfront2_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib_baikalmfront3_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib_baikalmfront3_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib_baikalmfront_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib_baikalmfront_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib_baikalmmain_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib_baikalmmain_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib_baikalmmono_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib_baikalmmono_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib_casiofront_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib_casiofront_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib_casiomain2_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib_casiomain2_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib_casiomain_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib_casiomain_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib_casiomfront_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib_casiomfront_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib_casiommain_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib_casiommain_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib_casiomono_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib_casiomono_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib_casiomuwide_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib_casiomuwide_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib_casiopfront_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib_casiopfront_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib_casiopmain_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib_casiopmain_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib_casiowide_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib_casiowide_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib_casioxfront2_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib_casioxfront2_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib_casioxfront_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib_casioxfront_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib_casioxmain_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib_casioxmain_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib_casioxmono_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib_casioxmono_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib_casioxwide_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib_casioxwide_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib_casioyfront2_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib_casioyfront2_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib_casioyfront_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib_casioyfront_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib_casioymain_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib_casioymain_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib_casioymono_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib_casioymono_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib_casioyuwide_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib_casioyuwide_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib_chromefront_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib_chromefront_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib_chromemain_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib_chromemain_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib_cruiserhfront2_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib_cruiserhfront2_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib_cruiserhfront_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib_cruiserhfront_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib_cruiserhmain2_mipi_raw_IdxMgr.so \
+    pys110_vendor_symlink_lib_cruiserhkfront_mipi_raw_tuning.so \
+    pys110_vendor_symlink_lib_cruiserhkmain_mipi_raw_tuning.so \
+    pys110_vendor_symlink_lib_cruiserhkmono_mipi_raw_tuning.so \
     pys110_vendor_symlink_lib_cruiserhmain2_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib_cruiserhmain_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib_cruiserhmain_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib_cruiserhmono2_mipi_raw_IdxMgr.so \
-    pys110_vendor_symlink_lib_cruiserhmono2_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib_cruiserhmono_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib_cruiserhmono_mipi_raw_tuning.so \
+    pys110_vendor_symlink_lib_cruiserhuwide_mipi_raw_tuning.so \
+    pys110_vendor_symlink_lib_digibabyf4front_mipi_raw_tuning.so \
+    pys110_vendor_symlink_lib_digibabyf4main_mipi_raw_tuning.so \
+    pys110_vendor_symlink_lib_digibabyf4tele_mipi_raw_tuning.so \
+    pys110_vendor_symlink_lib_digibabyf4uwide_mipi_raw_tuning.so \
+    pys110_vendor_symlink_lib_dnffront_mipi_raw_tuning.so \
+    pys110_vendor_symlink_lib_dnfmain_mipi_raw_tuning.so \
+    pys110_vendor_symlink_lib_dnfmono_mipi_raw_tuning.so \
+    pys110_vendor_symlink_lib_dnfpfront_mipi_raw_tuning.so \
+    pys110_vendor_symlink_lib_dnfpmain_mipi_raw_tuning.so \
+    pys110_vendor_symlink_lib_dnfpuwide_mipi_raw_tuning.so \
+    pys110_vendor_symlink_lib_dnfrfront_mipi_raw_tuning.so \
+    pys110_vendor_symlink_lib_dnfrmain_mipi_raw_tuning.so \
+    pys110_vendor_symlink_lib_dnfruwide_mipi_raw_tuning.so \
     pys110_vendor_symlink_lib_egl_libGLES_mali.so \
-    pys110_vendor_symlink_lib_greenlandfront_mipi_raw_IdxMgr.so \
+    pys110_vendor_symlink_lib_eh5front_mipi_raw_tuning.so \
+    pys110_vendor_symlink_lib_eh5main_mipi_raw_tuning.so \
+    pys110_vendor_symlink_lib_eh5mono_mipi_raw_tuning.so \
     pys110_vendor_symlink_lib_greenlandfront_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib_greenlandmain_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib_greenlandmain_mipi_raw_tuning.so \
     pys110_vendor_symlink_lib_hw_android.hardware.graphics.allocator-V2-mediatek.so \
     pys110_vendor_symlink_lib_hw_android.hardware.graphics.mapper_4.0-impl-mediatek.so \
@@ -8069,48 +8202,42 @@ PRODUCT_PACKAGES += \
     pys110_vendor_symlink_lib_hw_vendor.mediatek.hardware.camera.bgservice_1.1-impl.so \
     pys110_vendor_symlink_lib_hw_vendor.mediatek.hardware.pq_aidl-impl.so \
     pys110_vendor_symlink_lib_hw_vulkan.mali.so \
-    pys110_vendor_symlink_lib_imx214_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib_imx214_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib_imx334_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib_imx334_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib_imx481_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib_imx481_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib_imx499_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib_imx499_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib_imx586_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib_imx586_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib_imx598_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib_imx598_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib_imx709o_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib_imx709o_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib_imx758_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib_imx758_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib_imx766_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib_imx766_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib_imx766dual_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib_imx766dual_mipi_raw_tuning.so \
     pys110_vendor_symlink_lib_imx766dualo_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib_imx766o_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib_imx766o_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib_imx989_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib_imx989_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib_iwcfront_mipi_raw_IdxMgr.so \
+    pys110_vendor_symlink_lib_iwcafront_mipi_raw_tuning.so \
+    pys110_vendor_symlink_lib_iwcamain_mipi_raw_tuning.so \
+    pys110_vendor_symlink_lib_iwcauwide_mipi_raw_tuning.so \
     pys110_vendor_symlink_lib_iwcfront_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib_iwcmain_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib_iwcmain_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib_iwcpfront_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib_iwcpfront_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib_iwcpmain_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib_iwcpmain_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib_iwcpuwide_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib_iwcpuwide_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib_iwcuwide_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib_iwcuwide_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib_koffront_mipi_raw_IdxMgr.so \
+    pys110_vendor_symlink_lib_kjinxffront_mipi_raw_tuning.so \
+    pys110_vendor_symlink_lib_kjinxfmain_mipi_raw_tuning.so \
+    pys110_vendor_symlink_lib_kjinxfsfront_mipi_raw_tuning.so \
+    pys110_vendor_symlink_lib_kjinxfsmain_mipi_raw_tuning.so \
+    pys110_vendor_symlink_lib_kjinxfsuwide_mipi_raw_tuning.so \
+    pys110_vendor_symlink_lib_kjinxfuwide_mipi_raw_tuning.so \
+    pys110_vendor_symlink_lib_kjinxmfront2_mipi_raw_tuning.so \
+    pys110_vendor_symlink_lib_kjinxmmain_mipi_raw_tuning.so \
+    pys110_vendor_symlink_lib_kjinxmsfront_mipi_raw_tuning.so \
+    pys110_vendor_symlink_lib_kjinxmsmain_mipi_raw_tuning.so \
+    pys110_vendor_symlink_lib_kjinxmsuwide_mipi_raw_tuning.so \
+    pys110_vendor_symlink_lib_kjinxmuwide2_mipi_raw_tuning.so \
     pys110_vendor_symlink_lib_koffront_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib_kofmain_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib_kofmain_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib_kofmono_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib_kofmono_mipi_raw_tuning.so \
     pys110_vendor_symlink_lib_lib3a.ae.so \
     pys110_vendor_symlink_lib_lib3a.af.assist.models1d.so \
@@ -8195,145 +8322,98 @@ PRODUCT_PACKAGES += \
     pys110_vendor_symlink_lib_libpqparamparser.so \
     pys110_vendor_symlink_lib_libvcodec_utility.so \
     pys110_vendor_symlink_lib_libvcodecdrv.so \
-    pys110_vendor_symlink_lib_lolfront_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib_lolfront_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib_lolmain_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib_lolmain_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib_loluwide_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib_loluwide_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib_luxl5front2_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib_luxl5front2_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib_luxl5front_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib_luxl5front_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib_luxl5main2_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib_luxl5main2_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib_luxl5main_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib_luxl5main_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib_luxl5mono_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib_luxl5mono_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib_luxl5uwide_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib_luxl5uwide_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib_lycheef4front_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib_lycheef4front_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib_lycheef4main_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib_lycheef4main_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib_lycheef4tele_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib_lycheef4tele_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib_lycheef4uwide_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib_lycheef4uwide_mipi_raw_tuning.so \
     pys110_vendor_symlink_lib_modules \
-    pys110_vendor_symlink_lib_mtk000_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib_mtk000_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib_omegas2front_mipi_raw_IdxMgr.so \
+    pys110_vendor_symlink_lib_norifront_mipi_raw_tuning.so \
+    pys110_vendor_symlink_lib_norimain_mipi_raw_tuning.so \
     pys110_vendor_symlink_lib_omegas2front_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib_omegas2main_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib_omegas2main_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib_omegas2tele_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib_omegas2tele_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib_omegas2wide_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib_omegas2wide_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib_omegas3front2_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib_omegas3front2_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib_omegas3front_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib_omegas3front_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib_omegas3macro_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib_omegas3macro_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib_omegas3main_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib_omegas3main_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib_omegas3wide_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib_omegas3wide_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib_ov48b_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib_ov48b_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib_s5k3m5sx_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib_s5k3m5sx_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib_s5k3p9sp_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib_s5k3p9sp_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib_suzukifront_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib_suzukifront_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib_suzukiofront_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib_suzukiofront_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib_suzukiomain_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib_suzukiomain_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib_suzukiomono_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib_suzukiomono_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib64_alphahfront_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib64_alphahfront_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib64_alphahmain_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib64_alphahmain_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib64_alphahmono_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib64_alphahmono_mipi_raw_tuning.so \
     pys110_vendor_symlink_lib64_arm.graphics-V4-ndk.so \
     pys110_vendor_symlink_lib64_arm.mali.platform-V2-ndk.so \
-    pys110_vendor_symlink_lib64_baikalmfront2_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib64_baikalmfront2_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib64_baikalmfront3_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib64_baikalmfront3_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib64_baikalmfront_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib64_baikalmfront_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib64_baikalmmain_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib64_baikalmmain_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib64_baikalmmono_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib64_baikalmmono_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib64_casiofront_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib64_casiofront_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib64_casiomain2_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib64_casiomain2_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib64_casiomain_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib64_casiomain_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib64_casiomfront_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib64_casiomfront_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib64_casiommain_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib64_casiommain_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib64_casiomono_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib64_casiomono_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib64_casiomuwide_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib64_casiomuwide_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib64_casiopfront_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib64_casiopfront_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib64_casiopmain_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib64_casiopmain_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib64_casiowide_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib64_casiowide_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib64_casioxfront2_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib64_casioxfront2_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib64_casioxfront_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib64_casioxfront_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib64_casioxmain_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib64_casioxmain_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib64_casioxmono_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib64_casioxmono_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib64_casioxwide_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib64_casioxwide_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib64_casioyfront2_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib64_casioyfront2_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib64_casioyfront_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib64_casioyfront_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib64_casioymain_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib64_casioymain_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib64_casioymono_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib64_casioymono_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib64_casioyuwide_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib64_casioyuwide_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib64_chromefront_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib64_chromefront_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib64_chromemain_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib64_chromemain_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib64_cruiserhfront2_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib64_cruiserhfront2_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib64_cruiserhfront_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib64_cruiserhfront_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib64_cruiserhmain2_mipi_raw_IdxMgr.so \
+    pys110_vendor_symlink_lib64_cruiserhkfront_mipi_raw_tuning.so \
+    pys110_vendor_symlink_lib64_cruiserhkmain_mipi_raw_tuning.so \
+    pys110_vendor_symlink_lib64_cruiserhkmono_mipi_raw_tuning.so \
     pys110_vendor_symlink_lib64_cruiserhmain2_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib64_cruiserhmain_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib64_cruiserhmain_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib64_cruiserhmono2_mipi_raw_IdxMgr.so \
-    pys110_vendor_symlink_lib64_cruiserhmono2_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib64_cruiserhmono_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib64_cruiserhmono_mipi_raw_tuning.so \
+    pys110_vendor_symlink_lib64_cruiserhuwide_mipi_raw_tuning.so \
+    pys110_vendor_symlink_lib64_digibabyf4front_mipi_raw_tuning.so \
+    pys110_vendor_symlink_lib64_digibabyf4main_mipi_raw_tuning.so \
+    pys110_vendor_symlink_lib64_digibabyf4tele_mipi_raw_tuning.so \
+    pys110_vendor_symlink_lib64_digibabyf4uwide_mipi_raw_tuning.so \
+    pys110_vendor_symlink_lib64_dnffront_mipi_raw_tuning.so \
+    pys110_vendor_symlink_lib64_dnfmain_mipi_raw_tuning.so \
+    pys110_vendor_symlink_lib64_dnfmono_mipi_raw_tuning.so \
+    pys110_vendor_symlink_lib64_dnfpfront_mipi_raw_tuning.so \
+    pys110_vendor_symlink_lib64_dnfpmain_mipi_raw_tuning.so \
+    pys110_vendor_symlink_lib64_dnfpuwide_mipi_raw_tuning.so \
+    pys110_vendor_symlink_lib64_dnfrfront_mipi_raw_tuning.so \
+    pys110_vendor_symlink_lib64_dnfrmain_mipi_raw_tuning.so \
+    pys110_vendor_symlink_lib64_dnfruwide_mipi_raw_tuning.so \
     pys110_vendor_symlink_lib64_egl_libGLES_mali.so \
-    pys110_vendor_symlink_lib64_greenlandfront_mipi_raw_IdxMgr.so \
+    pys110_vendor_symlink_lib64_eh5front_mipi_raw_tuning.so \
+    pys110_vendor_symlink_lib64_eh5main_mipi_raw_tuning.so \
+    pys110_vendor_symlink_lib64_eh5mono_mipi_raw_tuning.so \
     pys110_vendor_symlink_lib64_greenlandfront_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib64_greenlandmain_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib64_greenlandmain_mipi_raw_tuning.so \
     pys110_vendor_symlink_lib64_hw_android.hardware.camera.provider_2.6-impl-mediatek.so \
     pys110_vendor_symlink_lib64_hw_android.hardware.graphics.allocator-V2-mediatek.so \
@@ -8347,48 +8427,42 @@ PRODUCT_PACKAGES += \
     pys110_vendor_symlink_lib64_hw_vendor.mediatek.hardware.camera.isphal_1.1-impl.so \
     pys110_vendor_symlink_lib64_hw_vendor.mediatek.hardware.pq_aidl-impl.so \
     pys110_vendor_symlink_lib64_hw_vulkan.mali.so \
-    pys110_vendor_symlink_lib64_imx214_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib64_imx214_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib64_imx334_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib64_imx334_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib64_imx481_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib64_imx481_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib64_imx499_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib64_imx499_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib64_imx586_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib64_imx586_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib64_imx598_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib64_imx598_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib64_imx709o_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib64_imx709o_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib64_imx758_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib64_imx758_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib64_imx766_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib64_imx766_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib64_imx766dual_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib64_imx766dual_mipi_raw_tuning.so \
     pys110_vendor_symlink_lib64_imx766dualo_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib64_imx766o_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib64_imx766o_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib64_imx989_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib64_imx989_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib64_iwcfront_mipi_raw_IdxMgr.so \
+    pys110_vendor_symlink_lib64_iwcafront_mipi_raw_tuning.so \
+    pys110_vendor_symlink_lib64_iwcamain_mipi_raw_tuning.so \
+    pys110_vendor_symlink_lib64_iwcauwide_mipi_raw_tuning.so \
     pys110_vendor_symlink_lib64_iwcfront_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib64_iwcmain_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib64_iwcmain_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib64_iwcpfront_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib64_iwcpfront_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib64_iwcpmain_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib64_iwcpmain_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib64_iwcpuwide_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib64_iwcpuwide_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib64_iwcuwide_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib64_iwcuwide_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib64_koffront_mipi_raw_IdxMgr.so \
+    pys110_vendor_symlink_lib64_kjinxffront_mipi_raw_tuning.so \
+    pys110_vendor_symlink_lib64_kjinxfmain_mipi_raw_tuning.so \
+    pys110_vendor_symlink_lib64_kjinxfsfront_mipi_raw_tuning.so \
+    pys110_vendor_symlink_lib64_kjinxfsmain_mipi_raw_tuning.so \
+    pys110_vendor_symlink_lib64_kjinxfsuwide_mipi_raw_tuning.so \
+    pys110_vendor_symlink_lib64_kjinxfuwide_mipi_raw_tuning.so \
+    pys110_vendor_symlink_lib64_kjinxmfront2_mipi_raw_tuning.so \
+    pys110_vendor_symlink_lib64_kjinxmmain_mipi_raw_tuning.so \
+    pys110_vendor_symlink_lib64_kjinxmsfront_mipi_raw_tuning.so \
+    pys110_vendor_symlink_lib64_kjinxmsmain_mipi_raw_tuning.so \
+    pys110_vendor_symlink_lib64_kjinxmsuwide_mipi_raw_tuning.so \
+    pys110_vendor_symlink_lib64_kjinxmuwide2_mipi_raw_tuning.so \
     pys110_vendor_symlink_lib64_koffront_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib64_kofmain_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib64_kofmain_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib64_kofmono_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib64_kofmono_mipi_raw_tuning.so \
     pys110_vendor_symlink_lib64_lib3a.ae.so \
     pys110_vendor_symlink_lib64_lib3a.ae.stat.so \
@@ -8534,7 +8608,6 @@ PRODUCT_PACKAGES += \
     pys110_vendor_symlink_lib64_libcamera.custom.af_assist_mgr.so \
     pys110_vendor_symlink_lib64_libcamera.custom.af_assist_pdp.so \
     pys110_vendor_symlink_lib64_libcamera.customae.so \
-    pys110_vendor_symlink_lib64_libcamera.customawb.so \
     pys110_vendor_symlink_lib64_libcamera.customflk.so \
     pys110_vendor_symlink_lib64_libcameracustom.camera.3a.so \
     pys110_vendor_symlink_lib64_libcameracustom.camera.isp.so \
@@ -8611,7 +8684,6 @@ PRODUCT_PACKAGES += \
     pys110_vendor_symlink_lib64_libmtkcam.featurepipe.depthmap.so \
     pys110_vendor_symlink_lib64_libmtkcam.featurepipe.p2g.so \
     pys110_vendor_symlink_lib64_libmtkcam.featurepipe.streaming.so \
-    pys110_vendor_symlink_lib64_libmtkcam.featurepipe.vsdof.wrapper.so \
     pys110_vendor_symlink_lib64_libmtkcam.logicalcaminfoprovider.so \
     pys110_vendor_symlink_lib64_libmtkcam.logicalmodule.so \
     pys110_vendor_symlink_lib64_libmtkcam.ndd.limit.so \
@@ -8621,10 +8693,6 @@ PRODUCT_PACKAGES += \
     pys110_vendor_symlink_lib64_libmtkcam_aicolor.so \
     pys110_vendor_symlink_lib64_libmtkcam_aie.so \
     pys110_vendor_symlink_lib64_libmtkcam_android_zslprocessor.so \
-    pys110_vendor_symlink_lib64_libmtkcam_aov.so \
-    pys110_vendor_symlink_lib64_libmtkcam_aov_cust.so \
-    pys110_vendor_symlink_lib64_libmtkcam_aov_plat.so \
-    pys110_vendor_symlink_lib64_libmtkcam_aov_sys.so \
     pys110_vendor_symlink_lib64_libmtkcam_buffer_flush.so \
     pys110_vendor_symlink_lib64_libmtkcam_c2psperfctrl.so \
     pys110_vendor_symlink_lib64_libmtkcam_ca.so \
@@ -8638,8 +8706,6 @@ PRODUCT_PACKAGES += \
     pys110_vendor_symlink_lib64_libmtkcam_custom.calibration_convertor.so \
     pys110_vendor_symlink_lib64_libmtkcam_custom.metadata.so \
     pys110_vendor_symlink_lib64_libmtkcam_custom.policy.so \
-    pys110_vendor_symlink_lib64_libmtkcam_custom_sampleselector.so \
-    pys110_vendor_symlink_lib64_libmtkcam_custom_zsdhdrselector.so \
     pys110_vendor_symlink_lib64_libmtkcam_custzone.so \
     pys110_vendor_symlink_lib64_libmtkcam_debugutils.so \
     pys110_vendor_symlink_lib64_libmtkcam_detectnode.so \
@@ -8661,7 +8727,6 @@ PRODUCT_PACKAGES += \
     pys110_vendor_symlink_lib64_libmtkcam_hal_android_device.so \
     pys110_vendor_symlink_lib64_libmtkcam_hal_android_provider.so \
     pys110_vendor_symlink_lib64_libmtkcam_hal_android_utils.so \
-    pys110_vendor_symlink_lib64_libmtkcam_hal_aov.so \
     pys110_vendor_symlink_lib64_libmtkcam_hal_core_app.so \
     pys110_vendor_symlink_lib64_libmtkcam_hal_core_app_cbadaptor.so \
     pys110_vendor_symlink_lib64_libmtkcam_hal_core_device.so \
@@ -8731,12 +8796,10 @@ PRODUCT_PACKAGES += \
     pys110_vendor_symlink_lib64_libmtkcam_taskmgr.so \
     pys110_vendor_symlink_lib64_libmtkcam_thirdparty.core.so \
     pys110_vendor_symlink_lib64_libmtkcam_thirdparty.customer.so \
-    pys110_vendor_symlink_lib64_libmtkcam_thirdparty.customzone.so \
     pys110_vendor_symlink_lib64_libmtkcam_thirdparty.mtk.so \
     pys110_vendor_symlink_lib64_libmtkcam_thirdparty.so \
     pys110_vendor_symlink_lib64_libmtkcam_tuning_utils.so \
     pys110_vendor_symlink_lib64_libmtkcam_ulog.so \
-    pys110_vendor_symlink_lib64_libmtkcam_zsl_customselector.so \
     pys110_vendor_symlink_lib64_libmtkcam_zsl_customselector3.so \
     pys110_vendor_symlink_lib64_libmtkcm_ipc_dummy.so \
     pys110_vendor_symlink_lib64_libmtkltm.so \
@@ -8757,64 +8820,36 @@ PRODUCT_PACKAGES += \
     pys110_vendor_symlink_lib64_libtriplecam_video_optical_zoom.so \
     pys110_vendor_symlink_lib64_libvainr_model.so \
     pys110_vendor_symlink_lib64_libzoomfusion.arcsoft.so \
-    pys110_vendor_symlink_lib64_lolfront_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib64_lolfront_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib64_lolmain_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib64_lolmain_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib64_loluwide_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib64_loluwide_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib64_luxl5front2_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib64_luxl5front2_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib64_luxl5front_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib64_luxl5front_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib64_luxl5main2_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib64_luxl5main2_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib64_luxl5main_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib64_luxl5main_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib64_luxl5mono_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib64_luxl5mono_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib64_luxl5uwide_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib64_luxl5uwide_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib64_lycheef4front_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib64_lycheef4front_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib64_lycheef4main_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib64_lycheef4main_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib64_lycheef4tele_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib64_lycheef4tele_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib64_lycheef4uwide_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib64_lycheef4uwide_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib64_mtk000_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib64_mtk000_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib64_omegas2front_mipi_raw_IdxMgr.so \
+    pys110_vendor_symlink_lib64_norifront_mipi_raw_tuning.so \
+    pys110_vendor_symlink_lib64_norimain_mipi_raw_tuning.so \
     pys110_vendor_symlink_lib64_omegas2front_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib64_omegas2main_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib64_omegas2main_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib64_omegas2tele_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib64_omegas2tele_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib64_omegas2wide_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib64_omegas2wide_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib64_omegas3front2_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib64_omegas3front2_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib64_omegas3front_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib64_omegas3front_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib64_omegas3macro_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib64_omegas3macro_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib64_omegas3main_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib64_omegas3main_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib64_omegas3wide_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib64_omegas3wide_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib64_ov48b_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib64_ov48b_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib64_s5k3m5sx_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib64_s5k3m5sx_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib64_s5k3p9sp_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib64_s5k3p9sp_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib64_suzukifront_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib64_suzukifront_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib64_suzukiofront_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib64_suzukiofront_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib64_suzukiomain_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib64_suzukiomain_mipi_raw_tuning.so \
-    pys110_vendor_symlink_lib64_suzukiomono_mipi_raw_IdxMgr.so \
     pys110_vendor_symlink_lib64_suzukiomono_mipi_raw_tuning.so \
     pys110_vendor_symlink_odm

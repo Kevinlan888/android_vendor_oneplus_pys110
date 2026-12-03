@@ -1,4 +1,5 @@
 // Automatically generated for OnePlus Turbo 6X (pys110)
+// Extracted from ColorOS PYS110_17.0.1.210(CN01)
 
 soong_namespace {
 }
@@ -39,6 +40,13 @@ install_symlink {
     device_specific: true,
     installed_location: "etc/vintf/manifest_ss.xml",
     symlink_target: "telephony_manifest_ssss.xml",
+}
+
+install_symlink {
+    name: "pys110_odm_symlink_etc_vintf_manifest_tsts.xml",
+    device_specific: true,
+    installed_location: "etc/vintf/manifest_tsts.xml",
+    symlink_target: "telephony_manifest_tsts.xml",
 }
 
 install_symlink {
@@ -84,7 +92,7 @@ install_symlink {
 }
 
 install_symlink {
-    name: "pys110_vendor_symlink_bin_",
+    name: "pys110_vendor_symlink_bin__",
     soc_specific: true,
     installed_location: "bin/[",
     symlink_target: "toybox_vendor",
@@ -784,6 +792,48 @@ install_symlink {
 }
 
 install_symlink {
+    name: "pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_cruiserhkfront_mipi_raw_ISP_mapping.db",
+    soc_specific: true,
+    installed_location: "bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/cruiserhkfront_mipi_raw/ISP_mapping.db",
+    symlink_target: "/odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/cruiserhkfront_mipi_raw/mt6878/ISP_mapping.db",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_cruiserhkfront_mipi_raw_ISP_param.db",
+    soc_specific: true,
+    installed_location: "bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/cruiserhkfront_mipi_raw/ISP_param.db",
+    symlink_target: "/odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/cruiserhkfront_mipi_raw/mt6878/ISP_param.db",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_cruiserhkmain_mipi_raw_ISP_mapping.db",
+    soc_specific: true,
+    installed_location: "bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/cruiserhkmain_mipi_raw/ISP_mapping.db",
+    symlink_target: "/odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/cruiserhkmain_mipi_raw/mt6878/ISP_mapping.db",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_cruiserhkmain_mipi_raw_ISP_param.db",
+    soc_specific: true,
+    installed_location: "bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/cruiserhkmain_mipi_raw/ISP_param.db",
+    symlink_target: "/odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/cruiserhkmain_mipi_raw/mt6878/ISP_param.db",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_cruiserhkmono_mipi_raw_ISP_mapping.db",
+    soc_specific: true,
+    installed_location: "bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/cruiserhkmono_mipi_raw/ISP_mapping.db",
+    symlink_target: "/odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/cruiserhkmono_mipi_raw/mt6878/ISP_mapping.db",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_cruiserhkmono_mipi_raw_ISP_param.db",
+    soc_specific: true,
+    installed_location: "bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/cruiserhkmono_mipi_raw/ISP_param.db",
+    symlink_target: "/odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/cruiserhkmono_mipi_raw/mt6878/ISP_param.db",
+}
+
+install_symlink {
     name: "pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_cruiserhmain2_mipi_raw_ISP_mapping.db",
     soc_specific: true,
     installed_location: "bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/cruiserhmain2_mipi_raw/ISP_mapping.db",
@@ -812,20 +862,6 @@ install_symlink {
 }
 
 install_symlink {
-    name: "pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_cruiserhmono2_mipi_raw_ISP_mapping.db",
-    soc_specific: true,
-    installed_location: "bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/cruiserhmono2_mipi_raw/ISP_mapping.db",
-    symlink_target: "/odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/cruiserhmono2_mipi_raw/mt6878/ISP_mapping.db",
-}
-
-install_symlink {
-    name: "pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_cruiserhmono2_mipi_raw_ISP_param.db",
-    soc_specific: true,
-    installed_location: "bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/cruiserhmono2_mipi_raw/ISP_param.db",
-    symlink_target: "/odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/cruiserhmono2_mipi_raw/mt6878/ISP_param.db",
-}
-
-install_symlink {
     name: "pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_cruiserhmono_mipi_raw_ISP_mapping.db",
     soc_specific: true,
     installed_location: "bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/cruiserhmono_mipi_raw/ISP_mapping.db",
@@ -840,6 +876,20 @@ install_symlink {
 }
 
 install_symlink {
+    name: "pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_cruiserhuwide_mipi_raw_ISP_mapping.db",
+    soc_specific: true,
+    installed_location: "bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/cruiserhuwide_mipi_raw/ISP_mapping.db",
+    symlink_target: "/odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/cruiserhuwide_mipi_raw/mt6878/ISP_mapping.db",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_cruiserhuwide_mipi_raw_ISP_param.db",
+    soc_specific: true,
+    installed_location: "bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/cruiserhuwide_mipi_raw/ISP_param.db",
+    symlink_target: "/odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/cruiserhuwide_mipi_raw/mt6878/ISP_param.db",
+}
+
+install_symlink {
     name: "pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_default_sensor_ISP_mapping.db",
     soc_specific: true,
     installed_location: "bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/default_sensor/ISP_mapping.db",
@@ -851,6 +901,230 @@ install_symlink {
     soc_specific: true,
     installed_location: "bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/default_sensor/ISP_param.db",
     symlink_target: "mt6878/ISP_param.db",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_digibabyf4front_mipi_raw_ISP_mapping.db",
+    soc_specific: true,
+    installed_location: "bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/digibabyf4front_mipi_raw/ISP_mapping.db",
+    symlink_target: "/odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/digibabyf4front_mipi_raw/mt6878/ISP_mapping.db",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_digibabyf4front_mipi_raw_ISP_param.db",
+    soc_specific: true,
+    installed_location: "bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/digibabyf4front_mipi_raw/ISP_param.db",
+    symlink_target: "/odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/digibabyf4front_mipi_raw/mt6878/ISP_param.db",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_digibabyf4main_mipi_raw_ISP_mapping.db",
+    soc_specific: true,
+    installed_location: "bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/digibabyf4main_mipi_raw/ISP_mapping.db",
+    symlink_target: "/odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/digibabyf4main_mipi_raw/mt6878/ISP_mapping.db",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_digibabyf4main_mipi_raw_ISP_param.db",
+    soc_specific: true,
+    installed_location: "bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/digibabyf4main_mipi_raw/ISP_param.db",
+    symlink_target: "/odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/digibabyf4main_mipi_raw/mt6878/ISP_param.db",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_digibabyf4tele_mipi_raw_ISP_mapping.db",
+    soc_specific: true,
+    installed_location: "bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/digibabyf4tele_mipi_raw/ISP_mapping.db",
+    symlink_target: "/odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/digibabyf4tele_mipi_raw/mt6878/ISP_mapping.db",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_digibabyf4tele_mipi_raw_ISP_param.db",
+    soc_specific: true,
+    installed_location: "bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/digibabyf4tele_mipi_raw/ISP_param.db",
+    symlink_target: "/odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/digibabyf4tele_mipi_raw/mt6878/ISP_param.db",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_digibabyf4uwide_mipi_raw_ISP_mapping.db",
+    soc_specific: true,
+    installed_location: "bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/digibabyf4uwide_mipi_raw/ISP_mapping.db",
+    symlink_target: "/odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/digibabyf4uwide_mipi_raw/mt6878/ISP_mapping.db",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_digibabyf4uwide_mipi_raw_ISP_param.db",
+    soc_specific: true,
+    installed_location: "bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/digibabyf4uwide_mipi_raw/ISP_param.db",
+    symlink_target: "/odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/digibabyf4uwide_mipi_raw/mt6878/ISP_param.db",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_dnffront_mipi_raw_ISP_mapping.db",
+    soc_specific: true,
+    installed_location: "bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/dnffront_mipi_raw/ISP_mapping.db",
+    symlink_target: "/odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/dnffront_mipi_raw/mt6878/ISP_mapping.db",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_dnffront_mipi_raw_ISP_param.db",
+    soc_specific: true,
+    installed_location: "bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/dnffront_mipi_raw/ISP_param.db",
+    symlink_target: "/odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/dnffront_mipi_raw/mt6878/ISP_param.db",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_dnfmain_mipi_raw_ISP_mapping.db",
+    soc_specific: true,
+    installed_location: "bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/dnfmain_mipi_raw/ISP_mapping.db",
+    symlink_target: "/odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/dnfmain_mipi_raw/mt6878/ISP_mapping.db",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_dnfmain_mipi_raw_ISP_param.db",
+    soc_specific: true,
+    installed_location: "bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/dnfmain_mipi_raw/ISP_param.db",
+    symlink_target: "/odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/dnfmain_mipi_raw/mt6878/ISP_param.db",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_dnfmono_mipi_raw_ISP_mapping.db",
+    soc_specific: true,
+    installed_location: "bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/dnfmono_mipi_raw/ISP_mapping.db",
+    symlink_target: "/odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/dnfmono_mipi_raw/mt6878/ISP_mapping.db",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_dnfmono_mipi_raw_ISP_param.db",
+    soc_specific: true,
+    installed_location: "bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/dnfmono_mipi_raw/ISP_param.db",
+    symlink_target: "/odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/dnfmono_mipi_raw/mt6878/ISP_param.db",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_dnfpfront_mipi_raw_ISP_mapping.db",
+    soc_specific: true,
+    installed_location: "bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/dnfpfront_mipi_raw/ISP_mapping.db",
+    symlink_target: "/odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/dnfpfront_mipi_raw/mt6878/ISP_mapping.db",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_dnfpfront_mipi_raw_ISP_param.db",
+    soc_specific: true,
+    installed_location: "bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/dnfpfront_mipi_raw/ISP_param.db",
+    symlink_target: "/odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/dnfpfront_mipi_raw/mt6878/ISP_param.db",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_dnfpmain_mipi_raw_ISP_mapping.db",
+    soc_specific: true,
+    installed_location: "bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/dnfpmain_mipi_raw/ISP_mapping.db",
+    symlink_target: "/odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/dnfpmain_mipi_raw/mt6878/ISP_mapping.db",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_dnfpmain_mipi_raw_ISP_param.db",
+    soc_specific: true,
+    installed_location: "bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/dnfpmain_mipi_raw/ISP_param.db",
+    symlink_target: "/odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/dnfpmain_mipi_raw/mt6878/ISP_param.db",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_dnfpuwide_mipi_raw_ISP_mapping.db",
+    soc_specific: true,
+    installed_location: "bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/dnfpuwide_mipi_raw/ISP_mapping.db",
+    symlink_target: "/odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/dnfpuwide_mipi_raw/mt6878/ISP_mapping.db",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_dnfpuwide_mipi_raw_ISP_param.db",
+    soc_specific: true,
+    installed_location: "bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/dnfpuwide_mipi_raw/ISP_param.db",
+    symlink_target: "/odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/dnfpuwide_mipi_raw/mt6878/ISP_param.db",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_dnfrfront_mipi_raw_ISP_mapping.db",
+    soc_specific: true,
+    installed_location: "bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/dnfrfront_mipi_raw/ISP_mapping.db",
+    symlink_target: "/odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/dnfrfront_mipi_raw/mt6878/ISP_mapping.db",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_dnfrfront_mipi_raw_ISP_param.db",
+    soc_specific: true,
+    installed_location: "bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/dnfrfront_mipi_raw/ISP_param.db",
+    symlink_target: "/odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/dnfrfront_mipi_raw/mt6878/ISP_param.db",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_dnfrmain_mipi_raw_ISP_mapping.db",
+    soc_specific: true,
+    installed_location: "bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/dnfrmain_mipi_raw/ISP_mapping.db",
+    symlink_target: "/odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/dnfrmain_mipi_raw/mt6878/ISP_mapping.db",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_dnfrmain_mipi_raw_ISP_param.db",
+    soc_specific: true,
+    installed_location: "bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/dnfrmain_mipi_raw/ISP_param.db",
+    symlink_target: "/odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/dnfrmain_mipi_raw/mt6878/ISP_param.db",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_dnfruwide_mipi_raw_ISP_mapping.db",
+    soc_specific: true,
+    installed_location: "bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/dnfruwide_mipi_raw/ISP_mapping.db",
+    symlink_target: "/odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/dnfruwide_mipi_raw/mt6878/ISP_mapping.db",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_dnfruwide_mipi_raw_ISP_param.db",
+    soc_specific: true,
+    installed_location: "bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/dnfruwide_mipi_raw/ISP_param.db",
+    symlink_target: "/odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/dnfruwide_mipi_raw/mt6878/ISP_param.db",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_eh5front_mipi_raw_ISP_mapping.db",
+    soc_specific: true,
+    installed_location: "bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/eh5front_mipi_raw/ISP_mapping.db",
+    symlink_target: "/odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/eh5front_mipi_raw/mt6878/ISP_mapping.db",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_eh5front_mipi_raw_ISP_param.db",
+    soc_specific: true,
+    installed_location: "bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/eh5front_mipi_raw/ISP_param.db",
+    symlink_target: "/odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/eh5front_mipi_raw/mt6878/ISP_param.db",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_eh5main_mipi_raw_ISP_mapping.db",
+    soc_specific: true,
+    installed_location: "bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/eh5main_mipi_raw/ISP_mapping.db",
+    symlink_target: "/odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/eh5main_mipi_raw/mt6878/ISP_mapping.db",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_eh5main_mipi_raw_ISP_param.db",
+    soc_specific: true,
+    installed_location: "bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/eh5main_mipi_raw/ISP_param.db",
+    symlink_target: "/odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/eh5main_mipi_raw/mt6878/ISP_param.db",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_eh5mono_mipi_raw_ISP_mapping.db",
+    soc_specific: true,
+    installed_location: "bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/eh5mono_mipi_raw/ISP_mapping.db",
+    symlink_target: "/odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/eh5mono_mipi_raw/mt6878/ISP_mapping.db",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_eh5mono_mipi_raw_ISP_param.db",
+    soc_specific: true,
+    installed_location: "bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/eh5mono_mipi_raw/ISP_param.db",
+    symlink_target: "/odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/eh5mono_mipi_raw/mt6878/ISP_param.db",
 }
 
 install_symlink {
@@ -1022,6 +1296,48 @@ install_symlink {
 }
 
 install_symlink {
+    name: "pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_iwcafront_mipi_raw_ISP_mapping.db",
+    soc_specific: true,
+    installed_location: "bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/iwcafront_mipi_raw/ISP_mapping.db",
+    symlink_target: "/odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/iwcafront_mipi_raw/mt6878/ISP_mapping.db",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_iwcafront_mipi_raw_ISP_param.db",
+    soc_specific: true,
+    installed_location: "bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/iwcafront_mipi_raw/ISP_param.db",
+    symlink_target: "/odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/iwcafront_mipi_raw/mt6878/ISP_param.db",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_iwcamain_mipi_raw_ISP_mapping.db",
+    soc_specific: true,
+    installed_location: "bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/iwcamain_mipi_raw/ISP_mapping.db",
+    symlink_target: "/odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/iwcamain_mipi_raw/mt6878/ISP_mapping.db",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_iwcamain_mipi_raw_ISP_param.db",
+    soc_specific: true,
+    installed_location: "bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/iwcamain_mipi_raw/ISP_param.db",
+    symlink_target: "/odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/iwcamain_mipi_raw/mt6878/ISP_param.db",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_iwcauwide_mipi_raw_ISP_mapping.db",
+    soc_specific: true,
+    installed_location: "bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/iwcauwide_mipi_raw/ISP_mapping.db",
+    symlink_target: "/odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/iwcauwide_mipi_raw/mt6878/ISP_mapping.db",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_iwcauwide_mipi_raw_ISP_param.db",
+    soc_specific: true,
+    installed_location: "bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/iwcauwide_mipi_raw/ISP_param.db",
+    symlink_target: "/odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/iwcauwide_mipi_raw/mt6878/ISP_param.db",
+}
+
+install_symlink {
     name: "pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_iwcfront_mipi_raw_ISP_mapping.db",
     soc_specific: true,
     installed_location: "bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/iwcfront_mipi_raw/ISP_mapping.db",
@@ -1103,6 +1419,174 @@ install_symlink {
     soc_specific: true,
     installed_location: "bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/iwcuwide_mipi_raw/ISP_param.db",
     symlink_target: "/odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/iwcuwide_mipi_raw/mt6878/ISP_param.db",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_kjinxffront_mipi_raw_ISP_mapping.db",
+    soc_specific: true,
+    installed_location: "bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/kjinxffront_mipi_raw/ISP_mapping.db",
+    symlink_target: "/odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/kjinxffront_mipi_raw/mt6878/ISP_mapping.db",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_kjinxffront_mipi_raw_ISP_param.db",
+    soc_specific: true,
+    installed_location: "bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/kjinxffront_mipi_raw/ISP_param.db",
+    symlink_target: "/odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/kjinxffront_mipi_raw/mt6878/ISP_param.db",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_kjinxfmain_mipi_raw_ISP_mapping.db",
+    soc_specific: true,
+    installed_location: "bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/kjinxfmain_mipi_raw/ISP_mapping.db",
+    symlink_target: "/odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/kjinxfmain_mipi_raw/mt6878/ISP_mapping.db",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_kjinxfmain_mipi_raw_ISP_param.db",
+    soc_specific: true,
+    installed_location: "bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/kjinxfmain_mipi_raw/ISP_param.db",
+    symlink_target: "/odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/kjinxfmain_mipi_raw/mt6878/ISP_param.db",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_kjinxfsfront_mipi_raw_ISP_mapping.db",
+    soc_specific: true,
+    installed_location: "bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/kjinxfsfront_mipi_raw/ISP_mapping.db",
+    symlink_target: "/odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/kjinxfsfront_mipi_raw/mt6878/ISP_mapping.db",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_kjinxfsfront_mipi_raw_ISP_param.db",
+    soc_specific: true,
+    installed_location: "bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/kjinxfsfront_mipi_raw/ISP_param.db",
+    symlink_target: "/odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/kjinxfsfront_mipi_raw/mt6878/ISP_param.db",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_kjinxfsmain_mipi_raw_ISP_mapping.db",
+    soc_specific: true,
+    installed_location: "bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/kjinxfsmain_mipi_raw/ISP_mapping.db",
+    symlink_target: "/odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/kjinxfsmain_mipi_raw/mt6878/ISP_mapping.db",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_kjinxfsmain_mipi_raw_ISP_param.db",
+    soc_specific: true,
+    installed_location: "bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/kjinxfsmain_mipi_raw/ISP_param.db",
+    symlink_target: "/odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/kjinxfsmain_mipi_raw/mt6878/ISP_param.db",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_kjinxfsuwide_mipi_raw_ISP_mapping.db",
+    soc_specific: true,
+    installed_location: "bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/kjinxfsuwide_mipi_raw/ISP_mapping.db",
+    symlink_target: "/odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/kjinxfsuwide_mipi_raw/mt6878/ISP_mapping.db",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_kjinxfsuwide_mipi_raw_ISP_param.db",
+    soc_specific: true,
+    installed_location: "bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/kjinxfsuwide_mipi_raw/ISP_param.db",
+    symlink_target: "/odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/kjinxfsuwide_mipi_raw/mt6878/ISP_param.db",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_kjinxfuwide_mipi_raw_ISP_mapping.db",
+    soc_specific: true,
+    installed_location: "bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/kjinxfuwide_mipi_raw/ISP_mapping.db",
+    symlink_target: "/odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/kjinxfuwide_mipi_raw/mt6878/ISP_mapping.db",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_kjinxfuwide_mipi_raw_ISP_param.db",
+    soc_specific: true,
+    installed_location: "bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/kjinxfuwide_mipi_raw/ISP_param.db",
+    symlink_target: "/odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/kjinxfuwide_mipi_raw/mt6878/ISP_param.db",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_kjinxmfront2_mipi_raw_ISP_mapping.db",
+    soc_specific: true,
+    installed_location: "bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/kjinxmfront2_mipi_raw/ISP_mapping.db",
+    symlink_target: "/odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/kjinxmfront2_mipi_raw/mt6878/ISP_mapping.db",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_kjinxmfront2_mipi_raw_ISP_param.db",
+    soc_specific: true,
+    installed_location: "bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/kjinxmfront2_mipi_raw/ISP_param.db",
+    symlink_target: "/odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/kjinxmfront2_mipi_raw/mt6878/ISP_param.db",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_kjinxmmain_mipi_raw_ISP_mapping.db",
+    soc_specific: true,
+    installed_location: "bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/kjinxmmain_mipi_raw/ISP_mapping.db",
+    symlink_target: "/odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/kjinxmmain_mipi_raw/mt6878/ISP_mapping.db",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_kjinxmmain_mipi_raw_ISP_param.db",
+    soc_specific: true,
+    installed_location: "bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/kjinxmmain_mipi_raw/ISP_param.db",
+    symlink_target: "/odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/kjinxmmain_mipi_raw/mt6878/ISP_param.db",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_kjinxmsfront_mipi_raw_ISP_mapping.db",
+    soc_specific: true,
+    installed_location: "bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/kjinxmsfront_mipi_raw/ISP_mapping.db",
+    symlink_target: "/odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/kjinxmsfront_mipi_raw/mt6878/ISP_mapping.db",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_kjinxmsfront_mipi_raw_ISP_param.db",
+    soc_specific: true,
+    installed_location: "bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/kjinxmsfront_mipi_raw/ISP_param.db",
+    symlink_target: "/odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/kjinxmsfront_mipi_raw/mt6878/ISP_param.db",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_kjinxmsmain_mipi_raw_ISP_mapping.db",
+    soc_specific: true,
+    installed_location: "bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/kjinxmsmain_mipi_raw/ISP_mapping.db",
+    symlink_target: "/odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/kjinxmsmain_mipi_raw/mt6878/ISP_mapping.db",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_kjinxmsmain_mipi_raw_ISP_param.db",
+    soc_specific: true,
+    installed_location: "bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/kjinxmsmain_mipi_raw/ISP_param.db",
+    symlink_target: "/odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/kjinxmsmain_mipi_raw/mt6878/ISP_param.db",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_kjinxmsuwide_mipi_raw_ISP_mapping.db",
+    soc_specific: true,
+    installed_location: "bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/kjinxmsuwide_mipi_raw/ISP_mapping.db",
+    symlink_target: "/odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/kjinxmsuwide_mipi_raw/mt6878/ISP_mapping.db",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_kjinxmsuwide_mipi_raw_ISP_param.db",
+    soc_specific: true,
+    installed_location: "bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/kjinxmsuwide_mipi_raw/ISP_param.db",
+    symlink_target: "/odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/kjinxmsuwide_mipi_raw/mt6878/ISP_param.db",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_kjinxmuwide2_mipi_raw_ISP_mapping.db",
+    soc_specific: true,
+    installed_location: "bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/kjinxmuwide2_mipi_raw/ISP_mapping.db",
+    symlink_target: "/odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/kjinxmuwide2_mipi_raw/mt6878/ISP_mapping.db",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_kjinxmuwide2_mipi_raw_ISP_param.db",
+    soc_specific: true,
+    installed_location: "bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/kjinxmuwide2_mipi_raw/ISP_param.db",
+    symlink_target: "/odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/kjinxmuwide2_mipi_raw/mt6878/ISP_param.db",
 }
 
 install_symlink {
@@ -1327,6 +1811,34 @@ install_symlink {
     soc_specific: true,
     installed_location: "bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/lycheef4uwide_mipi_raw/ISP_param.db",
     symlink_target: "/odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/lycheef4uwide_mipi_raw/mt6878/ISP_param.db",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_norifront_mipi_raw_ISP_mapping.db",
+    soc_specific: true,
+    installed_location: "bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/norifront_mipi_raw/ISP_mapping.db",
+    symlink_target: "/odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/norifront_mipi_raw/mt6878/ISP_mapping.db",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_norifront_mipi_raw_ISP_param.db",
+    soc_specific: true,
+    installed_location: "bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/norifront_mipi_raw/ISP_param.db",
+    symlink_target: "/odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/norifront_mipi_raw/mt6878/ISP_param.db",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_norimain_mipi_raw_ISP_mapping.db",
+    soc_specific: true,
+    installed_location: "bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/norimain_mipi_raw/ISP_mapping.db",
+    symlink_target: "/odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/norimain_mipi_raw/mt6878/ISP_mapping.db",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_norimain_mipi_raw_ISP_param.db",
+    soc_specific: true,
+    installed_location: "bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/norimain_mipi_raw/ISP_param.db",
+    symlink_target: "/odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/norimain_mipi_raw/mt6878/ISP_param.db",
 }
 
 install_symlink {
@@ -2814,13 +3326,6 @@ install_symlink {
 }
 
 install_symlink {
-    name: "pys110_vendor_symlink_lib_alphahfront_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib/alphahfront_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/alphahfront_mipi_raw_IdxMgr.so",
-}
-
-install_symlink {
     name: "pys110_vendor_symlink_lib_alphahfront_mipi_raw_tuning.so",
     soc_specific: true,
     installed_location: "lib/alphahfront_mipi_raw_tuning.so",
@@ -2828,24 +3333,10 @@ install_symlink {
 }
 
 install_symlink {
-    name: "pys110_vendor_symlink_lib_alphahmain_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib/alphahmain_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/alphahmain_mipi_raw_IdxMgr.so",
-}
-
-install_symlink {
     name: "pys110_vendor_symlink_lib_alphahmain_mipi_raw_tuning.so",
     soc_specific: true,
     installed_location: "lib/alphahmain_mipi_raw_tuning.so",
     symlink_target: "mt6878/alphahmain_mipi_raw_tuning.so",
-}
-
-install_symlink {
-    name: "pys110_vendor_symlink_lib_alphahmono_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib/alphahmono_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/alphahmono_mipi_raw_IdxMgr.so",
 }
 
 install_symlink {
@@ -2870,24 +3361,10 @@ install_symlink {
 }
 
 install_symlink {
-    name: "pys110_vendor_symlink_lib_baikalmfront2_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib/baikalmfront2_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/baikalmfront2_mipi_raw_IdxMgr.so",
-}
-
-install_symlink {
     name: "pys110_vendor_symlink_lib_baikalmfront2_mipi_raw_tuning.so",
     soc_specific: true,
     installed_location: "lib/baikalmfront2_mipi_raw_tuning.so",
     symlink_target: "mt6878/baikalmfront2_mipi_raw_tuning.so",
-}
-
-install_symlink {
-    name: "pys110_vendor_symlink_lib_baikalmfront3_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib/baikalmfront3_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/baikalmfront3_mipi_raw_IdxMgr.so",
 }
 
 install_symlink {
@@ -2898,24 +3375,10 @@ install_symlink {
 }
 
 install_symlink {
-    name: "pys110_vendor_symlink_lib_baikalmfront_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib/baikalmfront_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/baikalmfront_mipi_raw_IdxMgr.so",
-}
-
-install_symlink {
     name: "pys110_vendor_symlink_lib_baikalmfront_mipi_raw_tuning.so",
     soc_specific: true,
     installed_location: "lib/baikalmfront_mipi_raw_tuning.so",
     symlink_target: "mt6878/baikalmfront_mipi_raw_tuning.so",
-}
-
-install_symlink {
-    name: "pys110_vendor_symlink_lib_baikalmmain_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib/baikalmmain_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/baikalmmain_mipi_raw_IdxMgr.so",
 }
 
 install_symlink {
@@ -2926,24 +3389,10 @@ install_symlink {
 }
 
 install_symlink {
-    name: "pys110_vendor_symlink_lib_baikalmmono_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib/baikalmmono_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/baikalmmono_mipi_raw_IdxMgr.so",
-}
-
-install_symlink {
     name: "pys110_vendor_symlink_lib_baikalmmono_mipi_raw_tuning.so",
     soc_specific: true,
     installed_location: "lib/baikalmmono_mipi_raw_tuning.so",
     symlink_target: "mt6878/baikalmmono_mipi_raw_tuning.so",
-}
-
-install_symlink {
-    name: "pys110_vendor_symlink_lib_casiofront_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib/casiofront_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/casiofront_mipi_raw_IdxMgr.so",
 }
 
 install_symlink {
@@ -2954,24 +3403,10 @@ install_symlink {
 }
 
 install_symlink {
-    name: "pys110_vendor_symlink_lib_casiomain2_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib/casiomain2_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/casiomain2_mipi_raw_IdxMgr.so",
-}
-
-install_symlink {
     name: "pys110_vendor_symlink_lib_casiomain2_mipi_raw_tuning.so",
     soc_specific: true,
     installed_location: "lib/casiomain2_mipi_raw_tuning.so",
     symlink_target: "mt6878/casiomain2_mipi_raw_tuning.so",
-}
-
-install_symlink {
-    name: "pys110_vendor_symlink_lib_casiomain_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib/casiomain_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/casiomain_mipi_raw_IdxMgr.so",
 }
 
 install_symlink {
@@ -2982,24 +3417,10 @@ install_symlink {
 }
 
 install_symlink {
-    name: "pys110_vendor_symlink_lib_casiomfront_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib/casiomfront_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/casiomfront_mipi_raw_IdxMgr.so",
-}
-
-install_symlink {
     name: "pys110_vendor_symlink_lib_casiomfront_mipi_raw_tuning.so",
     soc_specific: true,
     installed_location: "lib/casiomfront_mipi_raw_tuning.so",
     symlink_target: "mt6878/casiomfront_mipi_raw_tuning.so",
-}
-
-install_symlink {
-    name: "pys110_vendor_symlink_lib_casiommain_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib/casiommain_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/casiommain_mipi_raw_IdxMgr.so",
 }
 
 install_symlink {
@@ -3010,24 +3431,10 @@ install_symlink {
 }
 
 install_symlink {
-    name: "pys110_vendor_symlink_lib_casiomono_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib/casiomono_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/casiomono_mipi_raw_IdxMgr.so",
-}
-
-install_symlink {
     name: "pys110_vendor_symlink_lib_casiomono_mipi_raw_tuning.so",
     soc_specific: true,
     installed_location: "lib/casiomono_mipi_raw_tuning.so",
     symlink_target: "mt6878/casiomono_mipi_raw_tuning.so",
-}
-
-install_symlink {
-    name: "pys110_vendor_symlink_lib_casiomuwide_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib/casiomuwide_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/casiomuwide_mipi_raw_IdxMgr.so",
 }
 
 install_symlink {
@@ -3038,24 +3445,10 @@ install_symlink {
 }
 
 install_symlink {
-    name: "pys110_vendor_symlink_lib_casiopfront_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib/casiopfront_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/casiopfront_mipi_raw_IdxMgr.so",
-}
-
-install_symlink {
     name: "pys110_vendor_symlink_lib_casiopfront_mipi_raw_tuning.so",
     soc_specific: true,
     installed_location: "lib/casiopfront_mipi_raw_tuning.so",
     symlink_target: "mt6878/casiopfront_mipi_raw_tuning.so",
-}
-
-install_symlink {
-    name: "pys110_vendor_symlink_lib_casiopmain_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib/casiopmain_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/casiopmain_mipi_raw_IdxMgr.so",
 }
 
 install_symlink {
@@ -3066,24 +3459,10 @@ install_symlink {
 }
 
 install_symlink {
-    name: "pys110_vendor_symlink_lib_casiowide_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib/casiowide_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/casiowide_mipi_raw_IdxMgr.so",
-}
-
-install_symlink {
     name: "pys110_vendor_symlink_lib_casiowide_mipi_raw_tuning.so",
     soc_specific: true,
     installed_location: "lib/casiowide_mipi_raw_tuning.so",
     symlink_target: "mt6878/casiowide_mipi_raw_tuning.so",
-}
-
-install_symlink {
-    name: "pys110_vendor_symlink_lib_casioxfront2_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib/casioxfront2_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/casioxfront2_mipi_raw_IdxMgr.so",
 }
 
 install_symlink {
@@ -3094,24 +3473,10 @@ install_symlink {
 }
 
 install_symlink {
-    name: "pys110_vendor_symlink_lib_casioxfront_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib/casioxfront_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/casioxfront_mipi_raw_IdxMgr.so",
-}
-
-install_symlink {
     name: "pys110_vendor_symlink_lib_casioxfront_mipi_raw_tuning.so",
     soc_specific: true,
     installed_location: "lib/casioxfront_mipi_raw_tuning.so",
     symlink_target: "mt6878/casioxfront_mipi_raw_tuning.so",
-}
-
-install_symlink {
-    name: "pys110_vendor_symlink_lib_casioxmain_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib/casioxmain_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/casioxmain_mipi_raw_IdxMgr.so",
 }
 
 install_symlink {
@@ -3122,24 +3487,10 @@ install_symlink {
 }
 
 install_symlink {
-    name: "pys110_vendor_symlink_lib_casioxmono_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib/casioxmono_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/casioxmono_mipi_raw_IdxMgr.so",
-}
-
-install_symlink {
     name: "pys110_vendor_symlink_lib_casioxmono_mipi_raw_tuning.so",
     soc_specific: true,
     installed_location: "lib/casioxmono_mipi_raw_tuning.so",
     symlink_target: "mt6878/casioxmono_mipi_raw_tuning.so",
-}
-
-install_symlink {
-    name: "pys110_vendor_symlink_lib_casioxwide_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib/casioxwide_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/casioxwide_mipi_raw_IdxMgr.so",
 }
 
 install_symlink {
@@ -3150,24 +3501,10 @@ install_symlink {
 }
 
 install_symlink {
-    name: "pys110_vendor_symlink_lib_casioyfront2_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib/casioyfront2_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/casioyfront2_mipi_raw_IdxMgr.so",
-}
-
-install_symlink {
     name: "pys110_vendor_symlink_lib_casioyfront2_mipi_raw_tuning.so",
     soc_specific: true,
     installed_location: "lib/casioyfront2_mipi_raw_tuning.so",
     symlink_target: "mt6878/casioyfront2_mipi_raw_tuning.so",
-}
-
-install_symlink {
-    name: "pys110_vendor_symlink_lib_casioyfront_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib/casioyfront_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/casioyfront_mipi_raw_IdxMgr.so",
 }
 
 install_symlink {
@@ -3178,24 +3515,10 @@ install_symlink {
 }
 
 install_symlink {
-    name: "pys110_vendor_symlink_lib_casioymain_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib/casioymain_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/casioymain_mipi_raw_IdxMgr.so",
-}
-
-install_symlink {
     name: "pys110_vendor_symlink_lib_casioymain_mipi_raw_tuning.so",
     soc_specific: true,
     installed_location: "lib/casioymain_mipi_raw_tuning.so",
     symlink_target: "mt6878/casioymain_mipi_raw_tuning.so",
-}
-
-install_symlink {
-    name: "pys110_vendor_symlink_lib_casioymono_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib/casioymono_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/casioymono_mipi_raw_IdxMgr.so",
 }
 
 install_symlink {
@@ -3206,24 +3529,10 @@ install_symlink {
 }
 
 install_symlink {
-    name: "pys110_vendor_symlink_lib_casioyuwide_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib/casioyuwide_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/casioyuwide_mipi_raw_IdxMgr.so",
-}
-
-install_symlink {
     name: "pys110_vendor_symlink_lib_casioyuwide_mipi_raw_tuning.so",
     soc_specific: true,
     installed_location: "lib/casioyuwide_mipi_raw_tuning.so",
     symlink_target: "mt6878/casioyuwide_mipi_raw_tuning.so",
-}
-
-install_symlink {
-    name: "pys110_vendor_symlink_lib_chromefront_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib/chromefront_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/chromefront_mipi_raw_IdxMgr.so",
 }
 
 install_symlink {
@@ -3234,24 +3543,10 @@ install_symlink {
 }
 
 install_symlink {
-    name: "pys110_vendor_symlink_lib_chromemain_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib/chromemain_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/chromemain_mipi_raw_IdxMgr.so",
-}
-
-install_symlink {
     name: "pys110_vendor_symlink_lib_chromemain_mipi_raw_tuning.so",
     soc_specific: true,
     installed_location: "lib/chromemain_mipi_raw_tuning.so",
     symlink_target: "mt6878/chromemain_mipi_raw_tuning.so",
-}
-
-install_symlink {
-    name: "pys110_vendor_symlink_lib_cruiserhfront2_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib/cruiserhfront2_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/cruiserhfront2_mipi_raw_IdxMgr.so",
 }
 
 install_symlink {
@@ -3262,13 +3557,6 @@ install_symlink {
 }
 
 install_symlink {
-    name: "pys110_vendor_symlink_lib_cruiserhfront_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib/cruiserhfront_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/cruiserhfront_mipi_raw_IdxMgr.so",
-}
-
-install_symlink {
     name: "pys110_vendor_symlink_lib_cruiserhfront_mipi_raw_tuning.so",
     soc_specific: true,
     installed_location: "lib/cruiserhfront_mipi_raw_tuning.so",
@@ -3276,10 +3564,24 @@ install_symlink {
 }
 
 install_symlink {
-    name: "pys110_vendor_symlink_lib_cruiserhmain2_mipi_raw_IdxMgr.so",
+    name: "pys110_vendor_symlink_lib_cruiserhkfront_mipi_raw_tuning.so",
     soc_specific: true,
-    installed_location: "lib/cruiserhmain2_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/cruiserhmain2_mipi_raw_IdxMgr.so",
+    installed_location: "lib/cruiserhkfront_mipi_raw_tuning.so",
+    symlink_target: "mt6878/cruiserhkfront_mipi_raw_tuning.so",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_lib_cruiserhkmain_mipi_raw_tuning.so",
+    soc_specific: true,
+    installed_location: "lib/cruiserhkmain_mipi_raw_tuning.so",
+    symlink_target: "mt6878/cruiserhkmain_mipi_raw_tuning.so",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_lib_cruiserhkmono_mipi_raw_tuning.so",
+    soc_specific: true,
+    installed_location: "lib/cruiserhkmono_mipi_raw_tuning.so",
+    symlink_target: "mt6878/cruiserhkmono_mipi_raw_tuning.so",
 }
 
 install_symlink {
@@ -3290,38 +3592,10 @@ install_symlink {
 }
 
 install_symlink {
-    name: "pys110_vendor_symlink_lib_cruiserhmain_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib/cruiserhmain_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/cruiserhmain_mipi_raw_IdxMgr.so",
-}
-
-install_symlink {
     name: "pys110_vendor_symlink_lib_cruiserhmain_mipi_raw_tuning.so",
     soc_specific: true,
     installed_location: "lib/cruiserhmain_mipi_raw_tuning.so",
     symlink_target: "mt6878/cruiserhmain_mipi_raw_tuning.so",
-}
-
-install_symlink {
-    name: "pys110_vendor_symlink_lib_cruiserhmono2_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib/cruiserhmono2_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/cruiserhmono2_mipi_raw_IdxMgr.so",
-}
-
-install_symlink {
-    name: "pys110_vendor_symlink_lib_cruiserhmono2_mipi_raw_tuning.so",
-    soc_specific: true,
-    installed_location: "lib/cruiserhmono2_mipi_raw_tuning.so",
-    symlink_target: "mt6878/cruiserhmono2_mipi_raw_tuning.so",
-}
-
-install_symlink {
-    name: "pys110_vendor_symlink_lib_cruiserhmono_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib/cruiserhmono_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/cruiserhmono_mipi_raw_IdxMgr.so",
 }
 
 install_symlink {
@@ -3332,6 +3606,104 @@ install_symlink {
 }
 
 install_symlink {
+    name: "pys110_vendor_symlink_lib_cruiserhuwide_mipi_raw_tuning.so",
+    soc_specific: true,
+    installed_location: "lib/cruiserhuwide_mipi_raw_tuning.so",
+    symlink_target: "mt6878/cruiserhuwide_mipi_raw_tuning.so",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_lib_digibabyf4front_mipi_raw_tuning.so",
+    soc_specific: true,
+    installed_location: "lib/digibabyf4front_mipi_raw_tuning.so",
+    symlink_target: "mt6878/digibabyf4front_mipi_raw_tuning.so",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_lib_digibabyf4main_mipi_raw_tuning.so",
+    soc_specific: true,
+    installed_location: "lib/digibabyf4main_mipi_raw_tuning.so",
+    symlink_target: "mt6878/digibabyf4main_mipi_raw_tuning.so",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_lib_digibabyf4tele_mipi_raw_tuning.so",
+    soc_specific: true,
+    installed_location: "lib/digibabyf4tele_mipi_raw_tuning.so",
+    symlink_target: "mt6878/digibabyf4tele_mipi_raw_tuning.so",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_lib_digibabyf4uwide_mipi_raw_tuning.so",
+    soc_specific: true,
+    installed_location: "lib/digibabyf4uwide_mipi_raw_tuning.so",
+    symlink_target: "mt6878/digibabyf4uwide_mipi_raw_tuning.so",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_lib_dnffront_mipi_raw_tuning.so",
+    soc_specific: true,
+    installed_location: "lib/dnffront_mipi_raw_tuning.so",
+    symlink_target: "mt6878/dnffront_mipi_raw_tuning.so",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_lib_dnfmain_mipi_raw_tuning.so",
+    soc_specific: true,
+    installed_location: "lib/dnfmain_mipi_raw_tuning.so",
+    symlink_target: "mt6878/dnfmain_mipi_raw_tuning.so",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_lib_dnfmono_mipi_raw_tuning.so",
+    soc_specific: true,
+    installed_location: "lib/dnfmono_mipi_raw_tuning.so",
+    symlink_target: "mt6878/dnfmono_mipi_raw_tuning.so",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_lib_dnfpfront_mipi_raw_tuning.so",
+    soc_specific: true,
+    installed_location: "lib/dnfpfront_mipi_raw_tuning.so",
+    symlink_target: "mt6878/dnfpfront_mipi_raw_tuning.so",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_lib_dnfpmain_mipi_raw_tuning.so",
+    soc_specific: true,
+    installed_location: "lib/dnfpmain_mipi_raw_tuning.so",
+    symlink_target: "mt6878/dnfpmain_mipi_raw_tuning.so",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_lib_dnfpuwide_mipi_raw_tuning.so",
+    soc_specific: true,
+    installed_location: "lib/dnfpuwide_mipi_raw_tuning.so",
+    symlink_target: "mt6878/dnfpuwide_mipi_raw_tuning.so",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_lib_dnfrfront_mipi_raw_tuning.so",
+    soc_specific: true,
+    installed_location: "lib/dnfrfront_mipi_raw_tuning.so",
+    symlink_target: "mt6878/dnfrfront_mipi_raw_tuning.so",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_lib_dnfrmain_mipi_raw_tuning.so",
+    soc_specific: true,
+    installed_location: "lib/dnfrmain_mipi_raw_tuning.so",
+    symlink_target: "mt6878/dnfrmain_mipi_raw_tuning.so",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_lib_dnfruwide_mipi_raw_tuning.so",
+    soc_specific: true,
+    installed_location: "lib/dnfruwide_mipi_raw_tuning.so",
+    symlink_target: "mt6878/dnfruwide_mipi_raw_tuning.so",
+}
+
+install_symlink {
     name: "pys110_vendor_symlink_lib_egl_libGLES_mali.so",
     soc_specific: true,
     installed_location: "lib/egl/libGLES_mali.so",
@@ -3339,10 +3711,24 @@ install_symlink {
 }
 
 install_symlink {
-    name: "pys110_vendor_symlink_lib_greenlandfront_mipi_raw_IdxMgr.so",
+    name: "pys110_vendor_symlink_lib_eh5front_mipi_raw_tuning.so",
     soc_specific: true,
-    installed_location: "lib/greenlandfront_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/greenlandfront_mipi_raw_IdxMgr.so",
+    installed_location: "lib/eh5front_mipi_raw_tuning.so",
+    symlink_target: "mt6878/eh5front_mipi_raw_tuning.so",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_lib_eh5main_mipi_raw_tuning.so",
+    soc_specific: true,
+    installed_location: "lib/eh5main_mipi_raw_tuning.so",
+    symlink_target: "mt6878/eh5main_mipi_raw_tuning.so",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_lib_eh5mono_mipi_raw_tuning.so",
+    soc_specific: true,
+    installed_location: "lib/eh5mono_mipi_raw_tuning.so",
+    symlink_target: "mt6878/eh5mono_mipi_raw_tuning.so",
 }
 
 install_symlink {
@@ -3350,13 +3736,6 @@ install_symlink {
     soc_specific: true,
     installed_location: "lib/greenlandfront_mipi_raw_tuning.so",
     symlink_target: "mt6878/greenlandfront_mipi_raw_tuning.so",
-}
-
-install_symlink {
-    name: "pys110_vendor_symlink_lib_greenlandmain_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib/greenlandmain_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/greenlandmain_mipi_raw_IdxMgr.so",
 }
 
 install_symlink {
@@ -3430,24 +3809,10 @@ install_symlink {
 }
 
 install_symlink {
-    name: "pys110_vendor_symlink_lib_imx214_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib/imx214_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/imx214_mipi_raw_IdxMgr.so",
-}
-
-install_symlink {
     name: "pys110_vendor_symlink_lib_imx214_mipi_raw_tuning.so",
     soc_specific: true,
     installed_location: "lib/imx214_mipi_raw_tuning.so",
     symlink_target: "mt6878/imx214_mipi_raw_tuning.so",
-}
-
-install_symlink {
-    name: "pys110_vendor_symlink_lib_imx334_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib/imx334_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/imx334_mipi_raw_IdxMgr.so",
 }
 
 install_symlink {
@@ -3458,24 +3823,10 @@ install_symlink {
 }
 
 install_symlink {
-    name: "pys110_vendor_symlink_lib_imx481_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib/imx481_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/imx481_mipi_raw_IdxMgr.so",
-}
-
-install_symlink {
     name: "pys110_vendor_symlink_lib_imx481_mipi_raw_tuning.so",
     soc_specific: true,
     installed_location: "lib/imx481_mipi_raw_tuning.so",
     symlink_target: "mt6878/imx481_mipi_raw_tuning.so",
-}
-
-install_symlink {
-    name: "pys110_vendor_symlink_lib_imx499_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib/imx499_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/imx499_mipi_raw_IdxMgr.so",
 }
 
 install_symlink {
@@ -3486,24 +3837,10 @@ install_symlink {
 }
 
 install_symlink {
-    name: "pys110_vendor_symlink_lib_imx586_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib/imx586_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/imx586_mipi_raw_IdxMgr.so",
-}
-
-install_symlink {
     name: "pys110_vendor_symlink_lib_imx586_mipi_raw_tuning.so",
     soc_specific: true,
     installed_location: "lib/imx586_mipi_raw_tuning.so",
     symlink_target: "mt6878/imx586_mipi_raw_tuning.so",
-}
-
-install_symlink {
-    name: "pys110_vendor_symlink_lib_imx598_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib/imx598_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/imx598_mipi_raw_IdxMgr.so",
 }
 
 install_symlink {
@@ -3514,24 +3851,10 @@ install_symlink {
 }
 
 install_symlink {
-    name: "pys110_vendor_symlink_lib_imx709o_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib/imx709o_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/imx709o_mipi_raw_IdxMgr.so",
-}
-
-install_symlink {
     name: "pys110_vendor_symlink_lib_imx709o_mipi_raw_tuning.so",
     soc_specific: true,
     installed_location: "lib/imx709o_mipi_raw_tuning.so",
     symlink_target: "mt6878/imx709o_mipi_raw_tuning.so",
-}
-
-install_symlink {
-    name: "pys110_vendor_symlink_lib_imx758_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib/imx758_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/imx758_mipi_raw_IdxMgr.so",
 }
 
 install_symlink {
@@ -3542,24 +3865,10 @@ install_symlink {
 }
 
 install_symlink {
-    name: "pys110_vendor_symlink_lib_imx766_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib/imx766_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/imx766_mipi_raw_IdxMgr.so",
-}
-
-install_symlink {
     name: "pys110_vendor_symlink_lib_imx766_mipi_raw_tuning.so",
     soc_specific: true,
     installed_location: "lib/imx766_mipi_raw_tuning.so",
     symlink_target: "mt6878/imx766_mipi_raw_tuning.so",
-}
-
-install_symlink {
-    name: "pys110_vendor_symlink_lib_imx766dual_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib/imx766dual_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/imx766dual_mipi_raw_IdxMgr.so",
 }
 
 install_symlink {
@@ -3577,24 +3886,10 @@ install_symlink {
 }
 
 install_symlink {
-    name: "pys110_vendor_symlink_lib_imx766o_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib/imx766o_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/imx766o_mipi_raw_IdxMgr.so",
-}
-
-install_symlink {
     name: "pys110_vendor_symlink_lib_imx766o_mipi_raw_tuning.so",
     soc_specific: true,
     installed_location: "lib/imx766o_mipi_raw_tuning.so",
     symlink_target: "mt6878/imx766o_mipi_raw_tuning.so",
-}
-
-install_symlink {
-    name: "pys110_vendor_symlink_lib_imx989_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib/imx989_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/imx989_mipi_raw_IdxMgr.so",
 }
 
 install_symlink {
@@ -3605,10 +3900,24 @@ install_symlink {
 }
 
 install_symlink {
-    name: "pys110_vendor_symlink_lib_iwcfront_mipi_raw_IdxMgr.so",
+    name: "pys110_vendor_symlink_lib_iwcafront_mipi_raw_tuning.so",
     soc_specific: true,
-    installed_location: "lib/iwcfront_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/iwcfront_mipi_raw_IdxMgr.so",
+    installed_location: "lib/iwcafront_mipi_raw_tuning.so",
+    symlink_target: "mt6878/iwcafront_mipi_raw_tuning.so",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_lib_iwcamain_mipi_raw_tuning.so",
+    soc_specific: true,
+    installed_location: "lib/iwcamain_mipi_raw_tuning.so",
+    symlink_target: "mt6878/iwcamain_mipi_raw_tuning.so",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_lib_iwcauwide_mipi_raw_tuning.so",
+    soc_specific: true,
+    installed_location: "lib/iwcauwide_mipi_raw_tuning.so",
+    symlink_target: "mt6878/iwcauwide_mipi_raw_tuning.so",
 }
 
 install_symlink {
@@ -3619,24 +3928,10 @@ install_symlink {
 }
 
 install_symlink {
-    name: "pys110_vendor_symlink_lib_iwcmain_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib/iwcmain_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/iwcmain_mipi_raw_IdxMgr.so",
-}
-
-install_symlink {
     name: "pys110_vendor_symlink_lib_iwcmain_mipi_raw_tuning.so",
     soc_specific: true,
     installed_location: "lib/iwcmain_mipi_raw_tuning.so",
     symlink_target: "mt6878/iwcmain_mipi_raw_tuning.so",
-}
-
-install_symlink {
-    name: "pys110_vendor_symlink_lib_iwcpfront_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib/iwcpfront_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/iwcpfront_mipi_raw_IdxMgr.so",
 }
 
 install_symlink {
@@ -3647,24 +3942,10 @@ install_symlink {
 }
 
 install_symlink {
-    name: "pys110_vendor_symlink_lib_iwcpmain_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib/iwcpmain_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/iwcpmain_mipi_raw_IdxMgr.so",
-}
-
-install_symlink {
     name: "pys110_vendor_symlink_lib_iwcpmain_mipi_raw_tuning.so",
     soc_specific: true,
     installed_location: "lib/iwcpmain_mipi_raw_tuning.so",
     symlink_target: "mt6878/iwcpmain_mipi_raw_tuning.so",
-}
-
-install_symlink {
-    name: "pys110_vendor_symlink_lib_iwcpuwide_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib/iwcpuwide_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/iwcpuwide_mipi_raw_IdxMgr.so",
 }
 
 install_symlink {
@@ -3675,13 +3956,6 @@ install_symlink {
 }
 
 install_symlink {
-    name: "pys110_vendor_symlink_lib_iwcuwide_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib/iwcuwide_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/iwcuwide_mipi_raw_IdxMgr.so",
-}
-
-install_symlink {
     name: "pys110_vendor_symlink_lib_iwcuwide_mipi_raw_tuning.so",
     soc_specific: true,
     installed_location: "lib/iwcuwide_mipi_raw_tuning.so",
@@ -3689,10 +3963,87 @@ install_symlink {
 }
 
 install_symlink {
-    name: "pys110_vendor_symlink_lib_koffront_mipi_raw_IdxMgr.so",
+    name: "pys110_vendor_symlink_lib_kjinxffront_mipi_raw_tuning.so",
     soc_specific: true,
-    installed_location: "lib/koffront_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/koffront_mipi_raw_IdxMgr.so",
+    installed_location: "lib/kjinxffront_mipi_raw_tuning.so",
+    symlink_target: "mt6878/kjinxffront_mipi_raw_tuning.so",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_lib_kjinxfmain_mipi_raw_tuning.so",
+    soc_specific: true,
+    installed_location: "lib/kjinxfmain_mipi_raw_tuning.so",
+    symlink_target: "mt6878/kjinxfmain_mipi_raw_tuning.so",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_lib_kjinxfsfront_mipi_raw_tuning.so",
+    soc_specific: true,
+    installed_location: "lib/kjinxfsfront_mipi_raw_tuning.so",
+    symlink_target: "mt6878/kjinxfsfront_mipi_raw_tuning.so",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_lib_kjinxfsmain_mipi_raw_tuning.so",
+    soc_specific: true,
+    installed_location: "lib/kjinxfsmain_mipi_raw_tuning.so",
+    symlink_target: "mt6878/kjinxfsmain_mipi_raw_tuning.so",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_lib_kjinxfsuwide_mipi_raw_tuning.so",
+    soc_specific: true,
+    installed_location: "lib/kjinxfsuwide_mipi_raw_tuning.so",
+    symlink_target: "mt6878/kjinxfsuwide_mipi_raw_tuning.so",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_lib_kjinxfuwide_mipi_raw_tuning.so",
+    soc_specific: true,
+    installed_location: "lib/kjinxfuwide_mipi_raw_tuning.so",
+    symlink_target: "mt6878/kjinxfuwide_mipi_raw_tuning.so",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_lib_kjinxmfront2_mipi_raw_tuning.so",
+    soc_specific: true,
+    installed_location: "lib/kjinxmfront2_mipi_raw_tuning.so",
+    symlink_target: "mt6878/kjinxmfront2_mipi_raw_tuning.so",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_lib_kjinxmmain_mipi_raw_tuning.so",
+    soc_specific: true,
+    installed_location: "lib/kjinxmmain_mipi_raw_tuning.so",
+    symlink_target: "mt6878/kjinxmmain_mipi_raw_tuning.so",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_lib_kjinxmsfront_mipi_raw_tuning.so",
+    soc_specific: true,
+    installed_location: "lib/kjinxmsfront_mipi_raw_tuning.so",
+    symlink_target: "mt6878/kjinxmsfront_mipi_raw_tuning.so",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_lib_kjinxmsmain_mipi_raw_tuning.so",
+    soc_specific: true,
+    installed_location: "lib/kjinxmsmain_mipi_raw_tuning.so",
+    symlink_target: "mt6878/kjinxmsmain_mipi_raw_tuning.so",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_lib_kjinxmsuwide_mipi_raw_tuning.so",
+    soc_specific: true,
+    installed_location: "lib/kjinxmsuwide_mipi_raw_tuning.so",
+    symlink_target: "mt6878/kjinxmsuwide_mipi_raw_tuning.so",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_lib_kjinxmuwide2_mipi_raw_tuning.so",
+    soc_specific: true,
+    installed_location: "lib/kjinxmuwide2_mipi_raw_tuning.so",
+    symlink_target: "mt6878/kjinxmuwide2_mipi_raw_tuning.so",
 }
 
 install_symlink {
@@ -3703,24 +4054,10 @@ install_symlink {
 }
 
 install_symlink {
-    name: "pys110_vendor_symlink_lib_kofmain_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib/kofmain_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/kofmain_mipi_raw_IdxMgr.so",
-}
-
-install_symlink {
     name: "pys110_vendor_symlink_lib_kofmain_mipi_raw_tuning.so",
     soc_specific: true,
     installed_location: "lib/kofmain_mipi_raw_tuning.so",
     symlink_target: "mt6878/kofmain_mipi_raw_tuning.so",
-}
-
-install_symlink {
-    name: "pys110_vendor_symlink_lib_kofmono_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib/kofmono_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/kofmono_mipi_raw_IdxMgr.so",
 }
 
 install_symlink {
@@ -4312,24 +4649,10 @@ install_symlink {
 }
 
 install_symlink {
-    name: "pys110_vendor_symlink_lib_lolfront_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib/lolfront_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/lolfront_mipi_raw_IdxMgr.so",
-}
-
-install_symlink {
     name: "pys110_vendor_symlink_lib_lolfront_mipi_raw_tuning.so",
     soc_specific: true,
     installed_location: "lib/lolfront_mipi_raw_tuning.so",
     symlink_target: "mt6878/lolfront_mipi_raw_tuning.so",
-}
-
-install_symlink {
-    name: "pys110_vendor_symlink_lib_lolmain_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib/lolmain_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/lolmain_mipi_raw_IdxMgr.so",
 }
 
 install_symlink {
@@ -4340,24 +4663,10 @@ install_symlink {
 }
 
 install_symlink {
-    name: "pys110_vendor_symlink_lib_loluwide_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib/loluwide_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/loluwide_mipi_raw_IdxMgr.so",
-}
-
-install_symlink {
     name: "pys110_vendor_symlink_lib_loluwide_mipi_raw_tuning.so",
     soc_specific: true,
     installed_location: "lib/loluwide_mipi_raw_tuning.so",
     symlink_target: "mt6878/loluwide_mipi_raw_tuning.so",
-}
-
-install_symlink {
-    name: "pys110_vendor_symlink_lib_luxl5front2_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib/luxl5front2_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/luxl5front2_mipi_raw_IdxMgr.so",
 }
 
 install_symlink {
@@ -4368,24 +4677,10 @@ install_symlink {
 }
 
 install_symlink {
-    name: "pys110_vendor_symlink_lib_luxl5front_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib/luxl5front_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/luxl5front_mipi_raw_IdxMgr.so",
-}
-
-install_symlink {
     name: "pys110_vendor_symlink_lib_luxl5front_mipi_raw_tuning.so",
     soc_specific: true,
     installed_location: "lib/luxl5front_mipi_raw_tuning.so",
     symlink_target: "mt6878/luxl5front_mipi_raw_tuning.so",
-}
-
-install_symlink {
-    name: "pys110_vendor_symlink_lib_luxl5main2_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib/luxl5main2_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/luxl5main2_mipi_raw_IdxMgr.so",
 }
 
 install_symlink {
@@ -4396,24 +4691,10 @@ install_symlink {
 }
 
 install_symlink {
-    name: "pys110_vendor_symlink_lib_luxl5main_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib/luxl5main_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/luxl5main_mipi_raw_IdxMgr.so",
-}
-
-install_symlink {
     name: "pys110_vendor_symlink_lib_luxl5main_mipi_raw_tuning.so",
     soc_specific: true,
     installed_location: "lib/luxl5main_mipi_raw_tuning.so",
     symlink_target: "mt6878/luxl5main_mipi_raw_tuning.so",
-}
-
-install_symlink {
-    name: "pys110_vendor_symlink_lib_luxl5mono_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib/luxl5mono_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/luxl5mono_mipi_raw_IdxMgr.so",
 }
 
 install_symlink {
@@ -4424,24 +4705,10 @@ install_symlink {
 }
 
 install_symlink {
-    name: "pys110_vendor_symlink_lib_luxl5uwide_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib/luxl5uwide_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/luxl5uwide_mipi_raw_IdxMgr.so",
-}
-
-install_symlink {
     name: "pys110_vendor_symlink_lib_luxl5uwide_mipi_raw_tuning.so",
     soc_specific: true,
     installed_location: "lib/luxl5uwide_mipi_raw_tuning.so",
     symlink_target: "mt6878/luxl5uwide_mipi_raw_tuning.so",
-}
-
-install_symlink {
-    name: "pys110_vendor_symlink_lib_lycheef4front_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib/lycheef4front_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/lycheef4front_mipi_raw_IdxMgr.so",
 }
 
 install_symlink {
@@ -4452,13 +4719,6 @@ install_symlink {
 }
 
 install_symlink {
-    name: "pys110_vendor_symlink_lib_lycheef4main_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib/lycheef4main_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/lycheef4main_mipi_raw_IdxMgr.so",
-}
-
-install_symlink {
     name: "pys110_vendor_symlink_lib_lycheef4main_mipi_raw_tuning.so",
     soc_specific: true,
     installed_location: "lib/lycheef4main_mipi_raw_tuning.so",
@@ -4466,24 +4726,10 @@ install_symlink {
 }
 
 install_symlink {
-    name: "pys110_vendor_symlink_lib_lycheef4tele_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib/lycheef4tele_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/lycheef4tele_mipi_raw_IdxMgr.so",
-}
-
-install_symlink {
     name: "pys110_vendor_symlink_lib_lycheef4tele_mipi_raw_tuning.so",
     soc_specific: true,
     installed_location: "lib/lycheef4tele_mipi_raw_tuning.so",
     symlink_target: "mt6878/lycheef4tele_mipi_raw_tuning.so",
-}
-
-install_symlink {
-    name: "pys110_vendor_symlink_lib_lycheef4uwide_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib/lycheef4uwide_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/lycheef4uwide_mipi_raw_IdxMgr.so",
 }
 
 install_symlink {
@@ -4501,13 +4747,6 @@ install_symlink {
 }
 
 install_symlink {
-    name: "pys110_vendor_symlink_lib_mtk000_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib/mtk000_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/mtk000_mipi_raw_IdxMgr.so",
-}
-
-install_symlink {
     name: "pys110_vendor_symlink_lib_mtk000_mipi_raw_tuning.so",
     soc_specific: true,
     installed_location: "lib/mtk000_mipi_raw_tuning.so",
@@ -4515,10 +4754,17 @@ install_symlink {
 }
 
 install_symlink {
-    name: "pys110_vendor_symlink_lib_omegas2front_mipi_raw_IdxMgr.so",
+    name: "pys110_vendor_symlink_lib_norifront_mipi_raw_tuning.so",
     soc_specific: true,
-    installed_location: "lib/omegas2front_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/omegas2front_mipi_raw_IdxMgr.so",
+    installed_location: "lib/norifront_mipi_raw_tuning.so",
+    symlink_target: "mt6878/norifront_mipi_raw_tuning.so",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_lib_norimain_mipi_raw_tuning.so",
+    soc_specific: true,
+    installed_location: "lib/norimain_mipi_raw_tuning.so",
+    symlink_target: "mt6878/norimain_mipi_raw_tuning.so",
 }
 
 install_symlink {
@@ -4529,24 +4775,10 @@ install_symlink {
 }
 
 install_symlink {
-    name: "pys110_vendor_symlink_lib_omegas2main_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib/omegas2main_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/omegas2main_mipi_raw_IdxMgr.so",
-}
-
-install_symlink {
     name: "pys110_vendor_symlink_lib_omegas2main_mipi_raw_tuning.so",
     soc_specific: true,
     installed_location: "lib/omegas2main_mipi_raw_tuning.so",
     symlink_target: "mt6878/omegas2main_mipi_raw_tuning.so",
-}
-
-install_symlink {
-    name: "pys110_vendor_symlink_lib_omegas2tele_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib/omegas2tele_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/omegas2tele_mipi_raw_IdxMgr.so",
 }
 
 install_symlink {
@@ -4557,24 +4789,10 @@ install_symlink {
 }
 
 install_symlink {
-    name: "pys110_vendor_symlink_lib_omegas2wide_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib/omegas2wide_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/omegas2wide_mipi_raw_IdxMgr.so",
-}
-
-install_symlink {
     name: "pys110_vendor_symlink_lib_omegas2wide_mipi_raw_tuning.so",
     soc_specific: true,
     installed_location: "lib/omegas2wide_mipi_raw_tuning.so",
     symlink_target: "mt6878/omegas2wide_mipi_raw_tuning.so",
-}
-
-install_symlink {
-    name: "pys110_vendor_symlink_lib_omegas3front2_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib/omegas3front2_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/omegas3front2_mipi_raw_IdxMgr.so",
 }
 
 install_symlink {
@@ -4585,24 +4803,10 @@ install_symlink {
 }
 
 install_symlink {
-    name: "pys110_vendor_symlink_lib_omegas3front_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib/omegas3front_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/omegas3front_mipi_raw_IdxMgr.so",
-}
-
-install_symlink {
     name: "pys110_vendor_symlink_lib_omegas3front_mipi_raw_tuning.so",
     soc_specific: true,
     installed_location: "lib/omegas3front_mipi_raw_tuning.so",
     symlink_target: "mt6878/omegas3front_mipi_raw_tuning.so",
-}
-
-install_symlink {
-    name: "pys110_vendor_symlink_lib_omegas3macro_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib/omegas3macro_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/omegas3macro_mipi_raw_IdxMgr.so",
 }
 
 install_symlink {
@@ -4613,24 +4817,10 @@ install_symlink {
 }
 
 install_symlink {
-    name: "pys110_vendor_symlink_lib_omegas3main_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib/omegas3main_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/omegas3main_mipi_raw_IdxMgr.so",
-}
-
-install_symlink {
     name: "pys110_vendor_symlink_lib_omegas3main_mipi_raw_tuning.so",
     soc_specific: true,
     installed_location: "lib/omegas3main_mipi_raw_tuning.so",
     symlink_target: "mt6878/omegas3main_mipi_raw_tuning.so",
-}
-
-install_symlink {
-    name: "pys110_vendor_symlink_lib_omegas3wide_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib/omegas3wide_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/omegas3wide_mipi_raw_IdxMgr.so",
 }
 
 install_symlink {
@@ -4641,24 +4831,10 @@ install_symlink {
 }
 
 install_symlink {
-    name: "pys110_vendor_symlink_lib_ov48b_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib/ov48b_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/ov48b_mipi_raw_IdxMgr.so",
-}
-
-install_symlink {
     name: "pys110_vendor_symlink_lib_ov48b_mipi_raw_tuning.so",
     soc_specific: true,
     installed_location: "lib/ov48b_mipi_raw_tuning.so",
     symlink_target: "mt6878/ov48b_mipi_raw_tuning.so",
-}
-
-install_symlink {
-    name: "pys110_vendor_symlink_lib_s5k3m5sx_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib/s5k3m5sx_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/s5k3m5sx_mipi_raw_IdxMgr.so",
 }
 
 install_symlink {
@@ -4669,24 +4845,10 @@ install_symlink {
 }
 
 install_symlink {
-    name: "pys110_vendor_symlink_lib_s5k3p9sp_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib/s5k3p9sp_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/s5k3p9sp_mipi_raw_IdxMgr.so",
-}
-
-install_symlink {
     name: "pys110_vendor_symlink_lib_s5k3p9sp_mipi_raw_tuning.so",
     soc_specific: true,
     installed_location: "lib/s5k3p9sp_mipi_raw_tuning.so",
     symlink_target: "mt6878/s5k3p9sp_mipi_raw_tuning.so",
-}
-
-install_symlink {
-    name: "pys110_vendor_symlink_lib_suzukifront_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib/suzukifront_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/suzukifront_mipi_raw_IdxMgr.so",
 }
 
 install_symlink {
@@ -4697,24 +4859,10 @@ install_symlink {
 }
 
 install_symlink {
-    name: "pys110_vendor_symlink_lib_suzukiofront_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib/suzukiofront_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/suzukiofront_mipi_raw_IdxMgr.so",
-}
-
-install_symlink {
     name: "pys110_vendor_symlink_lib_suzukiofront_mipi_raw_tuning.so",
     soc_specific: true,
     installed_location: "lib/suzukiofront_mipi_raw_tuning.so",
     symlink_target: "mt6878/suzukiofront_mipi_raw_tuning.so",
-}
-
-install_symlink {
-    name: "pys110_vendor_symlink_lib_suzukiomain_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib/suzukiomain_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/suzukiomain_mipi_raw_IdxMgr.so",
 }
 
 install_symlink {
@@ -4725,24 +4873,10 @@ install_symlink {
 }
 
 install_symlink {
-    name: "pys110_vendor_symlink_lib_suzukiomono_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib/suzukiomono_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/suzukiomono_mipi_raw_IdxMgr.so",
-}
-
-install_symlink {
     name: "pys110_vendor_symlink_lib_suzukiomono_mipi_raw_tuning.so",
     soc_specific: true,
     installed_location: "lib/suzukiomono_mipi_raw_tuning.so",
     symlink_target: "mt6878/suzukiomono_mipi_raw_tuning.so",
-}
-
-install_symlink {
-    name: "pys110_vendor_symlink_lib64_alphahfront_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib64/alphahfront_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/alphahfront_mipi_raw_IdxMgr.so",
 }
 
 install_symlink {
@@ -4753,24 +4887,10 @@ install_symlink {
 }
 
 install_symlink {
-    name: "pys110_vendor_symlink_lib64_alphahmain_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib64/alphahmain_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/alphahmain_mipi_raw_IdxMgr.so",
-}
-
-install_symlink {
     name: "pys110_vendor_symlink_lib64_alphahmain_mipi_raw_tuning.so",
     soc_specific: true,
     installed_location: "lib64/alphahmain_mipi_raw_tuning.so",
     symlink_target: "mt6878/alphahmain_mipi_raw_tuning.so",
-}
-
-install_symlink {
-    name: "pys110_vendor_symlink_lib64_alphahmono_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib64/alphahmono_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/alphahmono_mipi_raw_IdxMgr.so",
 }
 
 install_symlink {
@@ -4795,24 +4915,10 @@ install_symlink {
 }
 
 install_symlink {
-    name: "pys110_vendor_symlink_lib64_baikalmfront2_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib64/baikalmfront2_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/baikalmfront2_mipi_raw_IdxMgr.so",
-}
-
-install_symlink {
     name: "pys110_vendor_symlink_lib64_baikalmfront2_mipi_raw_tuning.so",
     soc_specific: true,
     installed_location: "lib64/baikalmfront2_mipi_raw_tuning.so",
     symlink_target: "mt6878/baikalmfront2_mipi_raw_tuning.so",
-}
-
-install_symlink {
-    name: "pys110_vendor_symlink_lib64_baikalmfront3_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib64/baikalmfront3_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/baikalmfront3_mipi_raw_IdxMgr.so",
 }
 
 install_symlink {
@@ -4823,24 +4929,10 @@ install_symlink {
 }
 
 install_symlink {
-    name: "pys110_vendor_symlink_lib64_baikalmfront_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib64/baikalmfront_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/baikalmfront_mipi_raw_IdxMgr.so",
-}
-
-install_symlink {
     name: "pys110_vendor_symlink_lib64_baikalmfront_mipi_raw_tuning.so",
     soc_specific: true,
     installed_location: "lib64/baikalmfront_mipi_raw_tuning.so",
     symlink_target: "mt6878/baikalmfront_mipi_raw_tuning.so",
-}
-
-install_symlink {
-    name: "pys110_vendor_symlink_lib64_baikalmmain_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib64/baikalmmain_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/baikalmmain_mipi_raw_IdxMgr.so",
 }
 
 install_symlink {
@@ -4851,24 +4943,10 @@ install_symlink {
 }
 
 install_symlink {
-    name: "pys110_vendor_symlink_lib64_baikalmmono_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib64/baikalmmono_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/baikalmmono_mipi_raw_IdxMgr.so",
-}
-
-install_symlink {
     name: "pys110_vendor_symlink_lib64_baikalmmono_mipi_raw_tuning.so",
     soc_specific: true,
     installed_location: "lib64/baikalmmono_mipi_raw_tuning.so",
     symlink_target: "mt6878/baikalmmono_mipi_raw_tuning.so",
-}
-
-install_symlink {
-    name: "pys110_vendor_symlink_lib64_casiofront_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib64/casiofront_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/casiofront_mipi_raw_IdxMgr.so",
 }
 
 install_symlink {
@@ -4879,24 +4957,10 @@ install_symlink {
 }
 
 install_symlink {
-    name: "pys110_vendor_symlink_lib64_casiomain2_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib64/casiomain2_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/casiomain2_mipi_raw_IdxMgr.so",
-}
-
-install_symlink {
     name: "pys110_vendor_symlink_lib64_casiomain2_mipi_raw_tuning.so",
     soc_specific: true,
     installed_location: "lib64/casiomain2_mipi_raw_tuning.so",
     symlink_target: "mt6878/casiomain2_mipi_raw_tuning.so",
-}
-
-install_symlink {
-    name: "pys110_vendor_symlink_lib64_casiomain_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib64/casiomain_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/casiomain_mipi_raw_IdxMgr.so",
 }
 
 install_symlink {
@@ -4907,24 +4971,10 @@ install_symlink {
 }
 
 install_symlink {
-    name: "pys110_vendor_symlink_lib64_casiomfront_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib64/casiomfront_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/casiomfront_mipi_raw_IdxMgr.so",
-}
-
-install_symlink {
     name: "pys110_vendor_symlink_lib64_casiomfront_mipi_raw_tuning.so",
     soc_specific: true,
     installed_location: "lib64/casiomfront_mipi_raw_tuning.so",
     symlink_target: "mt6878/casiomfront_mipi_raw_tuning.so",
-}
-
-install_symlink {
-    name: "pys110_vendor_symlink_lib64_casiommain_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib64/casiommain_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/casiommain_mipi_raw_IdxMgr.so",
 }
 
 install_symlink {
@@ -4935,24 +4985,10 @@ install_symlink {
 }
 
 install_symlink {
-    name: "pys110_vendor_symlink_lib64_casiomono_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib64/casiomono_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/casiomono_mipi_raw_IdxMgr.so",
-}
-
-install_symlink {
     name: "pys110_vendor_symlink_lib64_casiomono_mipi_raw_tuning.so",
     soc_specific: true,
     installed_location: "lib64/casiomono_mipi_raw_tuning.so",
     symlink_target: "mt6878/casiomono_mipi_raw_tuning.so",
-}
-
-install_symlink {
-    name: "pys110_vendor_symlink_lib64_casiomuwide_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib64/casiomuwide_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/casiomuwide_mipi_raw_IdxMgr.so",
 }
 
 install_symlink {
@@ -4963,24 +4999,10 @@ install_symlink {
 }
 
 install_symlink {
-    name: "pys110_vendor_symlink_lib64_casiopfront_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib64/casiopfront_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/casiopfront_mipi_raw_IdxMgr.so",
-}
-
-install_symlink {
     name: "pys110_vendor_symlink_lib64_casiopfront_mipi_raw_tuning.so",
     soc_specific: true,
     installed_location: "lib64/casiopfront_mipi_raw_tuning.so",
     symlink_target: "mt6878/casiopfront_mipi_raw_tuning.so",
-}
-
-install_symlink {
-    name: "pys110_vendor_symlink_lib64_casiopmain_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib64/casiopmain_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/casiopmain_mipi_raw_IdxMgr.so",
 }
 
 install_symlink {
@@ -4991,24 +5013,10 @@ install_symlink {
 }
 
 install_symlink {
-    name: "pys110_vendor_symlink_lib64_casiowide_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib64/casiowide_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/casiowide_mipi_raw_IdxMgr.so",
-}
-
-install_symlink {
     name: "pys110_vendor_symlink_lib64_casiowide_mipi_raw_tuning.so",
     soc_specific: true,
     installed_location: "lib64/casiowide_mipi_raw_tuning.so",
     symlink_target: "mt6878/casiowide_mipi_raw_tuning.so",
-}
-
-install_symlink {
-    name: "pys110_vendor_symlink_lib64_casioxfront2_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib64/casioxfront2_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/casioxfront2_mipi_raw_IdxMgr.so",
 }
 
 install_symlink {
@@ -5019,24 +5027,10 @@ install_symlink {
 }
 
 install_symlink {
-    name: "pys110_vendor_symlink_lib64_casioxfront_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib64/casioxfront_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/casioxfront_mipi_raw_IdxMgr.so",
-}
-
-install_symlink {
     name: "pys110_vendor_symlink_lib64_casioxfront_mipi_raw_tuning.so",
     soc_specific: true,
     installed_location: "lib64/casioxfront_mipi_raw_tuning.so",
     symlink_target: "mt6878/casioxfront_mipi_raw_tuning.so",
-}
-
-install_symlink {
-    name: "pys110_vendor_symlink_lib64_casioxmain_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib64/casioxmain_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/casioxmain_mipi_raw_IdxMgr.so",
 }
 
 install_symlink {
@@ -5047,24 +5041,10 @@ install_symlink {
 }
 
 install_symlink {
-    name: "pys110_vendor_symlink_lib64_casioxmono_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib64/casioxmono_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/casioxmono_mipi_raw_IdxMgr.so",
-}
-
-install_symlink {
     name: "pys110_vendor_symlink_lib64_casioxmono_mipi_raw_tuning.so",
     soc_specific: true,
     installed_location: "lib64/casioxmono_mipi_raw_tuning.so",
     symlink_target: "mt6878/casioxmono_mipi_raw_tuning.so",
-}
-
-install_symlink {
-    name: "pys110_vendor_symlink_lib64_casioxwide_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib64/casioxwide_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/casioxwide_mipi_raw_IdxMgr.so",
 }
 
 install_symlink {
@@ -5075,24 +5055,10 @@ install_symlink {
 }
 
 install_symlink {
-    name: "pys110_vendor_symlink_lib64_casioyfront2_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib64/casioyfront2_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/casioyfront2_mipi_raw_IdxMgr.so",
-}
-
-install_symlink {
     name: "pys110_vendor_symlink_lib64_casioyfront2_mipi_raw_tuning.so",
     soc_specific: true,
     installed_location: "lib64/casioyfront2_mipi_raw_tuning.so",
     symlink_target: "mt6878/casioyfront2_mipi_raw_tuning.so",
-}
-
-install_symlink {
-    name: "pys110_vendor_symlink_lib64_casioyfront_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib64/casioyfront_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/casioyfront_mipi_raw_IdxMgr.so",
 }
 
 install_symlink {
@@ -5103,24 +5069,10 @@ install_symlink {
 }
 
 install_symlink {
-    name: "pys110_vendor_symlink_lib64_casioymain_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib64/casioymain_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/casioymain_mipi_raw_IdxMgr.so",
-}
-
-install_symlink {
     name: "pys110_vendor_symlink_lib64_casioymain_mipi_raw_tuning.so",
     soc_specific: true,
     installed_location: "lib64/casioymain_mipi_raw_tuning.so",
     symlink_target: "mt6878/casioymain_mipi_raw_tuning.so",
-}
-
-install_symlink {
-    name: "pys110_vendor_symlink_lib64_casioymono_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib64/casioymono_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/casioymono_mipi_raw_IdxMgr.so",
 }
 
 install_symlink {
@@ -5131,24 +5083,10 @@ install_symlink {
 }
 
 install_symlink {
-    name: "pys110_vendor_symlink_lib64_casioyuwide_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib64/casioyuwide_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/casioyuwide_mipi_raw_IdxMgr.so",
-}
-
-install_symlink {
     name: "pys110_vendor_symlink_lib64_casioyuwide_mipi_raw_tuning.so",
     soc_specific: true,
     installed_location: "lib64/casioyuwide_mipi_raw_tuning.so",
     symlink_target: "mt6878/casioyuwide_mipi_raw_tuning.so",
-}
-
-install_symlink {
-    name: "pys110_vendor_symlink_lib64_chromefront_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib64/chromefront_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/chromefront_mipi_raw_IdxMgr.so",
 }
 
 install_symlink {
@@ -5159,24 +5097,10 @@ install_symlink {
 }
 
 install_symlink {
-    name: "pys110_vendor_symlink_lib64_chromemain_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib64/chromemain_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/chromemain_mipi_raw_IdxMgr.so",
-}
-
-install_symlink {
     name: "pys110_vendor_symlink_lib64_chromemain_mipi_raw_tuning.so",
     soc_specific: true,
     installed_location: "lib64/chromemain_mipi_raw_tuning.so",
     symlink_target: "mt6878/chromemain_mipi_raw_tuning.so",
-}
-
-install_symlink {
-    name: "pys110_vendor_symlink_lib64_cruiserhfront2_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib64/cruiserhfront2_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/cruiserhfront2_mipi_raw_IdxMgr.so",
 }
 
 install_symlink {
@@ -5187,13 +5111,6 @@ install_symlink {
 }
 
 install_symlink {
-    name: "pys110_vendor_symlink_lib64_cruiserhfront_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib64/cruiserhfront_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/cruiserhfront_mipi_raw_IdxMgr.so",
-}
-
-install_symlink {
     name: "pys110_vendor_symlink_lib64_cruiserhfront_mipi_raw_tuning.so",
     soc_specific: true,
     installed_location: "lib64/cruiserhfront_mipi_raw_tuning.so",
@@ -5201,10 +5118,24 @@ install_symlink {
 }
 
 install_symlink {
-    name: "pys110_vendor_symlink_lib64_cruiserhmain2_mipi_raw_IdxMgr.so",
+    name: "pys110_vendor_symlink_lib64_cruiserhkfront_mipi_raw_tuning.so",
     soc_specific: true,
-    installed_location: "lib64/cruiserhmain2_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/cruiserhmain2_mipi_raw_IdxMgr.so",
+    installed_location: "lib64/cruiserhkfront_mipi_raw_tuning.so",
+    symlink_target: "mt6878/cruiserhkfront_mipi_raw_tuning.so",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_lib64_cruiserhkmain_mipi_raw_tuning.so",
+    soc_specific: true,
+    installed_location: "lib64/cruiserhkmain_mipi_raw_tuning.so",
+    symlink_target: "mt6878/cruiserhkmain_mipi_raw_tuning.so",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_lib64_cruiserhkmono_mipi_raw_tuning.so",
+    soc_specific: true,
+    installed_location: "lib64/cruiserhkmono_mipi_raw_tuning.so",
+    symlink_target: "mt6878/cruiserhkmono_mipi_raw_tuning.so",
 }
 
 install_symlink {
@@ -5215,38 +5146,10 @@ install_symlink {
 }
 
 install_symlink {
-    name: "pys110_vendor_symlink_lib64_cruiserhmain_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib64/cruiserhmain_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/cruiserhmain_mipi_raw_IdxMgr.so",
-}
-
-install_symlink {
     name: "pys110_vendor_symlink_lib64_cruiserhmain_mipi_raw_tuning.so",
     soc_specific: true,
     installed_location: "lib64/cruiserhmain_mipi_raw_tuning.so",
     symlink_target: "mt6878/cruiserhmain_mipi_raw_tuning.so",
-}
-
-install_symlink {
-    name: "pys110_vendor_symlink_lib64_cruiserhmono2_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib64/cruiserhmono2_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/cruiserhmono2_mipi_raw_IdxMgr.so",
-}
-
-install_symlink {
-    name: "pys110_vendor_symlink_lib64_cruiserhmono2_mipi_raw_tuning.so",
-    soc_specific: true,
-    installed_location: "lib64/cruiserhmono2_mipi_raw_tuning.so",
-    symlink_target: "mt6878/cruiserhmono2_mipi_raw_tuning.so",
-}
-
-install_symlink {
-    name: "pys110_vendor_symlink_lib64_cruiserhmono_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib64/cruiserhmono_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/cruiserhmono_mipi_raw_IdxMgr.so",
 }
 
 install_symlink {
@@ -5257,6 +5160,104 @@ install_symlink {
 }
 
 install_symlink {
+    name: "pys110_vendor_symlink_lib64_cruiserhuwide_mipi_raw_tuning.so",
+    soc_specific: true,
+    installed_location: "lib64/cruiserhuwide_mipi_raw_tuning.so",
+    symlink_target: "mt6878/cruiserhuwide_mipi_raw_tuning.so",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_lib64_digibabyf4front_mipi_raw_tuning.so",
+    soc_specific: true,
+    installed_location: "lib64/digibabyf4front_mipi_raw_tuning.so",
+    symlink_target: "mt6878/digibabyf4front_mipi_raw_tuning.so",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_lib64_digibabyf4main_mipi_raw_tuning.so",
+    soc_specific: true,
+    installed_location: "lib64/digibabyf4main_mipi_raw_tuning.so",
+    symlink_target: "mt6878/digibabyf4main_mipi_raw_tuning.so",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_lib64_digibabyf4tele_mipi_raw_tuning.so",
+    soc_specific: true,
+    installed_location: "lib64/digibabyf4tele_mipi_raw_tuning.so",
+    symlink_target: "mt6878/digibabyf4tele_mipi_raw_tuning.so",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_lib64_digibabyf4uwide_mipi_raw_tuning.so",
+    soc_specific: true,
+    installed_location: "lib64/digibabyf4uwide_mipi_raw_tuning.so",
+    symlink_target: "mt6878/digibabyf4uwide_mipi_raw_tuning.so",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_lib64_dnffront_mipi_raw_tuning.so",
+    soc_specific: true,
+    installed_location: "lib64/dnffront_mipi_raw_tuning.so",
+    symlink_target: "mt6878/dnffront_mipi_raw_tuning.so",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_lib64_dnfmain_mipi_raw_tuning.so",
+    soc_specific: true,
+    installed_location: "lib64/dnfmain_mipi_raw_tuning.so",
+    symlink_target: "mt6878/dnfmain_mipi_raw_tuning.so",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_lib64_dnfmono_mipi_raw_tuning.so",
+    soc_specific: true,
+    installed_location: "lib64/dnfmono_mipi_raw_tuning.so",
+    symlink_target: "mt6878/dnfmono_mipi_raw_tuning.so",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_lib64_dnfpfront_mipi_raw_tuning.so",
+    soc_specific: true,
+    installed_location: "lib64/dnfpfront_mipi_raw_tuning.so",
+    symlink_target: "mt6878/dnfpfront_mipi_raw_tuning.so",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_lib64_dnfpmain_mipi_raw_tuning.so",
+    soc_specific: true,
+    installed_location: "lib64/dnfpmain_mipi_raw_tuning.so",
+    symlink_target: "mt6878/dnfpmain_mipi_raw_tuning.so",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_lib64_dnfpuwide_mipi_raw_tuning.so",
+    soc_specific: true,
+    installed_location: "lib64/dnfpuwide_mipi_raw_tuning.so",
+    symlink_target: "mt6878/dnfpuwide_mipi_raw_tuning.so",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_lib64_dnfrfront_mipi_raw_tuning.so",
+    soc_specific: true,
+    installed_location: "lib64/dnfrfront_mipi_raw_tuning.so",
+    symlink_target: "mt6878/dnfrfront_mipi_raw_tuning.so",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_lib64_dnfrmain_mipi_raw_tuning.so",
+    soc_specific: true,
+    installed_location: "lib64/dnfrmain_mipi_raw_tuning.so",
+    symlink_target: "mt6878/dnfrmain_mipi_raw_tuning.so",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_lib64_dnfruwide_mipi_raw_tuning.so",
+    soc_specific: true,
+    installed_location: "lib64/dnfruwide_mipi_raw_tuning.so",
+    symlink_target: "mt6878/dnfruwide_mipi_raw_tuning.so",
+}
+
+install_symlink {
     name: "pys110_vendor_symlink_lib64_egl_libGLES_mali.so",
     soc_specific: true,
     installed_location: "lib64/egl/libGLES_mali.so",
@@ -5264,10 +5265,24 @@ install_symlink {
 }
 
 install_symlink {
-    name: "pys110_vendor_symlink_lib64_greenlandfront_mipi_raw_IdxMgr.so",
+    name: "pys110_vendor_symlink_lib64_eh5front_mipi_raw_tuning.so",
     soc_specific: true,
-    installed_location: "lib64/greenlandfront_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/greenlandfront_mipi_raw_IdxMgr.so",
+    installed_location: "lib64/eh5front_mipi_raw_tuning.so",
+    symlink_target: "mt6878/eh5front_mipi_raw_tuning.so",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_lib64_eh5main_mipi_raw_tuning.so",
+    soc_specific: true,
+    installed_location: "lib64/eh5main_mipi_raw_tuning.so",
+    symlink_target: "mt6878/eh5main_mipi_raw_tuning.so",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_lib64_eh5mono_mipi_raw_tuning.so",
+    soc_specific: true,
+    installed_location: "lib64/eh5mono_mipi_raw_tuning.so",
+    symlink_target: "mt6878/eh5mono_mipi_raw_tuning.so",
 }
 
 install_symlink {
@@ -5275,13 +5290,6 @@ install_symlink {
     soc_specific: true,
     installed_location: "lib64/greenlandfront_mipi_raw_tuning.so",
     symlink_target: "mt6878/greenlandfront_mipi_raw_tuning.so",
-}
-
-install_symlink {
-    name: "pys110_vendor_symlink_lib64_greenlandmain_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib64/greenlandmain_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/greenlandmain_mipi_raw_IdxMgr.so",
 }
 
 install_symlink {
@@ -5376,24 +5384,10 @@ install_symlink {
 }
 
 install_symlink {
-    name: "pys110_vendor_symlink_lib64_imx214_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib64/imx214_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/imx214_mipi_raw_IdxMgr.so",
-}
-
-install_symlink {
     name: "pys110_vendor_symlink_lib64_imx214_mipi_raw_tuning.so",
     soc_specific: true,
     installed_location: "lib64/imx214_mipi_raw_tuning.so",
     symlink_target: "mt6878/imx214_mipi_raw_tuning.so",
-}
-
-install_symlink {
-    name: "pys110_vendor_symlink_lib64_imx334_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib64/imx334_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/imx334_mipi_raw_IdxMgr.so",
 }
 
 install_symlink {
@@ -5404,24 +5398,10 @@ install_symlink {
 }
 
 install_symlink {
-    name: "pys110_vendor_symlink_lib64_imx481_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib64/imx481_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/imx481_mipi_raw_IdxMgr.so",
-}
-
-install_symlink {
     name: "pys110_vendor_symlink_lib64_imx481_mipi_raw_tuning.so",
     soc_specific: true,
     installed_location: "lib64/imx481_mipi_raw_tuning.so",
     symlink_target: "mt6878/imx481_mipi_raw_tuning.so",
-}
-
-install_symlink {
-    name: "pys110_vendor_symlink_lib64_imx499_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib64/imx499_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/imx499_mipi_raw_IdxMgr.so",
 }
 
 install_symlink {
@@ -5432,24 +5412,10 @@ install_symlink {
 }
 
 install_symlink {
-    name: "pys110_vendor_symlink_lib64_imx586_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib64/imx586_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/imx586_mipi_raw_IdxMgr.so",
-}
-
-install_symlink {
     name: "pys110_vendor_symlink_lib64_imx586_mipi_raw_tuning.so",
     soc_specific: true,
     installed_location: "lib64/imx586_mipi_raw_tuning.so",
     symlink_target: "mt6878/imx586_mipi_raw_tuning.so",
-}
-
-install_symlink {
-    name: "pys110_vendor_symlink_lib64_imx598_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib64/imx598_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/imx598_mipi_raw_IdxMgr.so",
 }
 
 install_symlink {
@@ -5460,24 +5426,10 @@ install_symlink {
 }
 
 install_symlink {
-    name: "pys110_vendor_symlink_lib64_imx709o_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib64/imx709o_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/imx709o_mipi_raw_IdxMgr.so",
-}
-
-install_symlink {
     name: "pys110_vendor_symlink_lib64_imx709o_mipi_raw_tuning.so",
     soc_specific: true,
     installed_location: "lib64/imx709o_mipi_raw_tuning.so",
     symlink_target: "mt6878/imx709o_mipi_raw_tuning.so",
-}
-
-install_symlink {
-    name: "pys110_vendor_symlink_lib64_imx758_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib64/imx758_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/imx758_mipi_raw_IdxMgr.so",
 }
 
 install_symlink {
@@ -5488,24 +5440,10 @@ install_symlink {
 }
 
 install_symlink {
-    name: "pys110_vendor_symlink_lib64_imx766_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib64/imx766_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/imx766_mipi_raw_IdxMgr.so",
-}
-
-install_symlink {
     name: "pys110_vendor_symlink_lib64_imx766_mipi_raw_tuning.so",
     soc_specific: true,
     installed_location: "lib64/imx766_mipi_raw_tuning.so",
     symlink_target: "mt6878/imx766_mipi_raw_tuning.so",
-}
-
-install_symlink {
-    name: "pys110_vendor_symlink_lib64_imx766dual_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib64/imx766dual_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/imx766dual_mipi_raw_IdxMgr.so",
 }
 
 install_symlink {
@@ -5523,24 +5461,10 @@ install_symlink {
 }
 
 install_symlink {
-    name: "pys110_vendor_symlink_lib64_imx766o_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib64/imx766o_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/imx766o_mipi_raw_IdxMgr.so",
-}
-
-install_symlink {
     name: "pys110_vendor_symlink_lib64_imx766o_mipi_raw_tuning.so",
     soc_specific: true,
     installed_location: "lib64/imx766o_mipi_raw_tuning.so",
     symlink_target: "mt6878/imx766o_mipi_raw_tuning.so",
-}
-
-install_symlink {
-    name: "pys110_vendor_symlink_lib64_imx989_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib64/imx989_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/imx989_mipi_raw_IdxMgr.so",
 }
 
 install_symlink {
@@ -5551,10 +5475,24 @@ install_symlink {
 }
 
 install_symlink {
-    name: "pys110_vendor_symlink_lib64_iwcfront_mipi_raw_IdxMgr.so",
+    name: "pys110_vendor_symlink_lib64_iwcafront_mipi_raw_tuning.so",
     soc_specific: true,
-    installed_location: "lib64/iwcfront_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/iwcfront_mipi_raw_IdxMgr.so",
+    installed_location: "lib64/iwcafront_mipi_raw_tuning.so",
+    symlink_target: "mt6878/iwcafront_mipi_raw_tuning.so",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_lib64_iwcamain_mipi_raw_tuning.so",
+    soc_specific: true,
+    installed_location: "lib64/iwcamain_mipi_raw_tuning.so",
+    symlink_target: "mt6878/iwcamain_mipi_raw_tuning.so",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_lib64_iwcauwide_mipi_raw_tuning.so",
+    soc_specific: true,
+    installed_location: "lib64/iwcauwide_mipi_raw_tuning.so",
+    symlink_target: "mt6878/iwcauwide_mipi_raw_tuning.so",
 }
 
 install_symlink {
@@ -5565,24 +5503,10 @@ install_symlink {
 }
 
 install_symlink {
-    name: "pys110_vendor_symlink_lib64_iwcmain_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib64/iwcmain_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/iwcmain_mipi_raw_IdxMgr.so",
-}
-
-install_symlink {
     name: "pys110_vendor_symlink_lib64_iwcmain_mipi_raw_tuning.so",
     soc_specific: true,
     installed_location: "lib64/iwcmain_mipi_raw_tuning.so",
     symlink_target: "mt6878/iwcmain_mipi_raw_tuning.so",
-}
-
-install_symlink {
-    name: "pys110_vendor_symlink_lib64_iwcpfront_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib64/iwcpfront_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/iwcpfront_mipi_raw_IdxMgr.so",
 }
 
 install_symlink {
@@ -5593,24 +5517,10 @@ install_symlink {
 }
 
 install_symlink {
-    name: "pys110_vendor_symlink_lib64_iwcpmain_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib64/iwcpmain_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/iwcpmain_mipi_raw_IdxMgr.so",
-}
-
-install_symlink {
     name: "pys110_vendor_symlink_lib64_iwcpmain_mipi_raw_tuning.so",
     soc_specific: true,
     installed_location: "lib64/iwcpmain_mipi_raw_tuning.so",
     symlink_target: "mt6878/iwcpmain_mipi_raw_tuning.so",
-}
-
-install_symlink {
-    name: "pys110_vendor_symlink_lib64_iwcpuwide_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib64/iwcpuwide_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/iwcpuwide_mipi_raw_IdxMgr.so",
 }
 
 install_symlink {
@@ -5621,13 +5531,6 @@ install_symlink {
 }
 
 install_symlink {
-    name: "pys110_vendor_symlink_lib64_iwcuwide_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib64/iwcuwide_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/iwcuwide_mipi_raw_IdxMgr.so",
-}
-
-install_symlink {
     name: "pys110_vendor_symlink_lib64_iwcuwide_mipi_raw_tuning.so",
     soc_specific: true,
     installed_location: "lib64/iwcuwide_mipi_raw_tuning.so",
@@ -5635,10 +5538,87 @@ install_symlink {
 }
 
 install_symlink {
-    name: "pys110_vendor_symlink_lib64_koffront_mipi_raw_IdxMgr.so",
+    name: "pys110_vendor_symlink_lib64_kjinxffront_mipi_raw_tuning.so",
     soc_specific: true,
-    installed_location: "lib64/koffront_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/koffront_mipi_raw_IdxMgr.so",
+    installed_location: "lib64/kjinxffront_mipi_raw_tuning.so",
+    symlink_target: "mt6878/kjinxffront_mipi_raw_tuning.so",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_lib64_kjinxfmain_mipi_raw_tuning.so",
+    soc_specific: true,
+    installed_location: "lib64/kjinxfmain_mipi_raw_tuning.so",
+    symlink_target: "mt6878/kjinxfmain_mipi_raw_tuning.so",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_lib64_kjinxfsfront_mipi_raw_tuning.so",
+    soc_specific: true,
+    installed_location: "lib64/kjinxfsfront_mipi_raw_tuning.so",
+    symlink_target: "mt6878/kjinxfsfront_mipi_raw_tuning.so",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_lib64_kjinxfsmain_mipi_raw_tuning.so",
+    soc_specific: true,
+    installed_location: "lib64/kjinxfsmain_mipi_raw_tuning.so",
+    symlink_target: "mt6878/kjinxfsmain_mipi_raw_tuning.so",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_lib64_kjinxfsuwide_mipi_raw_tuning.so",
+    soc_specific: true,
+    installed_location: "lib64/kjinxfsuwide_mipi_raw_tuning.so",
+    symlink_target: "mt6878/kjinxfsuwide_mipi_raw_tuning.so",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_lib64_kjinxfuwide_mipi_raw_tuning.so",
+    soc_specific: true,
+    installed_location: "lib64/kjinxfuwide_mipi_raw_tuning.so",
+    symlink_target: "mt6878/kjinxfuwide_mipi_raw_tuning.so",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_lib64_kjinxmfront2_mipi_raw_tuning.so",
+    soc_specific: true,
+    installed_location: "lib64/kjinxmfront2_mipi_raw_tuning.so",
+    symlink_target: "mt6878/kjinxmfront2_mipi_raw_tuning.so",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_lib64_kjinxmmain_mipi_raw_tuning.so",
+    soc_specific: true,
+    installed_location: "lib64/kjinxmmain_mipi_raw_tuning.so",
+    symlink_target: "mt6878/kjinxmmain_mipi_raw_tuning.so",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_lib64_kjinxmsfront_mipi_raw_tuning.so",
+    soc_specific: true,
+    installed_location: "lib64/kjinxmsfront_mipi_raw_tuning.so",
+    symlink_target: "mt6878/kjinxmsfront_mipi_raw_tuning.so",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_lib64_kjinxmsmain_mipi_raw_tuning.so",
+    soc_specific: true,
+    installed_location: "lib64/kjinxmsmain_mipi_raw_tuning.so",
+    symlink_target: "mt6878/kjinxmsmain_mipi_raw_tuning.so",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_lib64_kjinxmsuwide_mipi_raw_tuning.so",
+    soc_specific: true,
+    installed_location: "lib64/kjinxmsuwide_mipi_raw_tuning.so",
+    symlink_target: "mt6878/kjinxmsuwide_mipi_raw_tuning.so",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_lib64_kjinxmuwide2_mipi_raw_tuning.so",
+    soc_specific: true,
+    installed_location: "lib64/kjinxmuwide2_mipi_raw_tuning.so",
+    symlink_target: "mt6878/kjinxmuwide2_mipi_raw_tuning.so",
 }
 
 install_symlink {
@@ -5649,24 +5629,10 @@ install_symlink {
 }
 
 install_symlink {
-    name: "pys110_vendor_symlink_lib64_kofmain_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib64/kofmain_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/kofmain_mipi_raw_IdxMgr.so",
-}
-
-install_symlink {
     name: "pys110_vendor_symlink_lib64_kofmain_mipi_raw_tuning.so",
     soc_specific: true,
     installed_location: "lib64/kofmain_mipi_raw_tuning.so",
     symlink_target: "mt6878/kofmain_mipi_raw_tuning.so",
-}
-
-install_symlink {
-    name: "pys110_vendor_symlink_lib64_kofmono_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib64/kofmono_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/kofmono_mipi_raw_IdxMgr.so",
 }
 
 install_symlink {
@@ -6685,13 +6651,6 @@ install_symlink {
 }
 
 install_symlink {
-    name: "pys110_vendor_symlink_lib64_libcamera.customawb.so",
-    soc_specific: true,
-    installed_location: "lib64/libcamera.customawb.so",
-    symlink_target: "mt6878/libcamera.customawb.so",
-}
-
-install_symlink {
     name: "pys110_vendor_symlink_lib64_libcamera.customflk.so",
     soc_specific: true,
     installed_location: "lib64/libcamera.customflk.so",
@@ -7224,13 +7183,6 @@ install_symlink {
 }
 
 install_symlink {
-    name: "pys110_vendor_symlink_lib64_libmtkcam.featurepipe.vsdof.wrapper.so",
-    soc_specific: true,
-    installed_location: "lib64/libmtkcam.featurepipe.vsdof.wrapper.so",
-    symlink_target: "mt6878/libmtkcam.featurepipe.vsdof.wrapper.so",
-}
-
-install_symlink {
     name: "pys110_vendor_symlink_lib64_libmtkcam.logicalcaminfoprovider.so",
     soc_specific: true,
     installed_location: "lib64/libmtkcam.logicalcaminfoprovider.so",
@@ -7291,34 +7243,6 @@ install_symlink {
     soc_specific: true,
     installed_location: "lib64/libmtkcam_android_zslprocessor.so",
     symlink_target: "mt6878/libmtkcam_android_zslprocessor.so",
-}
-
-install_symlink {
-    name: "pys110_vendor_symlink_lib64_libmtkcam_aov.so",
-    soc_specific: true,
-    installed_location: "lib64/libmtkcam_aov.so",
-    symlink_target: "mt6878/libmtkcam_aov.so",
-}
-
-install_symlink {
-    name: "pys110_vendor_symlink_lib64_libmtkcam_aov_cust.so",
-    soc_specific: true,
-    installed_location: "lib64/libmtkcam_aov_cust.so",
-    symlink_target: "mt6878/libmtkcam_aov_cust.so",
-}
-
-install_symlink {
-    name: "pys110_vendor_symlink_lib64_libmtkcam_aov_plat.so",
-    soc_specific: true,
-    installed_location: "lib64/libmtkcam_aov_plat.so",
-    symlink_target: "mt6878/libmtkcam_aov_plat.so",
-}
-
-install_symlink {
-    name: "pys110_vendor_symlink_lib64_libmtkcam_aov_sys.so",
-    soc_specific: true,
-    installed_location: "lib64/libmtkcam_aov_sys.so",
-    symlink_target: "mt6878/libmtkcam_aov_sys.so",
 }
 
 install_symlink {
@@ -7410,20 +7334,6 @@ install_symlink {
     soc_specific: true,
     installed_location: "lib64/libmtkcam_custom.policy.so",
     symlink_target: "mt6878/libmtkcam_custom.policy.so",
-}
-
-install_symlink {
-    name: "pys110_vendor_symlink_lib64_libmtkcam_custom_sampleselector.so",
-    soc_specific: true,
-    installed_location: "lib64/libmtkcam_custom_sampleselector.so",
-    symlink_target: "mt6878/libmtkcam_custom_sampleselector.so",
-}
-
-install_symlink {
-    name: "pys110_vendor_symlink_lib64_libmtkcam_custom_zsdhdrselector.so",
-    soc_specific: true,
-    installed_location: "lib64/libmtkcam_custom_zsdhdrselector.so",
-    symlink_target: "mt6878/libmtkcam_custom_zsdhdrselector.so",
 }
 
 install_symlink {
@@ -7571,13 +7481,6 @@ install_symlink {
     soc_specific: true,
     installed_location: "lib64/libmtkcam_hal_android_utils.so",
     symlink_target: "mt6878/libmtkcam_hal_android_utils.so",
-}
-
-install_symlink {
-    name: "pys110_vendor_symlink_lib64_libmtkcam_hal_aov.so",
-    soc_specific: true,
-    installed_location: "lib64/libmtkcam_hal_aov.so",
-    symlink_target: "mt6878/libmtkcam_hal_aov.so",
 }
 
 install_symlink {
@@ -8064,13 +7967,6 @@ install_symlink {
 }
 
 install_symlink {
-    name: "pys110_vendor_symlink_lib64_libmtkcam_thirdparty.customzone.so",
-    soc_specific: true,
-    installed_location: "lib64/libmtkcam_thirdparty.customzone.so",
-    symlink_target: "mt6878/libmtkcam_thirdparty.customzone.so",
-}
-
-install_symlink {
     name: "pys110_vendor_symlink_lib64_libmtkcam_thirdparty.mtk.so",
     soc_specific: true,
     installed_location: "lib64/libmtkcam_thirdparty.mtk.so",
@@ -8096,13 +7992,6 @@ install_symlink {
     soc_specific: true,
     installed_location: "lib64/libmtkcam_ulog.so",
     symlink_target: "mt6878/libmtkcam_ulog.so",
-}
-
-install_symlink {
-    name: "pys110_vendor_symlink_lib64_libmtkcam_zsl_customselector.so",
-    soc_specific: true,
-    installed_location: "lib64/libmtkcam_zsl_customselector.so",
-    symlink_target: "mt6878/libmtkcam_zsl_customselector.so",
 }
 
 install_symlink {
@@ -8246,24 +8135,10 @@ install_symlink {
 }
 
 install_symlink {
-    name: "pys110_vendor_symlink_lib64_lolfront_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib64/lolfront_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/lolfront_mipi_raw_IdxMgr.so",
-}
-
-install_symlink {
     name: "pys110_vendor_symlink_lib64_lolfront_mipi_raw_tuning.so",
     soc_specific: true,
     installed_location: "lib64/lolfront_mipi_raw_tuning.so",
     symlink_target: "mt6878/lolfront_mipi_raw_tuning.so",
-}
-
-install_symlink {
-    name: "pys110_vendor_symlink_lib64_lolmain_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib64/lolmain_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/lolmain_mipi_raw_IdxMgr.so",
 }
 
 install_symlink {
@@ -8274,24 +8149,10 @@ install_symlink {
 }
 
 install_symlink {
-    name: "pys110_vendor_symlink_lib64_loluwide_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib64/loluwide_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/loluwide_mipi_raw_IdxMgr.so",
-}
-
-install_symlink {
     name: "pys110_vendor_symlink_lib64_loluwide_mipi_raw_tuning.so",
     soc_specific: true,
     installed_location: "lib64/loluwide_mipi_raw_tuning.so",
     symlink_target: "mt6878/loluwide_mipi_raw_tuning.so",
-}
-
-install_symlink {
-    name: "pys110_vendor_symlink_lib64_luxl5front2_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib64/luxl5front2_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/luxl5front2_mipi_raw_IdxMgr.so",
 }
 
 install_symlink {
@@ -8302,24 +8163,10 @@ install_symlink {
 }
 
 install_symlink {
-    name: "pys110_vendor_symlink_lib64_luxl5front_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib64/luxl5front_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/luxl5front_mipi_raw_IdxMgr.so",
-}
-
-install_symlink {
     name: "pys110_vendor_symlink_lib64_luxl5front_mipi_raw_tuning.so",
     soc_specific: true,
     installed_location: "lib64/luxl5front_mipi_raw_tuning.so",
     symlink_target: "mt6878/luxl5front_mipi_raw_tuning.so",
-}
-
-install_symlink {
-    name: "pys110_vendor_symlink_lib64_luxl5main2_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib64/luxl5main2_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/luxl5main2_mipi_raw_IdxMgr.so",
 }
 
 install_symlink {
@@ -8330,24 +8177,10 @@ install_symlink {
 }
 
 install_symlink {
-    name: "pys110_vendor_symlink_lib64_luxl5main_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib64/luxl5main_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/luxl5main_mipi_raw_IdxMgr.so",
-}
-
-install_symlink {
     name: "pys110_vendor_symlink_lib64_luxl5main_mipi_raw_tuning.so",
     soc_specific: true,
     installed_location: "lib64/luxl5main_mipi_raw_tuning.so",
     symlink_target: "mt6878/luxl5main_mipi_raw_tuning.so",
-}
-
-install_symlink {
-    name: "pys110_vendor_symlink_lib64_luxl5mono_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib64/luxl5mono_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/luxl5mono_mipi_raw_IdxMgr.so",
 }
 
 install_symlink {
@@ -8358,24 +8191,10 @@ install_symlink {
 }
 
 install_symlink {
-    name: "pys110_vendor_symlink_lib64_luxl5uwide_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib64/luxl5uwide_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/luxl5uwide_mipi_raw_IdxMgr.so",
-}
-
-install_symlink {
     name: "pys110_vendor_symlink_lib64_luxl5uwide_mipi_raw_tuning.so",
     soc_specific: true,
     installed_location: "lib64/luxl5uwide_mipi_raw_tuning.so",
     symlink_target: "mt6878/luxl5uwide_mipi_raw_tuning.so",
-}
-
-install_symlink {
-    name: "pys110_vendor_symlink_lib64_lycheef4front_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib64/lycheef4front_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/lycheef4front_mipi_raw_IdxMgr.so",
 }
 
 install_symlink {
@@ -8386,24 +8205,10 @@ install_symlink {
 }
 
 install_symlink {
-    name: "pys110_vendor_symlink_lib64_lycheef4main_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib64/lycheef4main_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/lycheef4main_mipi_raw_IdxMgr.so",
-}
-
-install_symlink {
     name: "pys110_vendor_symlink_lib64_lycheef4main_mipi_raw_tuning.so",
     soc_specific: true,
     installed_location: "lib64/lycheef4main_mipi_raw_tuning.so",
     symlink_target: "mt6878/lycheef4main_mipi_raw_tuning.so",
-}
-
-install_symlink {
-    name: "pys110_vendor_symlink_lib64_lycheef4tele_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib64/lycheef4tele_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/lycheef4tele_mipi_raw_IdxMgr.so",
 }
 
 install_symlink {
@@ -8414,24 +8219,10 @@ install_symlink {
 }
 
 install_symlink {
-    name: "pys110_vendor_symlink_lib64_lycheef4uwide_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib64/lycheef4uwide_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/lycheef4uwide_mipi_raw_IdxMgr.so",
-}
-
-install_symlink {
     name: "pys110_vendor_symlink_lib64_lycheef4uwide_mipi_raw_tuning.so",
     soc_specific: true,
     installed_location: "lib64/lycheef4uwide_mipi_raw_tuning.so",
     symlink_target: "mt6878/lycheef4uwide_mipi_raw_tuning.so",
-}
-
-install_symlink {
-    name: "pys110_vendor_symlink_lib64_mtk000_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib64/mtk000_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/mtk000_mipi_raw_IdxMgr.so",
 }
 
 install_symlink {
@@ -8442,10 +8233,17 @@ install_symlink {
 }
 
 install_symlink {
-    name: "pys110_vendor_symlink_lib64_omegas2front_mipi_raw_IdxMgr.so",
+    name: "pys110_vendor_symlink_lib64_norifront_mipi_raw_tuning.so",
     soc_specific: true,
-    installed_location: "lib64/omegas2front_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/omegas2front_mipi_raw_IdxMgr.so",
+    installed_location: "lib64/norifront_mipi_raw_tuning.so",
+    symlink_target: "mt6878/norifront_mipi_raw_tuning.so",
+}
+
+install_symlink {
+    name: "pys110_vendor_symlink_lib64_norimain_mipi_raw_tuning.so",
+    soc_specific: true,
+    installed_location: "lib64/norimain_mipi_raw_tuning.so",
+    symlink_target: "mt6878/norimain_mipi_raw_tuning.so",
 }
 
 install_symlink {
@@ -8456,24 +8254,10 @@ install_symlink {
 }
 
 install_symlink {
-    name: "pys110_vendor_symlink_lib64_omegas2main_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib64/omegas2main_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/omegas2main_mipi_raw_IdxMgr.so",
-}
-
-install_symlink {
     name: "pys110_vendor_symlink_lib64_omegas2main_mipi_raw_tuning.so",
     soc_specific: true,
     installed_location: "lib64/omegas2main_mipi_raw_tuning.so",
     symlink_target: "mt6878/omegas2main_mipi_raw_tuning.so",
-}
-
-install_symlink {
-    name: "pys110_vendor_symlink_lib64_omegas2tele_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib64/omegas2tele_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/omegas2tele_mipi_raw_IdxMgr.so",
 }
 
 install_symlink {
@@ -8484,24 +8268,10 @@ install_symlink {
 }
 
 install_symlink {
-    name: "pys110_vendor_symlink_lib64_omegas2wide_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib64/omegas2wide_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/omegas2wide_mipi_raw_IdxMgr.so",
-}
-
-install_symlink {
     name: "pys110_vendor_symlink_lib64_omegas2wide_mipi_raw_tuning.so",
     soc_specific: true,
     installed_location: "lib64/omegas2wide_mipi_raw_tuning.so",
     symlink_target: "mt6878/omegas2wide_mipi_raw_tuning.so",
-}
-
-install_symlink {
-    name: "pys110_vendor_symlink_lib64_omegas3front2_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib64/omegas3front2_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/omegas3front2_mipi_raw_IdxMgr.so",
 }
 
 install_symlink {
@@ -8512,24 +8282,10 @@ install_symlink {
 }
 
 install_symlink {
-    name: "pys110_vendor_symlink_lib64_omegas3front_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib64/omegas3front_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/omegas3front_mipi_raw_IdxMgr.so",
-}
-
-install_symlink {
     name: "pys110_vendor_symlink_lib64_omegas3front_mipi_raw_tuning.so",
     soc_specific: true,
     installed_location: "lib64/omegas3front_mipi_raw_tuning.so",
     symlink_target: "mt6878/omegas3front_mipi_raw_tuning.so",
-}
-
-install_symlink {
-    name: "pys110_vendor_symlink_lib64_omegas3macro_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib64/omegas3macro_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/omegas3macro_mipi_raw_IdxMgr.so",
 }
 
 install_symlink {
@@ -8540,24 +8296,10 @@ install_symlink {
 }
 
 install_symlink {
-    name: "pys110_vendor_symlink_lib64_omegas3main_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib64/omegas3main_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/omegas3main_mipi_raw_IdxMgr.so",
-}
-
-install_symlink {
     name: "pys110_vendor_symlink_lib64_omegas3main_mipi_raw_tuning.so",
     soc_specific: true,
     installed_location: "lib64/omegas3main_mipi_raw_tuning.so",
     symlink_target: "mt6878/omegas3main_mipi_raw_tuning.so",
-}
-
-install_symlink {
-    name: "pys110_vendor_symlink_lib64_omegas3wide_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib64/omegas3wide_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/omegas3wide_mipi_raw_IdxMgr.so",
 }
 
 install_symlink {
@@ -8568,24 +8310,10 @@ install_symlink {
 }
 
 install_symlink {
-    name: "pys110_vendor_symlink_lib64_ov48b_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib64/ov48b_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/ov48b_mipi_raw_IdxMgr.so",
-}
-
-install_symlink {
     name: "pys110_vendor_symlink_lib64_ov48b_mipi_raw_tuning.so",
     soc_specific: true,
     installed_location: "lib64/ov48b_mipi_raw_tuning.so",
     symlink_target: "mt6878/ov48b_mipi_raw_tuning.so",
-}
-
-install_symlink {
-    name: "pys110_vendor_symlink_lib64_s5k3m5sx_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib64/s5k3m5sx_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/s5k3m5sx_mipi_raw_IdxMgr.so",
 }
 
 install_symlink {
@@ -8596,24 +8324,10 @@ install_symlink {
 }
 
 install_symlink {
-    name: "pys110_vendor_symlink_lib64_s5k3p9sp_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib64/s5k3p9sp_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/s5k3p9sp_mipi_raw_IdxMgr.so",
-}
-
-install_symlink {
     name: "pys110_vendor_symlink_lib64_s5k3p9sp_mipi_raw_tuning.so",
     soc_specific: true,
     installed_location: "lib64/s5k3p9sp_mipi_raw_tuning.so",
     symlink_target: "mt6878/s5k3p9sp_mipi_raw_tuning.so",
-}
-
-install_symlink {
-    name: "pys110_vendor_symlink_lib64_suzukifront_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib64/suzukifront_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/suzukifront_mipi_raw_IdxMgr.so",
 }
 
 install_symlink {
@@ -8624,13 +8338,6 @@ install_symlink {
 }
 
 install_symlink {
-    name: "pys110_vendor_symlink_lib64_suzukiofront_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib64/suzukiofront_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/suzukiofront_mipi_raw_IdxMgr.so",
-}
-
-install_symlink {
     name: "pys110_vendor_symlink_lib64_suzukiofront_mipi_raw_tuning.so",
     soc_specific: true,
     installed_location: "lib64/suzukiofront_mipi_raw_tuning.so",
@@ -8638,24 +8345,10 @@ install_symlink {
 }
 
 install_symlink {
-    name: "pys110_vendor_symlink_lib64_suzukiomain_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib64/suzukiomain_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/suzukiomain_mipi_raw_IdxMgr.so",
-}
-
-install_symlink {
     name: "pys110_vendor_symlink_lib64_suzukiomain_mipi_raw_tuning.so",
     soc_specific: true,
     installed_location: "lib64/suzukiomain_mipi_raw_tuning.so",
     symlink_target: "mt6878/suzukiomain_mipi_raw_tuning.so",
-}
-
-install_symlink {
-    name: "pys110_vendor_symlink_lib64_suzukiomono_mipi_raw_IdxMgr.so",
-    soc_specific: true,
-    installed_location: "lib64/suzukiomono_mipi_raw_IdxMgr.so",
-    symlink_target: "mt6878/suzukiomono_mipi_raw_IdxMgr.so",
 }
 
 install_symlink {
